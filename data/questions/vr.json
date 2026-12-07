@@ -1,0 +1,333 @@
+{
+  "subtest": "VR",
+  "stimuli": {
+    "vr-1": {
+      "title": "The school garden",
+      "text": "In 2019, students at Hillview Primary School turned an unused corner of the playground into a vegetable garden. The project was started by a Year 5 class, who wrote to the principal asking for permission and a small budget. The school agreed to pay for soil and seeds, while a local hardware shop donated three raised garden beds.\n\nIn the first season, the students grew lettuce, beans and cherry tomatoes. The tomatoes were the most successful crop, although many were eaten by birds before they could be picked. The following year, the students added a net over the tomato bed.\n\nSome of the vegetables are now used in the school canteen, and any extra produce is sold to parents at a monthly stall. Money from the stall is used to buy seeds for the next season. Teachers say the garden has helped students learn about science and healthy eating, and the project has since been copied by two other schools in the area."
+    },
+    "vr-2": {
+      "title": "The waggle dance",
+      "text": "Honeybees have a remarkable way of sharing information. When a forager bee finds a good source of food, she returns to the hive and performs a movement known as the 'waggle dance'. During the dance, the bee walks in a straight line while shaking her body from side to side, then circles back and repeats the movement.\n\nThe angle of the straight run, compared with straight up on the honeycomb, shows the direction of the food relative to the sun. The length of time the bee spends waggling indicates how far away the food is: the longer the waggle, the greater the distance. Other bees follow the dancer closely, using touch and vibration to read the message, since the inside of a hive is mostly dark.\n\nScientists first decoded the dance in the 1940s. Later research found that not every bee that watches a dance flies to the food; some appear to need to watch several dances before leaving. Researchers have also observed that bees dance with more enthusiasm when the food source is of higher quality."
+    },
+    "vr-3": {
+      "title": "Daylight saving time",
+      "text": "Daylight saving time (DST), the practice of moving clocks forward by an hour in the warmer months, is observed in New South Wales, Victoria, the ACT, Tasmania and South Australia, but not in Queensland, the Northern Territory or Western Australia.\n\nSupporters argue that lighter evenings encourage people to exercise and spend time outdoors after work, and that businesses such as restaurants and sporting clubs benefit from the extra hour of daylight. When DST was first introduced, it was also promoted as a way of saving energy, because households would need less artificial lighting in the evening. However, modern studies have produced mixed results: savings on lighting may be cancelled out by increased use of air-conditioning on hot evenings.\n\nOpponents point out that the change can disrupt sleep in the days after clocks move, and some research has linked the spring transition to a short-term rise in road accidents. In Queensland, where DST was trialled between 1989 and 1992, a referendum held in 1992 rejected its permanent introduction. Support was strongest in the south-east of the state and weakest in regional and rural areas, where some residents argued that the extra hour of evening sunlight in a hot climate was unwelcome."
+    },
+    "vr-4": {
+      "title": "Antibiotic resistance",
+      "text": "Antibiotics have transformed medicine since penicillin entered widespread use in the 1940s, making once-deadly infections routinely treatable. Yet their effectiveness is under threat from antimicrobial resistance (AMR), which occurs when bacteria evolve so that drugs which previously killed them no longer work. Resistance is a natural process: within any large population of bacteria, a few may carry genetic variations that help them survive a particular antibiotic. When the antibiotic is used, susceptible bacteria die while resistant ones survive and multiply. Bacteria can also pass resistance genes directly to one another, including between different species, which allows resistance to spread faster than mutation alone would permit.\n\nHuman behaviour accelerates this process. Antibiotics are sometimes prescribed for viral illnesses such as colds and influenza, against which they have no effect. Patients who stop a course early, or who take leftover tablets without medical advice, may also contribute. In agriculture, antibiotics have been given to healthy livestock to promote growth, a practice now restricted in a number of countries.\n\nDeveloping new antibiotics has proved difficult. Few new classes have reached the market in recent decades, partly because the commercial incentives are weak: a new antibiotic is likely to be held in reserve and used sparingly to delay resistance, which limits sales. Some governments have proposed paying companies a fixed annual fee for access to new antibiotics, regardless of how much is used, to make development financially viable. Health authorities emphasise that, in the meantime, preventing infections through vaccination, hygiene and infection control in hospitals reduces the need for antibiotics in the first place."
+    },
+    "vr-5": {
+      "title": "The placebo puzzle",
+      "text": "The placebo effect – an improvement in symptoms following a treatment with no active ingredient – has long been treated by researchers as a nuisance to be controlled for. In a typical drug trial, one group of participants receives the drug while another receives an identical-looking inactive pill, and the drug is judged effective only if it outperforms the placebo. Neither participants nor the researchers assessing them know who received which, a design known as 'double-blind', which aims to prevent expectations from influencing either the results or their interpretation.\n\nYet the placebo response is not merely imagined. Brain-imaging studies have shown that, in some people, expecting pain relief is associated with the release of the body's own pain-relieving chemicals. Placebo responses tend to be strongest for symptoms that are subjective and fluctuate naturally, such as pain, nausea and fatigue, and weakest for objective measures such as tumour size or blood cholesterol. Features of the treatment also seem to matter: in several studies, injections produced larger placebo responses than pills, and two placebo pills were more effective than one.\n\nA further complication is that some apparent placebo effects are not caused by the placebo at all. Many conditions improve on their own, and patients often seek treatment when symptoms are at their worst, so some improvement would be expected over time regardless of what treatment is given – a statistical phenomenon called regression to the mean. Without a third group receiving no treatment, a trial cannot separate this natural improvement from the genuine effect of expectation.\n\nMore recently, researchers have tested 'open-label' placebos, where patients are told plainly that they are receiving an inactive pill. Some small trials in conditions such as irritable bowel syndrome have reported symptom improvements, though critics note that, because participants know what they are taking, these trials cannot be blinded, and reported improvements may partly reflect patients' desire to please researchers."
+    }
+  },
+  "questions": [
+    {
+      "id": "vr-1-01",
+      "level": 1,
+      "stimulus": "vr-1",
+      "skill": "true-false-cant-tell",
+      "prompt": "The hardware shop paid for the seeds.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says the school agreed to pay for soil and seeds. The hardware shop donated the raised garden beds, not the seeds.",
+      "trap": "Mixing up who gave what. Find the exact sentence and match each item to its giver."
+    },
+    {
+      "id": "vr-1-02",
+      "level": 1,
+      "stimulus": "vr-1",
+      "skill": "true-false-cant-tell",
+      "prompt": "The net over the tomato bed stopped birds from eating the tomatoes.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 2,
+      "explanation": "We are told the students added a net, but the passage never says whether it worked. Without that information, the answer is Can't tell.",
+      "trap": "Assuming the obvious outcome. Only use what the passage actually states."
+    },
+    {
+      "id": "vr-1-03",
+      "level": 1,
+      "stimulus": "vr-1",
+      "skill": "inference",
+      "prompt": "Which of the following statements is supported by the passage?",
+      "options": [
+        "The garden was the principal's idea.",
+        "Money raised at the parents' stall helps pay for future seeds.",
+        "Beans were the most successful crop.",
+        "Every school in the area now has a garden."
+      ],
+      "answer": 1,
+      "explanation": "The passage says money from the stall is used to buy seeds for the next season. The idea came from a Year 5 class, tomatoes were the best crop, and only two other schools copied the project.",
+      "trap": "Option D stretches 'two other schools' into 'every school'. Watch for words like 'every' and 'all'."
+    },
+    {
+      "id": "vr-1-04",
+      "level": 1,
+      "stimulus": "vr-1",
+      "skill": "true-false-cant-tell",
+      "prompt": "The garden was built on part of the playground that was not being used.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence says the students turned 'an unused corner of the playground' into the garden. This says the same thing in different words.",
+      "trap": "Statements are often reworded. Check whether the meaning matches, not the exact words."
+    },
+    {
+      "id": "vr-2-01",
+      "level": 2,
+      "stimulus": "vr-2",
+      "skill": "true-false-cant-tell",
+      "prompt": "A longer waggle means the food is closer to the hive.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says 'the longer the waggle, the greater the distance'. A longer waggle means the food is further away, which is the opposite of the statement.",
+      "trap": "Reversing a relationship. When a passage links two things, check which way the link runs."
+    },
+    {
+      "id": "vr-2-02",
+      "level": 2,
+      "stimulus": "vr-2",
+      "skill": "true-false-cant-tell",
+      "prompt": "Bees dance more energetically when they have found better food.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 0,
+      "explanation": "The last sentence says bees dance 'with more enthusiasm when the food source is of higher quality'. 'More energetically' and 'better food' mean the same thing.",
+      "trap": "Dismissing a statement because it uses synonyms. 'Enthusiasm' ≈ 'energetically' and 'higher quality' ≈ 'better'."
+    },
+    {
+      "id": "vr-2-03",
+      "level": 2,
+      "stimulus": "vr-2",
+      "skill": "true-false-cant-tell",
+      "prompt": "Honeybees can only communicate about food sources that are less than 1 kilometre away.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 2,
+      "explanation": "The passage explains how distance is shown, but gives no actual distances or limits. There is nothing to confirm or contradict a 1 km limit.",
+      "trap": "Using outside knowledge. Even if you know a fact about bees, judge only from the passage."
+    },
+    {
+      "id": "vr-2-04",
+      "level": 2,
+      "stimulus": "vr-2",
+      "skill": "inference",
+      "prompt": "According to the passage, what does the angle of the straight run tell other bees?",
+      "options": [
+        "How far away the food is",
+        "The direction of the food in relation to the sun",
+        "How good the food is",
+        "How many bees are needed to collect it"
+      ],
+      "answer": 1,
+      "explanation": "The passage says the angle 'shows the direction of the food relative to the sun'. Distance comes from the length of the waggle, and quality from how enthusiastic the dance is.",
+      "trap": "Mixing up the different parts of the dance. Match each feature (angle, length, enthusiasm) to its meaning."
+    },
+    {
+      "id": "vr-3-01",
+      "level": 3,
+      "stimulus": "vr-3",
+      "skill": "true-false-cant-tell",
+      "prompt": "According to the passage, modern studies consistently show that daylight saving time saves energy.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says modern studies have produced 'mixed results', which contradicts 'consistently show'. So the statement is False.",
+      "trap": "Spotting a topic you recognise (energy saving) and missing the strong word 'consistently'."
+    },
+    {
+      "id": "vr-3-02",
+      "level": 3,
+      "stimulus": "vr-3",
+      "skill": "true-false-cant-tell",
+      "prompt": "Most voters in rural Queensland voted against daylight saving time in the 1992 referendum.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 2,
+      "explanation": "Support was 'weakest' in regional and rural areas, but weakest is a comparison. It doesn't tell us whether most rural voters were actually against it, so we can't tell.",
+      "trap": "Treating 'weakest support' as 'majority against'. Comparisons don't give you absolute numbers."
+    },
+    {
+      "id": "vr-3-03",
+      "level": 3,
+      "stimulus": "vr-3",
+      "skill": "true-false-cant-tell",
+      "prompt": "Queensland has never used daylight saving time.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says DST was trialled in Queensland between 1989 and 1992. So Queensland has used it, even though it doesn't now.",
+      "trap": "Reading only the first paragraph. The trial is mentioned later, so scan the whole passage."
+    },
+    {
+      "id": "vr-3-04",
+      "level": 3,
+      "stimulus": "vr-3",
+      "skill": "inference",
+      "prompt": "Which of the following is NOT given in the passage as an argument against daylight saving time?",
+      "options": [
+        "It can disrupt people's sleep.",
+        "It may be linked to more road accidents shortly after the change.",
+        "It reduces the profits of restaurants.",
+        "Extra evening sunlight is unwelcome in hot climates."
+      ],
+      "answer": 2,
+      "explanation": "Supporters argue that restaurants benefit from DST, so this is an argument for it, not against it. The other three options are all given as objections.",
+      "trap": "Missing the word NOT. In a 'NOT' question, three options are in the passage and you need the one that isn't."
+    },
+    {
+      "id": "vr-4-01",
+      "level": 4,
+      "stimulus": "vr-4",
+      "skill": "true-false-cant-tell",
+      "prompt": "Antibiotic resistance can only spread when bacteria mutate.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says bacteria can also pass resistance genes directly to one another, so mutation is not the only route. That makes 'only' wrong.",
+      "trap": "Words like 'only', 'always' and 'never' make a statement easy to disprove. Look for a second route or an exception."
+    },
+    {
+      "id": "vr-4-02",
+      "level": 4,
+      "stimulus": "vr-4",
+      "skill": "true-false-cant-tell",
+      "prompt": "Antibiotics do not work against influenza.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 0,
+      "explanation": "The passage lists colds and influenza as viral illnesses 'against which they have no effect'. That directly supports the statement.",
+      "trap": "Second-guessing a clear match. If the passage states it plainly, the answer is True."
+    },
+    {
+      "id": "vr-4-03",
+      "level": 4,
+      "stimulus": "vr-4",
+      "skill": "true-false-cant-tell",
+      "prompt": "Penicillin was the first antibiotic ever discovered.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 2,
+      "explanation": "The passage only says penicillin entered widespread use in the 1940s. It says nothing about whether it was the first antibiotic discovered.",
+      "trap": "Bringing in general knowledge. 'Widespread use' is not the same as 'first discovered'."
+    },
+    {
+      "id": "vr-4-04",
+      "level": 4,
+      "stimulus": "vr-4",
+      "skill": "inference",
+      "prompt": "According to the passage, which of the following best explains why few new antibiotics have been developed?",
+      "options": [
+        "New antibiotics are usually less effective than older ones.",
+        "New antibiotics are likely to be used sparingly, which limits sales.",
+        "Governments have banned work on new antibiotic classes.",
+        "Bacteria become resistant to new antibiotics immediately."
+      ],
+      "answer": 1,
+      "explanation": "The passage says commercial incentives are weak because a new antibiotic is 'held in reserve and used sparingly', which limits sales. None of the other options appear in the passage.",
+      "trap": "Choosing an option that sounds scientific but isn't stated. Look for the reason the passage actually gives."
+    },
+    {
+      "id": "vr-5-01",
+      "level": 5,
+      "stimulus": "vr-5",
+      "skill": "true-false-cant-tell",
+      "prompt": "In a double-blind trial, only the participants are unaware of which treatment they received.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The passage says 'neither participants nor the researchers assessing them' know who received which. The researchers are also unaware, so 'only the participants' is False.",
+      "trap": "Missing that both groups are 'blind'. That's what 'double' means."
+    },
+    {
+      "id": "vr-5-02",
+      "level": 5,
+      "stimulus": "vr-5",
+      "skill": "inference",
+      "prompt": "Based on the passage, which outcome would a placebo be LEAST likely to improve?",
+      "options": [
+        "A patient's self-reported nausea",
+        "A patient's level of tiredness",
+        "The size of a tumour",
+        "A patient's rating of their headache"
+      ],
+      "answer": 2,
+      "explanation": "Placebo responses are said to be weakest for objective measures 'such as tumour size'. Nausea, tiredness and pain ratings are subjective, where placebo effects are strongest.",
+      "trap": "Not sorting the options into subjective (self-reported) versus objective (measured) outcomes."
+    },
+    {
+      "id": "vr-5-03",
+      "level": 5,
+      "stimulus": "vr-5",
+      "skill": "true-false-cant-tell",
+      "prompt": "A trial that compares a drug only with a placebo cannot fully show how much of the placebo group's improvement is due to expectation.",
+      "options": [
+        "True",
+        "False",
+        "Can't tell"
+      ],
+      "answer": 0,
+      "explanation": "The passage says that without a third, no-treatment group, a trial 'cannot separate' natural improvement (regression to the mean) from the effect of expectation. A drug-versus-placebo trial has no such group.",
+      "trap": "Not linking two paragraphs. The trial design in paragraph 1 and the missing third group in paragraph 3 together give the answer."
+    },
+    {
+      "id": "vr-5-04",
+      "level": 5,
+      "stimulus": "vr-5",
+      "skill": "inference",
+      "prompt": "Which of the following, if true, would most weaken the critics' objection to open-label placebo trials?",
+      "options": [
+        "The improvements were also seen in objective measures, such as fewer hospital visits, that don't rely on patients' own reports.",
+        "The trials were all run at a single hospital.",
+        "Participants were paid for taking part.",
+        "Symptoms of irritable bowel syndrome naturally come and go."
+      ],
+      "answer": 0,
+      "explanation": "The critics' worry is that self-reported improvements may reflect a wish to please researchers. Objective measures that don't depend on self-report would get around that worry. Option D would actually support a different criticism (regression to the mean).",
+      "trap": "Not pinning down exactly what the objection is first. Name the objection, then find the option that addresses it."
+    }
+  ]
+}

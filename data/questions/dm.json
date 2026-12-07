@@ -1,0 +1,306 @@
+{
+  "subtest": "DM",
+  "stimuli": {},
+  "questions": [
+    {
+      "id": "dm-1-01",
+      "level": 1,
+      "skill": "deduction",
+      "prompt": "All the students in the chess club are in Year 8. Mia is in the chess club.\n\nWhich of the following must be true?",
+      "options": [
+        "Mia is in Year 8.",
+        "Everyone in Year 8 is in the chess club.",
+        "Mia is good at chess.",
+        "Mia is in Year 7."
+      ],
+      "answer": 0,
+      "explanation": "Everyone in the club is in Year 8, and Mia is in the club, so Mia must be in Year 8. The statement doesn't work in reverse: not everyone in Year 8 has to be in the club.",
+      "trap": "Option B flips the statement around. 'All A are B' does not mean 'all B are A'."
+    },
+    {
+      "id": "dm-1-02",
+      "level": 1,
+      "skill": "puzzle",
+      "prompt": "Four friends – Ava, Ben, Cal and Dee – stand in a line. Ava is first. Dee is last. Ben is not standing next to Ava.\n\nWho is second in line?",
+      "options": [
+        "Ben",
+        "Cal",
+        "Dee",
+        "It cannot be worked out"
+      ],
+      "answer": 1,
+      "explanation": "Places 1 and 4 are taken by Ava and Dee. Ben can't be 2nd because that is next to Ava, so Ben is 3rd. That leaves Cal in 2nd.",
+      "trap": "Not sketching the line. Draw four boxes and fill in the fixed positions first."
+    },
+    {
+      "id": "dm-1-03",
+      "level": 1,
+      "skill": "arguments",
+      "prompt": "Should the school canteen stop selling soft drinks?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – soft drinks are high in sugar, and removing them would cut students' sugar intake during the school day.",
+        "Yes – some students don't like the taste of soft drinks.",
+        "Yes – other schools have already done it.",
+        "No – the canteen line is too long at lunchtime."
+      ],
+      "answer": 0,
+      "explanation": "A strong argument answers the question directly, gives a relevant and important reason, and isn't just opinion. Option A links the change to a real benefit (less sugar). The others are personal taste, copying others, or off-topic.",
+      "trap": "Choosing an argument you agree with rather than one that's well reasoned and relevant."
+    },
+    {
+      "id": "dm-1-04",
+      "level": 1,
+      "skill": "probability",
+      "prompt": "A bag contains 3 red, 5 blue and 2 green marbles. One marble is taken out without looking.\n\nWhich colour is it most likely to be?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "All colours are equally likely"
+      ],
+      "answer": 1,
+      "explanation": "There are more blue marbles (5 out of 10) than any other colour, so blue is the most likely. Its probability is 5/10 = 1/2.",
+      "trap": "Thinking every colour is equally likely just because there are three colours. Count the marbles, not the colours."
+    },
+    {
+      "id": "dm-2-01",
+      "level": 2,
+      "skill": "venn",
+      "prompt": "In a class of 30 students, 18 play a sport, 12 play a musical instrument, and 5 do both.\n\nHow many students do neither?",
+      "options": [
+        "0",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Students doing at least one = 18 + 12 − 5 = 25. You subtract the 5 because they were counted twice. Neither = 30 − 25 = 5.",
+      "trap": "Adding 18 + 12 = 30 and forgetting the 5 who were counted in both groups."
+    },
+    {
+      "id": "dm-2-02",
+      "level": 2,
+      "skill": "deduction",
+      "prompt": "Some dogs in the shelter are brown. All brown animals in the shelter have been vaccinated.\n\nWhich conclusion must be true?",
+      "options": [
+        "All dogs in the shelter have been vaccinated.",
+        "Some dogs in the shelter have been vaccinated.",
+        "Every vaccinated animal in the shelter is brown.",
+        "No cats in the shelter are brown."
+      ],
+      "answer": 1,
+      "explanation": "The brown dogs are brown animals, so they've been vaccinated. That means at least some dogs are vaccinated. We know nothing about the non-brown dogs or about cats.",
+      "trap": "Jumping from 'some' to 'all'. Only the brown dogs are covered by the second statement."
+    },
+    {
+      "id": "dm-2-03",
+      "level": 2,
+      "skill": "puzzle",
+      "prompt": "Sam is taller than Jo. Kim is shorter than Jo. Lee is taller than Sam.\n\nWho is the second tallest?",
+      "options": [
+        "Lee",
+        "Sam",
+        "Jo",
+        "Kim"
+      ],
+      "answer": 1,
+      "explanation": "Put them in order: Lee > Sam > Jo > Kim. So Sam is second tallest.",
+      "trap": "Trying to hold it all in your head. Write the names in a line as you read each clue."
+    },
+    {
+      "id": "dm-2-04",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Should students be given less homework?\n\nSelect the strongest argument.",
+      "options": [
+        "No – regular homework helps students practise and remember what they learn in class.",
+        "No – teachers have always set homework.",
+        "No – parents like to see what their children are doing.",
+        "No – students would just spend the time on video games."
+      ],
+      "answer": 0,
+      "explanation": "Option A gives a direct, important reason tied to learning. B relies on tradition, C is a minor side benefit, and D is a sweeping generalisation about all students.",
+      "trap": "Option D sounds convincing, but generalisations ('students would just…') weaken an argument."
+    },
+    {
+      "id": "dm-3-01",
+      "level": 3,
+      "skill": "probability",
+      "prompt": "A fair six-sided die is rolled twice.\n\nWhat is the probability that both rolls are a 6?",
+      "options": [
+        "1/6",
+        "1/12",
+        "1/36",
+        "1/3"
+      ],
+      "answer": 2,
+      "explanation": "Each roll has a 1/6 chance of a 6. For two independent events both happening, multiply: 1/6 × 1/6 = 1/36.",
+      "trap": "Adding the probabilities (1/6 + 1/6 = 1/3) instead of multiplying. 'Both' means multiply."
+    },
+    {
+      "id": "dm-3-02",
+      "level": 3,
+      "skill": "puzzle",
+      "prompt": "Five runners finished a race. Priya finished before Tom but after Ana. Leo finished last. Ben finished immediately after Tom.\n\nWho finished second?",
+      "options": [
+        "Ana",
+        "Priya",
+        "Tom",
+        "Ben"
+      ],
+      "answer": 1,
+      "explanation": "Leo is 5th. The remaining order must be Ana, then Priya, then Tom, then Ben (straight after Tom). That fills places 1–4 as Ana, Priya, Tom, Ben, so Priya is 2nd.",
+      "trap": "Not placing the fixed clue (Leo last) first. Start with the most certain clue and build around it."
+    },
+    {
+      "id": "dm-3-03",
+      "level": 3,
+      "skill": "venn",
+      "prompt": "At a holiday camp of 40 children, 22 chose swimming, 15 chose archery, and 8 chose both. The rest chose neither.\n\nHow many children chose exactly one of the two activities?",
+      "options": [
+        "21",
+        "29",
+        "11",
+        "37"
+      ],
+      "answer": 0,
+      "explanation": "Only swimming = 22 − 8 = 14. Only archery = 15 − 8 = 7. Exactly one = 14 + 7 = 21.",
+      "trap": "Giving 29, which is the number who chose at least one (22 + 15 − 8). 'Exactly one' leaves out the 8 who did both."
+    },
+    {
+      "id": "dm-3-04",
+      "level": 3,
+      "skill": "assumptions",
+      "prompt": "\"Our town library had more visitors this year than last year, so more people in our town must be reading books.\"\n\nWhich assumption does this argument depend on?",
+      "options": [
+        "People who visit the library go there to read or borrow books.",
+        "The library is the only place to get books.",
+        "The town's population has gone down.",
+        "Libraries are better than bookshops."
+      ],
+      "answer": 0,
+      "explanation": "If visitors came for something else (Wi-Fi, events, the air-conditioning), more visitors wouldn't mean more reading. So the argument relies on visitors actually reading or borrowing books.",
+      "trap": "Option B sounds related but the argument doesn't need it. Test each option: if it were false, would the argument fall apart?"
+    },
+    {
+      "id": "dm-4-01",
+      "level": 4,
+      "skill": "deduction",
+      "prompt": "All doctors at the clinic speak English. Some doctors at the clinic speak Mandarin. Nobody at the clinic who speaks Mandarin is a receptionist.\n\nWhich conclusion must be true?",
+      "options": [
+        "Some people at the clinic speak both English and Mandarin.",
+        "All receptionists at the clinic speak English.",
+        "No doctor at the clinic is a receptionist.",
+        "Everyone at the clinic who speaks Mandarin is a doctor."
+      ],
+      "answer": 0,
+      "explanation": "The Mandarin-speaking doctors are doctors, so they also speak English. So at least some people speak both. Nothing tells us what languages receptionists speak, or whether there are non-doctor Mandarin speakers.",
+      "trap": "Option C feels right, but only Mandarin-speaking doctors are ruled out as receptionists. We know nothing about the others."
+    },
+    {
+      "id": "dm-4-02",
+      "level": 4,
+      "skill": "probability",
+      "prompt": "In a group of 50 students, 20 wear glasses. Of those who wear glasses, 8 are left-handed. Of those who don't wear glasses, 6 are left-handed.\n\nA left-handed student is chosen at random. What is the probability that they wear glasses?",
+      "options": [
+        "8/50",
+        "4/7",
+        "2/5",
+        "14/50"
+      ],
+      "answer": 1,
+      "explanation": "We already know the student is left-handed, so only count left-handed students: 8 + 6 = 14. Of these, 8 wear glasses, so 8/14 = 4/7.",
+      "trap": "Dividing by the wrong total (8/50 or 14/50). The condition (left-handed) shrinks the group you choose from."
+    },
+    {
+      "id": "dm-4-03",
+      "level": 4,
+      "skill": "puzzle",
+      "prompt": "Asha, Bilal, Chen and Dana sit around a square table, one on each side, facing the centre. Asha sits opposite Chen. Bilal sits on Asha's immediate left.\n\nWho sits on Chen's immediate left?",
+      "options": [
+        "Asha",
+        "Bilal",
+        "Dana",
+        "It cannot be worked out"
+      ],
+      "answer": 2,
+      "explanation": "Put Asha at the bottom facing up; her left is the left side, so Bilal is there. Chen is at the top facing down, and Dana takes the last seat on the right side. Chen faces down, so his left hand points to the right side, where Dana is.",
+      "trap": "Forgetting that people facing each other have their left and right swapped. Draw it and imagine sitting in each seat."
+    },
+    {
+      "id": "dm-4-04",
+      "level": 4,
+      "skill": "arguments",
+      "prompt": "Should it be compulsory for all teenagers to learn first aid at school?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – first aid can save lives in emergencies, and teaching it at school would reach almost every young person.",
+        "Yes – some teenagers want to become doctors.",
+        "No – first aid lessons are boring.",
+        "No – some students may forget the skills, so teaching them is pointless."
+      ],
+      "answer": 0,
+      "explanation": "Option A gives a significant benefit and explains why school is the right place. B applies to only some students, C is opinion, and D overstates its point: forgetting can be fixed with refreshers, so it isn't 'pointless'.",
+      "trap": "Option D contains a real concern, but it leaps to an extreme conclusion."
+    },
+    {
+      "id": "dm-5-01",
+      "level": 5,
+      "skill": "puzzle",
+      "prompt": "A three-digit code uses three different digits from 1 to 5. The first digit is odd. The digits add up to 9. The last digit is greater than the middle digit.\n\nHow many possible codes are there?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Sets of three different digits from 1–5 adding to 9: {1,3,5} and {2,3,4}. For {1,3,5}, any digit can go first (all odd), and the other two can only go one way (smaller in the middle), giving 135, 315 and 513. For {2,3,4}, only 3 can go first, giving 324. That makes 4 in total.",
+      "trap": "Missing the second set {2,3,4}, or forgetting that each set has several valid orders."
+    },
+    {
+      "id": "dm-5-02",
+      "level": 5,
+      "skill": "probability",
+      "prompt": "A box contains 4 red and 2 blue counters. Two counters are drawn without replacement.\n\nWhat is the probability that they are different colours?",
+      "options": [
+        "8/15",
+        "4/9",
+        "1/3",
+        "2/5"
+      ],
+      "answer": 0,
+      "explanation": "There are two ways to get different colours. Red then blue: 4/6 × 2/5 = 8/30. Blue then red: 2/6 × 4/5 = 8/30. Total = 16/30 = 8/15.",
+      "trap": "Counting only one order (red then blue). 'Different colours' can happen two ways."
+    },
+    {
+      "id": "dm-5-03",
+      "level": 5,
+      "skill": "venn",
+      "prompt": "60 Year 10 students were asked which subjects they enjoy. 30 enjoy Science, 25 enjoy English and 28 enjoy Maths. 10 enjoy both Science and English, 12 enjoy both Science and Maths, and 8 enjoy both English and Maths (each of these counts includes the 4 students who enjoy all three).\n\nHow many students enjoy none of the three?",
+      "options": [
+        "3",
+        "7",
+        "0",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "At least one = 30 + 25 + 28 − 10 − 12 − 8 + 4 = 57. You add the 4 back because subtracting the pairs removed them once too often. None = 60 − 57 = 3.",
+      "trap": "Forgetting to add back the 'all three' group, which gives 53 and an answer of 7."
+    },
+    {
+      "id": "dm-5-04",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "A hospital introduced a new hand-washing reminder system. Over the following year, infection rates fell by 20%. The manager concludes that the reminder system caused the fall.\n\nWhich of the following, if true, most weakens this conclusion?",
+      "options": [
+        "Staff said they found the reminders helpful.",
+        "In the same year, the hospital opened a better-ventilated ward and started screening all new patients for infections.",
+        "Infection rates are measured every month.",
+        "The reminder system was expensive to install."
+      ],
+      "answer": 1,
+      "explanation": "Option B offers other changes that could explain the fall, so we can't be sure the reminders caused it. A slightly supports the conclusion, and C and D are irrelevant to cause.",
+      "trap": "Choosing an irrelevant fact (cost) instead of an alternative explanation. To weaken 'X caused Y', look for another possible cause."
+    }
+  ]
+}

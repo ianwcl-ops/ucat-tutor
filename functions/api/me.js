@@ -1,0 +1,45 @@
+import { db, handler, json } from "../../lib/db.js";
+import { requireStudent } from "../../lib/auth.js";
+import { getLevels } from "../../lib/adaptive.js";
+import { SUBTESTS } from "../../lib/bank.js";
+
+// Home screen data: name, level per subtest, simple progress stats.
+export const onRequestGet = handler(async ({ request, env }) => {
+  await requireStudent(request, env);
+  const DB = await db(env);
+  const levels = await getLevels(DB, env);
+  const weekAgo = Date.now() - 7 * 864e5;
+  const done = await DB.prepare("SELECT COUNT(*) n FROM sessions WHERE finished_at IS NOT NULL").first();
+  const week = await DB.prepare("SELECT COUNT(*) n FROM sessions WHERE finished_at > ?").bind(weekAgo).first();
+  const days = (
+    await DB.prepare("SELECT DISTINCT date(finished_at/1000, 'unixepoch', '+11 hours') d FROM sessions WHERE finished_at IS NOT NULL ORDER BY d DESC LIMIT 60").all()
+  ).results.map((r) => r.d);
+  const toReview = await DB.prepare(
+    `SELECT COUNT(*) n FROM attempts a JOIN (SELECT question_id, MAX(created_at) m FROM attempts GROUP BY question_id) l
+     ON a.question_id = l.question_id AND a.created_at = l.m WHERE a.correct = 0`
+  ).first();
+  return json({
+    name: env.STUDENT_NAME || "there",
+    subtests: Object.entries(SUBTESTS).map(([k, v]) => ({ key: k, ...v, level: levels[k].level })),
+    sessionsDone: done.n,
+    sessionsThisWeek: week.n,
+    streak: streakDays(days),
+    toReview: toReview.n,
+  });
+});
+
+// Consecutive days (Sydney time) with at least one finished session, ending today or yesterday.
+function streakDays(days) {
+  if (!days.length) return 0;
+  const fmt = (t) => new Date(t + 11 * 3600e3).toISOString().slice(0, 10);
+  let cursor = Date.now();
+  if (days[0] !== fmt(cursor)) cursor -= 864e5;
+  let n = 0;
+  for (const d of days) {
+    if (d === fmt(cursor)) {
+      n++;
+      cursor -= 864e5;
+    } else break;
+  }
+  return n;
+}

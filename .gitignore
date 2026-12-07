@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.dev.vars
+factory/inbox/
+factory/logs/
+factory/review/
+factory/rejected/

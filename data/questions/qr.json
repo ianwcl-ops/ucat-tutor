@@ -1,0 +1,486 @@
+{
+  "subtest": "QR",
+  "stimuli": {
+    "qr-1": {
+      "title": "Canteen prices",
+      "text": "The school canteen price list:",
+      "table": {
+        "headers": [
+          "Item",
+          "Price"
+        ],
+        "rows": [
+          [
+            "Sandwich",
+            "$4.50"
+          ],
+          [
+            "Juice",
+            "$2.20"
+          ],
+          [
+            "Fruit cup",
+            "$1.80"
+          ],
+          [
+            "Muffin",
+            "$3.00"
+          ]
+        ]
+      }
+    },
+    "qr-2": {
+      "title": "Running club",
+      "text": "Distances run each week by two members of a running club (km):",
+      "table": {
+        "headers": [
+          "Week",
+          "Amy",
+          "Raj"
+        ],
+        "rows": [
+          [
+            "1",
+            "5.0",
+            "6.0"
+          ],
+          [
+            "2",
+            "6.5",
+            "6.0"
+          ],
+          [
+            "3",
+            "7.0",
+            "7.0"
+          ],
+          [
+            "4",
+            "8.5",
+            "10.0"
+          ]
+        ]
+      }
+    },
+    "qr-3": {
+      "title": "Road trip to Canberra",
+      "text": "A family drives from Sydney to Canberra, which is 285 km each way. Their car uses 7.5 litres of fuel per 100 km. Fuel costs $1.96 per litre.",
+      "table": null
+    },
+    "qr-4": {
+      "title": "Hospital clinics",
+      "text": "Patients seen at two hospital clinics in one week, and the average length of each consultation:",
+      "table": {
+        "headers": [
+          "Clinic",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Avg consultation"
+        ],
+        "rows": [
+          [
+            "A",
+            "42",
+            "38",
+            "45",
+            "40",
+            "35",
+            "12 min"
+          ],
+          [
+            "B",
+            "30",
+            "36",
+            "33",
+            "39",
+            "42",
+            "15 min"
+          ]
+        ]
+      }
+    },
+    "qr-5": {
+      "title": "School fundraiser",
+      "text": "Results of a school fundraising drive:",
+      "table": {
+        "headers": [
+          "Year",
+          "Students",
+          "Participation",
+          "Average raised per participant"
+        ],
+        "rows": [
+          [
+            "7",
+            "180",
+            "60%",
+            "$25"
+          ],
+          [
+            "8",
+            "200",
+            "45%",
+            "$30"
+          ],
+          [
+            "9",
+            "120",
+            "75%",
+            "$20"
+          ],
+          [
+            "10",
+            "150",
+            "40%",
+            "$50"
+          ]
+        ]
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "qr-1-01",
+      "level": 1,
+      "stimulus": "qr-1",
+      "skill": "arithmetic",
+      "prompt": "How much do a sandwich and a juice cost together?",
+      "options": [
+        "$6.20",
+        "$6.50",
+        "$6.70",
+        "$6.90",
+        "$7.00"
+      ],
+      "answer": 2,
+      "explanation": "$4.50 + $2.20 = $6.70.",
+      "trap": "Adding the cents carelessly. Line up the decimal points."
+    },
+    {
+      "id": "qr-1-02",
+      "level": 1,
+      "stimulus": "qr-1",
+      "skill": "arithmetic",
+      "prompt": "Leo buys 2 muffins and pays with a $10 note. How much change does he get?",
+      "options": [
+        "$3.00",
+        "$4.00",
+        "$5.00",
+        "$6.00",
+        "$7.00"
+      ],
+      "answer": 1,
+      "explanation": "2 × $3.00 = $6.00. Change = $10.00 − $6.00 = $4.00.",
+      "trap": "Choosing $6.00, which is the cost, not the change. Re-read what the question asks for."
+    },
+    {
+      "id": "qr-1-03",
+      "level": 1,
+      "stimulus": "qr-1",
+      "skill": "arithmetic",
+      "prompt": "What is the cost of 3 fruit cups?",
+      "options": [
+        "$3.60",
+        "$4.80",
+        "$5.40",
+        "$5.80",
+        "$6.00"
+      ],
+      "answer": 2,
+      "explanation": "3 × $1.80 = $5.40. Quick method: 3 × $2 = $6, minus 3 × 20c = 60c, gives $5.40.",
+      "trap": "Mental maths slips. Round to an easy number, then adjust."
+    },
+    {
+      "id": "qr-1-04",
+      "level": 1,
+      "stimulus": "qr-1",
+      "skill": "percentages",
+      "prompt": "On Fridays, everything is 10% off. How much does a sandwich cost on a Friday?",
+      "options": [
+        "$3.50",
+        "$4.00",
+        "$4.05",
+        "$4.40",
+        "$4.95"
+      ],
+      "answer": 2,
+      "explanation": "10% of $4.50 = $0.45. $4.50 − $0.45 = $4.05.",
+      "trap": "Taking off $0.50 or $1 instead of 10%. Find 10% by moving the decimal point one place left."
+    },
+    {
+      "id": "qr-2-01",
+      "level": 2,
+      "stimulus": "qr-2",
+      "skill": "arithmetic",
+      "prompt": "What is the total distance Amy ran over the 4 weeks?",
+      "options": [
+        "25.0 km",
+        "26.5 km",
+        "27.0 km",
+        "28.0 km",
+        "29.0 km"
+      ],
+      "answer": 2,
+      "explanation": "5.0 + 6.5 + 7.0 + 8.5 = 27.0 km. Pair the decimals: 6.5 + 8.5 = 15, then 15 + 5 + 7 = 27.",
+      "trap": "Reading Raj's column by mistake. Check the column header before adding."
+    },
+    {
+      "id": "qr-2-02",
+      "level": 2,
+      "stimulus": "qr-2",
+      "skill": "averages",
+      "prompt": "What was Raj's mean (average) weekly distance?",
+      "options": [
+        "7.00 km",
+        "7.25 km",
+        "7.50 km",
+        "7.75 km",
+        "8.00 km"
+      ],
+      "answer": 1,
+      "explanation": "Total = 6.0 + 6.0 + 7.0 + 10.0 = 29.0 km. Mean = 29.0 ÷ 4 = 7.25 km.",
+      "trap": "Dividing by the wrong number of weeks. Count the data points: there are 4."
+    },
+    {
+      "id": "qr-2-03",
+      "level": 2,
+      "stimulus": "qr-2",
+      "skill": "percentages",
+      "prompt": "By what percentage did Amy's weekly distance increase from Week 1 to Week 4?",
+      "options": [
+        "35%",
+        "50%",
+        "60%",
+        "70%",
+        "170%"
+      ],
+      "answer": 3,
+      "explanation": "Increase = 8.5 − 5.0 = 3.5 km. Percentage increase = 3.5 ÷ 5.0 × 100 = 70%.",
+      "trap": "Choosing 170%, which is the new distance as a percentage of the old. Percentage increase uses the change ÷ the original."
+    },
+    {
+      "id": "qr-2-04",
+      "level": 2,
+      "stimulus": "qr-2",
+      "skill": "data-reading",
+      "prompt": "In which week was the difference between Amy's and Raj's distances the greatest?",
+      "options": [
+        "Week 1",
+        "Week 2",
+        "Week 3",
+        "Week 4",
+        "Weeks 1 and 4 equally"
+      ],
+      "answer": 3,
+      "explanation": "Differences: Week 1 = 1.0, Week 2 = 0.5, Week 3 = 0.0, Week 4 = 1.5 km. Week 4 is the largest.",
+      "trap": "Choosing the week with the biggest single number instead of the biggest gap."
+    },
+    {
+      "id": "qr-3-01",
+      "level": 3,
+      "stimulus": "qr-3",
+      "skill": "rates",
+      "prompt": "How much fuel is used for a one-way trip, to the nearest litre?",
+      "options": [
+        "19 L",
+        "20 L",
+        "21 L",
+        "22 L",
+        "23 L"
+      ],
+      "answer": 2,
+      "explanation": "Fuel = 285 ÷ 100 × 7.5 = 2.85 × 7.5 = 21.375 L, which rounds to 21 L.",
+      "trap": "Dividing by 7.5 instead of multiplying. The rate is litres per 100 km, so multiply the distance (in hundreds of km) by the rate."
+    },
+    {
+      "id": "qr-3-02",
+      "level": 3,
+      "stimulus": "qr-3",
+      "skill": "rates",
+      "prompt": "What is the fuel cost of the return trip, to the nearest dollar?",
+      "options": [
+        "$80",
+        "$82",
+        "$84",
+        "$86",
+        "$88"
+      ],
+      "answer": 2,
+      "explanation": "Return = 570 km. Fuel = 5.7 × 7.5 = 42.75 L. Cost = 42.75 × $1.96 = $83.79, which rounds to $84.",
+      "trap": "Forgetting 'return' means both ways. Always double the distance for a return trip."
+    },
+    {
+      "id": "qr-3-03",
+      "level": 3,
+      "stimulus": "qr-3",
+      "skill": "speed-distance-time",
+      "prompt": "If the family's average speed is 95 km/h, how long does the one-way trip take?",
+      "options": [
+        "2 h 30 min",
+        "2 h 45 min",
+        "3 h",
+        "3 h 15 min",
+        "3 h 30 min"
+      ],
+      "answer": 2,
+      "explanation": "Time = distance ÷ speed = 285 ÷ 95 = 3 hours.",
+      "trap": "Mixing up the formula. Remember: Time = Distance ÷ Speed."
+    },
+    {
+      "id": "qr-3-04",
+      "level": 3,
+      "stimulus": "qr-3",
+      "skill": "percentages",
+      "prompt": "If the fuel price rises by 15%, what is the new price per litre, to the nearest cent?",
+      "options": [
+        "$2.11",
+        "$2.21",
+        "$2.25",
+        "$2.29",
+        "$2.31"
+      ],
+      "answer": 2,
+      "explanation": "$1.96 × 1.15 = $2.254, which rounds to $2.25. Quick check: 10% = 19.6c and 5% = 9.8c, so the rise is 29.4c.",
+      "trap": "Adding 15 cents instead of 15%, which gives $2.11."
+    },
+    {
+      "id": "qr-4-01",
+      "level": 4,
+      "stimulus": "qr-4",
+      "skill": "percentages",
+      "prompt": "What percentage of all patients seen across both clinics during the week were seen by Clinic A, to the nearest whole percent?",
+      "options": [
+        "47%",
+        "50%",
+        "52%",
+        "53%",
+        "55%"
+      ],
+      "answer": 3,
+      "explanation": "Clinic A total = 42 + 38 + 45 + 40 + 35 = 200. Clinic B total = 30 + 36 + 33 + 39 + 42 = 180. 200 ÷ 380 × 100 = 52.6%, which rounds to 53%.",
+      "trap": "Rounding down to 52%, or dividing A by B (200 ÷ 180) instead of A by the total."
+    },
+    {
+      "id": "qr-4-02",
+      "level": 4,
+      "stimulus": "qr-4",
+      "skill": "rates",
+      "prompt": "Using the average consultation length, how much time did Clinic B spend in consultations on Wednesday?",
+      "options": [
+        "7 h 45 min",
+        "8 h",
+        "8 h 15 min",
+        "8 h 25 min",
+        "9 h"
+      ],
+      "answer": 2,
+      "explanation": "33 patients × 15 min = 495 min. 495 ÷ 60 = 8.25 h = 8 h 15 min.",
+      "trap": "Converting 8.25 h to '8 h 25 min'. A decimal 0.25 h is a quarter of an hour, which is 15 minutes."
+    },
+    {
+      "id": "qr-4-03",
+      "level": 4,
+      "stimulus": "qr-4",
+      "skill": "percentages",
+      "prompt": "Clinic A wants to see 15% more patients next week. How many patients per day is that on average (5-day week)?",
+      "options": [
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "This week = 200 patients. 200 × 1.15 = 230. 230 ÷ 5 = 46 per day.",
+      "trap": "Using one day's figure instead of the weekly total. Work with totals, then divide."
+    },
+    {
+      "id": "qr-4-04",
+      "level": 4,
+      "stimulus": "qr-4",
+      "skill": "ratios",
+      "prompt": "What is the ratio of Clinic A's total weekly consultation time to Clinic B's, in simplest form?",
+      "options": [
+        "10:9",
+        "8:9",
+        "9:8",
+        "4:5",
+        "2:3"
+      ],
+      "answer": 1,
+      "explanation": "A: 200 × 12 = 2,400 min. B: 180 × 15 = 2,700 min. 2,400 : 2,700 = 24 : 27 = 8 : 9.",
+      "trap": "Using patient numbers (200:180 = 10:9) instead of time. The question asks about consultation time."
+    },
+    {
+      "id": "qr-5-01",
+      "level": 5,
+      "stimulus": "qr-5",
+      "skill": "data-reading",
+      "prompt": "Which year group raised the most money?",
+      "options": [
+        "Year 7",
+        "Year 8",
+        "Year 9",
+        "Year 10",
+        "Years 7 and 8 equally"
+      ],
+      "answer": 3,
+      "explanation": "Money = students × participation × average. Y7: 108 × $25 = $2,700. Y8: 90 × $30 = $2,700. Y9: 90 × $20 = $1,800. Y10: 60 × $50 = $3,000. Year 10 raised the most.",
+      "trap": "Picking the year with the most students (Year 8) or the highest participation rate (Year 9). You need all three columns."
+    },
+    {
+      "id": "qr-5-02",
+      "level": 5,
+      "stimulus": "qr-5",
+      "skill": "percentages",
+      "prompt": "What percentage of all students across the four year groups took part, to the nearest whole percent?",
+      "options": [
+        "52%",
+        "53%",
+        "54%",
+        "55%",
+        "57%"
+      ],
+      "answer": 2,
+      "explanation": "Participants = 108 + 90 + 90 + 60 = 348. Students = 180 + 200 + 120 + 150 = 650. 348 ÷ 650 × 100 = 53.54%, which rounds to 54%.",
+      "trap": "Averaging the four percentages ((60 + 45 + 75 + 40) ÷ 4 = 55%). That ignores that the year groups are different sizes, so work with actual numbers of students."
+    },
+    {
+      "id": "qr-5-03",
+      "level": 5,
+      "stimulus": "qr-5",
+      "skill": "percentages",
+      "prompt": "The school's target was $12,000. What percentage of the target was raised?",
+      "options": [
+        "80%",
+        "85%",
+        "88%",
+        "90%",
+        "118%"
+      ],
+      "answer": 1,
+      "explanation": "Total = $2,700 + $2,700 + $1,800 + $3,000 = $10,200. $10,200 ÷ $12,000 × 100 = 85%.",
+      "trap": "Dividing the target by the amount raised (118%). The thing you want a 'percentage of' goes on the bottom."
+    },
+    {
+      "id": "qr-5-04",
+      "level": 5,
+      "stimulus": "qr-5",
+      "skill": "percentages",
+      "prompt": "If Year 9's participation rose to 90% and the average raised per participant stayed the same, by how much would the total raised increase?",
+      "options": [
+        "$300",
+        "$360",
+        "$400",
+        "$480",
+        "$2,160"
+      ],
+      "answer": 1,
+      "explanation": "New participants = 120 × 90% = 108, compared with 90 before, so 18 more. 18 × $20 = $360.",
+      "trap": "Giving the new Year 9 total ($2,160) instead of the increase. Check whether the question asks for a total or a change."
+    }
+  ]
+}

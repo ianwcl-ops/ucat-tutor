@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local testing only. Never commit .dev.vars.
+STUDENT_NAME=Chloe
+STUDENT_PIN=123456
+SESSION_SECRET=local-dev-secret-change-me-1234
+DEV_PARENT_BYPASS=1
