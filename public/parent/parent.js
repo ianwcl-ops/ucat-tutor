@@ -16,13 +16,49 @@ const sq = (k, name, size = 20) => `<span class="icon-sq g-${k}">${icon(name || 
 
 let data, pinInfo = { pinSet: true }, filter = { subtest: "ALL", open: true };
 
+// Parent sign-in (password mode). The token is kept on this device only.
+const tok = {
+  get() { try { return localStorage.getItem("ucat.parent"); } catch { return null; } },
+  set(v) { try { v ? localStorage.setItem("ucat.parent", v) : localStorage.removeItem("ucat.parent"); } catch {} },
+};
+const authed = (url, opts = {}) => fetch(url, { ...opts, headers: { "content-type": "application/json", ...(tok.get() ? { authorization: `Bearer ${tok.get()}` } : {}), ...(opts.headers || {}) } });
+
 async function load() {
-  const [res, pinRes] = await Promise.all([fetch("/api/parent/summary"), fetch("/api/parent/pin")]);
+  const [res, pinRes] = await Promise.all([authed("/api/parent/summary"), authed("/api/parent/pin")]);
   const body = await res.json().catch(() => ({}));
+  if (res.status === 401) { tok.set(null); return signIn(); }
   if (!res.ok) { $app.innerHTML = `<div class="error">${esc(body.error || "Couldn't load the dashboard.")}</div>`; return; }
   data = body;
   if (pinRes.ok) pinInfo = await pinRes.json();
   render();
+}
+
+async function signIn(message = "") {
+  const st = await fetch("/api/parent/login").then((r) => r.json()).catch(() => ({ passwordSet: true }));
+  const create = !st.passwordSet;
+  $app.innerHTML = `
+    <section class="pin-wrap"><form class="pin-card glass" autocomplete="on">
+      <div class="avatar">${icon("lock", 36, 2.2)}</div>
+      <div class="eyebrow">UCAT Prep · Parents</div>
+      <h1 style="margin-top:4px">${create ? "Create a parent password" : "Parent sign-in"}</h1>
+      <p class="muted" style="font-size:14px;margin:6px 0 18px">${create ? "This protects the progress page and lets you set Chloe's PIN. Use at least 8 characters, and share it only with her parents." : "Enter the parent password."}</p>
+      <input type="text" name="username" value="parent" autocomplete="username" hidden>
+      <input class="pw" type="password" name="password" autocomplete="${create ? "new-password" : "current-password"}" placeholder="Password" required minlength="${create ? 8 : 1}">
+      ${create ? `<input class="pw" type="password" name="confirm" autocomplete="new-password" placeholder="Type it again" required minlength="8">` : ""}
+      <div class="pin-err" style="margin:10px 0">${esc(message)}</div>
+      <button class="btn" type="submit" style="width:100%">${create ? "Create password" : "Sign in"}</button>
+    </form></section>`;
+  $app.querySelector("form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = e.target, err = $app.querySelector(".pin-err");
+    if (create && f.password.value !== f.confirm.value) { err.textContent = "The two passwords don't match."; return; }
+    const res = await fetch("/api/parent/login", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: f.password.value, create }) });
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok) { err.textContent = body.error || "Couldn't sign in."; return; }
+    tok.set(body.token);
+    $app.innerHTML = `<div class="loading">Loading progress…</div>`;
+    load();
+  });
 }
 
 function weeklyChart(weeks) {
@@ -87,7 +123,7 @@ function render() {
   const d = data, t = d.totals;
   const head = `<header class="p-head">
       <div class="who"><div class="avatar">${esc(d.student[0])}</div><div><div class="eyebrow">Parent view</div><h1>${esc(d.student)}'s progress</h1></div></div>
-      <span class="pill glass viewer"><span class="dotic" style="background:var(--grad)">${icon("lock", 14, 2.2)}</span>${esc(d.viewer)}</span>
+      <button class="pill glass viewer" data-signout title="Sign out on this device"><span class="dotic" style="background:var(--grad)">${icon("out", 14, 2.2)}</span>Sign out</button>
     </header>`;
   if (!t.answered) {
     $app.innerHTML = head + pinPanel() + `<section class="panel glass empty">No practice sessions yet. Once ${esc(d.student)} finishes her first session, her results will show up here.</section>`;
@@ -152,13 +188,14 @@ function render() {
 }
 
 function bindPin() {
+  $app.querySelector("[data-signout]")?.addEventListener("click", () => { tok.set(null); signIn(); });
   const form = $app.querySelector(".pinform");
   if (!form) return;
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const input = form.querySelector("input"), msg = $app.querySelector(".pinmsg");
     if (!/^\d{6}$/.test(input.value)) { msg.textContent = "Please enter exactly 6 digits."; return; }
-    const res = await fetch("/api/parent/pin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ pin: input.value }) });
+    const res = await authed("/api/parent/pin", { method: "POST", body: JSON.stringify({ pin: input.value }) });
     const body = await res.json().catch(() => ({}));
     input.value = "";
     if (res.ok) { pinInfo.pinSet = true; msg.textContent = "✓ PIN saved. Let her know the new PIN in person."; }

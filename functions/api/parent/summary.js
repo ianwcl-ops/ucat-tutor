@@ -5,8 +5,8 @@ import { QUESTIONS, STIMULI, SUBTESTS } from "../../../lib/bank.js";
 
 // Everything the parent dashboard shows, in one request.
 export const onRequestGet = handler(async ({ request, env }) => {
-  const viewer = await requireParent(request, env);
   const DB = await db(env);
+  const viewer = await requireParent(request, env, DB);
   const now = Date.now();
   const sessions = (await DB.prepare("SELECT * FROM sessions WHERE finished_at IS NOT NULL ORDER BY finished_at DESC").all()).results;
   const attempts = (await DB.prepare("SELECT * FROM attempts ORDER BY created_at DESC").all()).results;

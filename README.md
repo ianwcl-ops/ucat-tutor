@@ -33,23 +33,15 @@ Home PC: npm run factory → writer agent → blind checker agent → npm run re
 No secrets are needed. The app creates its own signing key on first use, and a parent sets Chloe's
 6-digit PIN on the parent dashboard (which also lets you change it later, signing her out everywhere).
 
-### 4. Protect the parent dashboard (Cloudflare Access, free)
-1. Dashboard → **Zero Trust**. The first time, choose a team name and the **Free** plan.
-2. **Access → Applications → Add an application → Self-hosted**.
-   - Application domain: `chloe-ucat-7k2m.pages.dev`, path `parent`
-   - Add a second domain entry: same domain, path `api/parent`
-3. Policy: **Allow** · Include → **Emails** → the parents' addresses.
-4. After saving, open the application and copy its **Application Audience (AUD) Tag**.
-5. Back in the Pages variables, add:
+### 4. Parent page
+Go to `https://chloe-ucat-q7m4.pages.dev/parent/`. On the **first visit** you create the parent password
+(8+ characters). From then on, parents sign in with it. In the dashboard you set Chloe's 6-digit PIN, and
+you can change it later. Changing it signs her out on every device.
+Wrong passwords lock the page for 15 minutes after 5 tries.
 
-| Name | Value |
-|---|---|
-| `ACCESS_TEAM_DOMAIN` | `<your-team-name>.cloudflareaccess.com` |
-| `ACCESS_AUD` | the AUD tag |
-| `PARENT_EMAILS` | comma-separated parent emails (a second check) |
-
-Retry the deployment again. Then go to `https://chloe-ucat-7k2m.pages.dev/parent/`, enter their email and get a
-one-time code, then **set Chloe's PIN** in the panel at the top. Until this step is done, the parent pages stay locked.
+*Optional upgrade:* if you later turn on Cloudflare Zero Trust (free plan, needs a card on file), add an Access
+application for the `parent` and `api/parent` paths and set `ACCESS_TEAM_DOMAIN`, `ACCESS_AUD` and
+`PARENT_EMAILS`. The app then uses emailed one-time codes instead of the password.
 
 ### 5. Put it on Chloe's iPad/iPhone
 Open the link in **Safari** → **Share** → **Add to Home Screen** → open it from the icon → enter the PIN once.

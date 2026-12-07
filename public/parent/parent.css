@@ -59,6 +59,8 @@ table.recent td { padding: 9px 8px 9px 0; border-top: 1px solid rgba(124,58,237,
 .pinform { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .pinform input { font: inherit; font-size: 20px; letter-spacing: .4em; width: 190px; padding: 11px 16px; border-radius: 16px; border: 1px solid var(--glass-line); background: rgba(255,255,255,.8); text-align: center; font-family: var(--display); }
 .pinform input:focus { outline: 2px solid #B46CF0; }
+.pw { display: block; width: 100%; font: inherit; font-size: 16px; padding: 13px 16px; border-radius: 16px; border: 1px solid var(--glass-line); background: rgba(255,255,255,.85); margin-bottom: 10px; }
+.pw:focus { outline: 2px solid #B46CF0; }
 .pinmsg { font-size: 14px; font-weight: 600; margin-top: 8px; min-height: 20px; }
 .setup { background: var(--grad-gold); }
 .empty { padding: 26px 0; text-align: center; color: var(--ink-3); font-weight: 600; }
