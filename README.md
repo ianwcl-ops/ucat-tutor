@@ -25,14 +25,13 @@ Home PC: npm run factory → writer agent → blind checker agent → npm run re
    The tables create themselves on first use.
 
 ### 3. Add settings (Pages project → Settings → Variables and secrets, Production)
-| Name | Type | Value |
-|---|---|---|
-| `STUDENT_NAME` | Text | `Chloe` |
-| `STUDENT_PIN` | **Secret** | her 6-digit PIN (not a birthday) |
-| `SESSION_SECRET` | **Secret** | any long random string (40+ characters) |
-| `START_LEVEL` | Text | `2` (optional, 1–5) |
+| Name | Value |
+|---|---|
+| `STUDENT_NAME` | `Chloe` |
+| `START_LEVEL` | `2` (optional, 1–5) |
 
-Then **Deployments → latest → ⋯ → Retry deployment** so the settings take effect.
+No secrets are needed. The app creates its own signing key on first use, and a parent sets Chloe's
+6-digit PIN on the parent dashboard (which also lets you change it later, signing her out everywhere).
 
 ### 4. Protect the parent dashboard (Cloudflare Access, free)
 1. Dashboard → **Zero Trust**. The first time, choose a team name and the **Free** plan.
@@ -49,11 +48,12 @@ Then **Deployments → latest → ⋯ → Retry deployment** so the settings tak
 | `ACCESS_AUD` | the AUD tag |
 | `PARENT_EMAILS` | comma-separated parent emails (a second check) |
 
-Retry the deployment again. Parents go to `https://chloe-ucat-7k2m.pages.dev/parent/`, enter their email and get a
-one-time code. Until this step is done, the parent pages stay locked.
+Retry the deployment again. Then go to `https://chloe-ucat-7k2m.pages.dev/parent/`, enter their email and get a
+one-time code, then **set Chloe's PIN** in the panel at the top. Until this step is done, the parent pages stay locked.
 
 ### 5. Put it on Chloe's iPad/iPhone
 Open the link in **Safari** → **Share** → **Add to Home Screen** → open it from the icon → enter the PIN once.
+The bottom bar has Home, Revisit mistakes, a big Play button for mixed practice, a timer switch and sign out.
 
 ## Topping up questions (home PC)
 
@@ -83,5 +83,5 @@ npm run review -- --approve all  # merges, validates, commits and pushes → liv
 
 ## Local testing
 ```bash
-npm install && cp .dev.vars.example .dev.vars && npm run dev   # http://localhost:8788, PIN 123456
+npm install && cp .dev.vars.example .dev.vars && npm run dev   # http://localhost:8788; set a PIN at /parent/ first
 ```

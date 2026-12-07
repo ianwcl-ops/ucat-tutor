@@ -5,9 +5,10 @@ import { QUESTIONS } from "../../../lib/bank.js";
 
 // POST { sessionId } -> summary for the end-of-session screen.
 export const onRequestPost = handler(async ({ request, env }) => {
-  await requireStudent(request, env);
-  const { sessionId } = await readJson(request);
   const DB = await db(env);
+  await requireStudent(request, env, DB);
+  const { sessionId } = await readJson(request);
+  
   const s = await DB.prepare("SELECT * FROM sessions WHERE id = ?").bind(sessionId).first();
   if (!s) throw new HttpError(404, "Session not found");
   if (!s.finished_at) await DB.prepare("UPDATE sessions SET finished_at = ? WHERE id = ?").bind(Date.now(), sessionId).run();

@@ -5,9 +5,10 @@ import { QUESTIONS } from "../../../lib/bank.js";
 
 // POST { sessionId, questionId, chosen, ms } -> correct answer + explanation.
 export const onRequestPost = handler(async ({ request, env }) => {
-  await requireStudent(request, env);
-  const { sessionId, questionId, chosen, ms } = await readJson(request);
   const DB = await db(env);
+  await requireStudent(request, env, DB);
+  const { sessionId, questionId, chosen, ms } = await readJson(request);
+  
   const s = await DB.prepare("SELECT * FROM sessions WHERE id = ?").bind(sessionId).first();
   if (!s) throw new HttpError(404, "Session not found");
   if (!JSON.parse(s.question_ids).includes(questionId)) throw new HttpError(400, "Question not in this session");

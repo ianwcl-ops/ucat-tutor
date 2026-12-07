@@ -1,164 +1,178 @@
-// UCAT Prep – parent dashboard. Sign-in is handled by Cloudflare Access before this page loads.
+// UCAT Prep – parent dashboard. Cloudflare Access handles sign-in before this page loads.
+import { icon } from "/icons.js";
+
 const $app = document.getElementById("app");
 const $tip = document.getElementById("tip");
-const NAMES = { VR: "Verbal Reasoning", DM: "Decision Making", QR: "Quantitative Reasoning", SJ: "Situational Judgement", MIX: "Mixed" };
+const NAMES = { VR: "Verbal Reasoning", DM: "Decision Making", QR: "Quantitative Reasoning", SJ: "Situational Judgement", MIX: "Mixed", REVIEW: "Revisit mistakes" };
 const LEVELS = ["", "Foundation", "Building", "Developing", "Advanced", "UCAT standard"];
+const SKILL = { "true-false-cant-tell": "True / False / Can't tell", "speed-distance-time": "Speed, distance, time", "data-reading": "Reading data" };
+const nice = (s) => SKILL[s] || String(s || "").replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const fmtDate = (t) => new Date(t).toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "short" });
 const fmtTime = (t) => new Date(t).toLocaleString("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
-const SKILL = { "true-false-cant-tell": "True / False / Can't tell", "speed-distance-time": "Speed, distance, time", "data-reading": "Reading data" };
-const nice = (s) => SKILL[s] || String(s || "").replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
 const pct = (v) => (v == null ? "–" : `${v}%`);
-const ago = (t) => {
-  if (!t) return "Never";
-  const d = Math.floor((Date.now() - t) / 864e5);
-  return d === 0 ? "Today" : d === 1 ? "Yesterday" : `${d} days ago`;
-};
+const ago = (t) => { if (!t) return "No sessions yet"; const d = Math.floor((Date.now() - t) / 864e5); return d === 0 ? "Last: today" : d === 1 ? "Last: yesterday" : `Last: ${d} days ago`; };
+const sq = (k, name, size = 20) => `<span class="icon-sq g-${k}">${icon(name || k, size)}</span>`;
 
-let data, filter = { subtest: "ALL", open: true };
+let data, pinInfo = { pinSet: true }, filter = { subtest: "ALL", open: true };
 
 async function load() {
-  const res = await fetch("/api/parent/summary", { credentials: "include" });
+  const [res, pinRes] = await Promise.all([fetch("/api/parent/summary"), fetch("/api/parent/pin")]);
   const body = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    $app.innerHTML = `<div class="error">${esc(body.error || "Couldn't load the dashboard.")}</div>`;
-    return;
-  }
+  if (!res.ok) { $app.innerHTML = `<div class="error">${esc(body.error || "Couldn't load the dashboard.")}</div>`; return; }
   data = body;
+  if (pinRes.ok) pinInfo = await pinRes.json();
   render();
 }
 
 function weeklyChart(weeks) {
-  const W = 560, H = 200, padL = 28, padB = 26, padT = 18;
+  const W = 560, H = 210, padL = 28, padB = 26, padT = 20;
   const max = Math.max(4, ...weeks.map((w) => w.sessions));
-  const step = Math.ceil(max / 4);
-  const top = step * 4;
+  const step = Math.ceil(max / 4), top = step * 4;
   const bw = (W - padL) / weeks.length;
   const y = (v) => padT + (H - padT - padB) * (1 - v / top);
-  const ticks = [0, 1, 2, 3, 4].map((i) => i * step);
   const bars = weeks.map((w, i) => {
-    const x = padL + i * bw + bw * 0.22, width = bw * 0.56, h = y(0) - y(w.sessions);
+    const x = padL + i * bw + bw * 0.24, width = bw * 0.52, h = y(0) - y(w.sessions);
     const r = Math.min(4, h / 2, width / 2);
-    // Rounded top, square base anchored on the baseline.
-    const path = h > 0
-      ? `M${x},${y(0)} V${y(w.sessions) + r} Q${x},${y(w.sessions)} ${x + r},${y(w.sessions)} H${x + width - r} Q${x + width},${y(w.sessions)} ${x + width},${y(w.sessions) + r} V${y(0)} Z`
-      : "";
-    const label = new Date(w.weekStart + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short" });
-    const isLast = i === weeks.length - 1;
+    const path = h > 0 ? `M${x},${y(0)} V${y(w.sessions) + r} Q${x},${y(w.sessions)} ${x + r},${y(w.sessions)} H${x + width - r} Q${x + width},${y(w.sessions)} ${x + width},${y(w.sessions) + r} V${y(0)} Z` : "";
+    const last = i === weeks.length - 1;
+    const label = last ? "This wk" : new Date(w.weekStart + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short" });
     return `<g class="col" data-i="${i}">
       <rect x="${padL + i * bw}" y="${padT}" width="${bw}" height="${H - padT}" fill="transparent"/>
-      ${path ? `<path class="bar" d="${path}"/>` : ""}
-      ${isLast && w.sessions ? `<text class="val" x="${x + width / 2}" y="${y(w.sessions) - 6}" text-anchor="middle">${w.sessions}</text>` : ""}
-      <text x="${x + width / 2}" y="${H - 6}" text-anchor="middle">${isLast ? "This wk" : label}</text>
-    </g>`;
+      ${path ? `<path class="bar" d="${path}" fill="url(#bg)"/>` : ""}
+      ${last && w.sessions ? `<text class="val" x="${x + width / 2}" y="${y(w.sessions) - 7}" text-anchor="middle">${w.sessions}</text>` : ""}
+      <text x="${x + width / 2}" y="${H - 6}" text-anchor="middle">${label}</text></g>`;
   }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Sessions completed per week, last 8 weeks">
-    <g class="grid">${ticks.map((t) => `<line x1="${padL}" x2="${W}" y1="${y(t)}" y2="${y(t)}"/><text x="${padL - 8}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}</g>
-    ${bars}
-  </svg>
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C77DF5"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient></defs>
+    <g class="grid">${[0, 1, 2, 3, 4].map((i) => i * step).map((t) => `<line x1="${padL}" x2="${W}" y1="${y(t)}" y2="${y(t)}"/><text x="${padL - 8}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}</g>
+    ${bars}</svg>
   <table class="sr-only"><caption>Sessions per week</caption><tr><th>Week starting</th><th>Sessions</th><th>Accuracy</th></tr>
   ${weeks.map((w) => `<tr><td>${w.weekStart}</td><td>${w.sessions}</td><td>${pct(w.accuracy)}</td></tr>`).join("")}</table>`;
 }
 
-function bindChartHover() {
-  const svg = $app.querySelector(".chart svg");
-  if (!svg) return;
-  svg.querySelectorAll(".col").forEach((g) => {
+function bindChart() {
+  $app.querySelectorAll(".chart .col").forEach((g) => {
     const w = data.weeks[+g.dataset.i];
     const show = (e) => {
-      g.querySelector(".bar")?.classList.add("hover");
+      const p = e.touches ? e.touches[0] : e;
       const start = new Date(w.weekStart + "T00:00:00").toLocaleDateString("en-AU", { day: "numeric", month: "short" });
       $tip.innerHTML = `Week of ${start}<br><b>${w.sessions}</b> session${w.sessions === 1 ? "" : "s"} · ${pct(w.accuracy)} correct`;
       $tip.classList.add("on");
-      const p = e.touches ? e.touches[0] : e;
       $tip.style.left = Math.min(window.innerWidth - $tip.offsetWidth - 8, p.clientX + 12) + "px";
-      $tip.style.top = p.clientY - 52 + "px";
+      $tip.style.top = p.clientY - 54 + "px";
     };
-    const hide = () => { g.querySelector(".bar")?.classList.remove("hover"); $tip.classList.remove("on"); };
     g.addEventListener("mousemove", show);
-    g.addEventListener("mouseleave", hide);
+    g.addEventListener("mouseleave", () => $tip.classList.remove("on"));
     g.addEventListener("touchstart", show, { passive: true });
-    g.addEventListener("touchend", () => setTimeout(hide, 1500));
+    g.addEventListener("touchend", () => setTimeout(() => $tip.classList.remove("on"), 1500));
   });
+}
+
+function pinPanel() {
+  if (pinInfo.fromEnv) return "";
+  const first = !pinInfo.pinSet;
+  return `<section class="panel glass ${first ? "setup" : ""}" id="pin">
+    <h2>${sq("violet", "lock", 18)} ${first ? `Set ${esc(data.student)}'s PIN to get started` : `${esc(data.student)}'s PIN`}</h2>
+    <p class="note" style="${first ? "color:var(--ink-2)" : ""}">${first ? "She'll enter this 6-digit PIN once on her iPad or iPhone." : "Changing it signs her out on every device until she enters the new one."} Avoid birthdays.</p>
+    <form class="pinform" autocomplete="off">
+      <input inputmode="numeric" pattern="\\d{6}" maxlength="6" placeholder="••••••" aria-label="New 6-digit PIN" required>
+      <button class="btn" type="submit">${first ? "Set PIN" : "Change PIN"}</button>
+    </form>
+    <div class="pinmsg"></div>
+  </section>`;
 }
 
 function render() {
   const d = data, t = d.totals;
+  const head = `<header class="p-head">
+      <div class="who"><div class="avatar">${esc(d.student[0])}</div><div><div class="eyebrow">Parent view</div><h1>${esc(d.student)}'s progress</h1></div></div>
+      <span class="pill glass viewer"><span class="dotic" style="background:var(--grad)">${icon("lock", 14, 2.2)}</span>${esc(d.viewer)}</span>
+    </header>`;
   if (!t.answered) {
-    $app.innerHTML = `<header class="p-head"><div><div class="eyebrow">Parent view</div><h1>${esc(d.student)}'s progress</h1></div></header>
-      <div class="panel empty">No practice sessions yet. Once ${esc(d.student)} finishes her first session, her results will show up here.</div>`;
+    $app.innerHTML = head + pinPanel() + `<section class="panel glass empty">No practice sessions yet. Once ${esc(d.student)} finishes her first session, her results will show up here.</section>`;
+    bindPin();
     return;
   }
-  $app.innerHTML = `
-    <header class="p-head">
-      <div><div class="eyebrow">Parent view</div><h1>${esc(d.student)}'s progress</h1></div>
-      <div class="viewer">Signed in as ${esc(d.viewer)}</div>
-    </header>
+  $app.innerHTML = head + (pinInfo.pinSet ? "" : pinPanel()) + `
     <section class="tiles">
-      <div class="kpi"><b>${t.sessions}</b><span>sessions completed</span><small>Last: ${ago(t.lastSession)}</small></div>
-      <div class="kpi"><b>${t.sessionsThisWeek}</b><span>in the last 7 days</span></div>
-      <div class="kpi"><b>${t.answered}</b><span>questions answered</span></div>
-      <div class="kpi"><b>${pct(t.accuracy30)}</b><span>correct, last 30 days</span><small>All time: ${pct(t.accuracy)}</small></div>
+      <div class="kpi glass">${sq("VR", "calendar")}<div><b>${t.sessions}</b><span>sessions done</span><small>${ago(t.lastSession)}</small></div></div>
+      <div class="kpi glass">${sq("DM", "flame")}<div><b>${t.sessionsThisWeek}</b><span>last 7 days</span></div></div>
+      <div class="kpi glass">${sq("QR", "check")}<div><b>${t.answered}</b><span>questions answered</span></div></div>
+      <div class="kpi glass">${sq("SJ", "target")}<div><b>${pct(t.accuracy30)}</b><span>correct, 30 days</span><small>All time: ${pct(t.accuracy)}</small></div></div>
     </section>
 
     <div class="two">
-      <section class="panel chart">
+      <section class="panel glass chart">
         <h2>Sessions per week</h2>
-        <p class="note">Last 8 weeks. Tap or hover a bar for accuracy.</p>
+        <p class="note">Last 8 weeks. Tap or hover a bar to see accuracy.</p>
         ${weeklyChart(d.weeks)}
       </section>
-      <section class="panel">
+      <section class="panel glass">
         <h2>Level changes</h2>
-        <p class="note">Levels go up after 8 of her last 10 answers at that level are right.</p>
-        ${d.levelHistory.length ? `<ul class="hist">${d.levelHistory.slice(-8).reverse().map((h) => `<li><span><span class="sw" style="--c:var(--${h.subtest})"></span>${NAMES[h.subtest]}: ${h.from_level} → ${h.to_level} ${h.to_level > h.from_level ? "↑" : "↓"}</span><span class="muted">${fmtDate(h.at)}</span></li>`).join("")}</ul>` : `<p class="muted">No level changes yet.</p>`}
+        <p class="note">Up after 8 of her last 10 answers at that level are right; down at 4 or fewer.</p>
+        ${d.levelHistory.length ? `<ul class="hist">${d.levelHistory.slice(-7).reverse().map((h) => `<li><span><span class="updown g-${h.subtest}">${h.to_level > h.from_level ? "↑" : "↓"}</span>${NAMES[h.subtest].split(" ")[0]}: Level ${h.from_level} → ${h.to_level}</span><span class="muted" style="font-size:13px">${fmtDate(h.at)}</span></li>`).join("")}</ul>` : `<p class="muted">No level changes yet.</p>`}
       </section>
     </div>
 
-    <section class="panel">
+    <section class="panel glass">
       <h2>By area</h2>
       <p class="note">Level 1 is about Year 8 standard; Level 5 is real UCAT standard.</p>
-      <table class="sub">
-        <thead><tr><th>Area</th><th>Current level</th><th>Last 30 days</th><th>All time</th><th>Answered</th><th>Avg time</th></tr></thead>
-        <tbody>${d.subtests.map((s) => `<tr style="--c:var(--${s.key})">
-          <td><span class="sw"></span>${s.name}</td>
-          <td><span class="minibar">${[1,2,3,4,5].map((i) => `<i class="${i <= s.level ? "on" : ""}"></i>`).join("")}</span>${s.level} · ${LEVELS[s.level]}</td>
-          <td>${pct(s.accuracy30)}</td><td>${pct(s.accuracy)}</td><td>${s.answered}</td><td>${s.avgSeconds == null ? "–" : s.avgSeconds + "s"}</td>
-        </tr>`).join("")}</tbody>
-      </table>
-      ${weakSkills()}
+      <div class="areas-list">${d.subtests.map((s) => `
+        <div class="area-row">
+          ${sq(s.key, s.key, 22)}
+          <div><b>${s.name}</b><div class="stats">${pct(s.accuracy30)} last 30 days · ${pct(s.accuracy)} all time · ${s.answered} answered${s.avgSeconds == null ? "" : ` · ${s.avgSeconds}s avg`}</div>
+          <div class="minibar">${[1, 2, 3, 4, 5].map((i) => `<i class="${i <= s.level ? "on" : ""}"></i>`).join("")}</div></div>
+          <div class="lvl"><strong>L${s.level}</strong><span>${LEVELS[s.level]}</span></div>
+        </div>`).join("")}</div>
+      ${focus()}
     </section>
 
-    <section class="panel" id="missed">
+    <section class="panel glass" id="missed">
       <h2>Questions she got wrong</h2>
-      <p class="note">Tap a question to see her answer, the right answer and the explanation. Missed questions come back in later sessions.</p>
+      <p class="note">Tap one to see her answer, the right answer and the explanation. Missed questions come back in later sessions.</p>
       <div class="chips">
         ${["ALL", "VR", "DM", "QR", "SJ"].map((k) => `<button class="chip ${filter.subtest === k ? "on" : ""}" data-sub="${k}">${k === "ALL" ? "All areas" : NAMES[k].split(" ")[0]}</button>`).join("")}
-        <button class="chip ${filter.open ? "on" : ""}" data-open>Not yet mastered only</button>
+        <button class="chip ${filter.open ? "on" : ""}" data-open>Not yet mastered</button>
       </div>
-      <div class="misslist">${missedList()}</div>
+      <div>${missedList()}</div>
     </section>
 
-    <section class="panel">
+    <section class="panel glass">
       <h2>Recent sessions</h2>
-      <table class="sub recent">
-        <thead><tr><th>When</th><th>Area</th><th>Score</th><th>Time</th></tr></thead>
-        <tbody>${d.recentSessions.map((s) => `<tr><td>${fmtTime(s.at)}</td><td>${NAMES[s.subtest]}</td><td>${s.score % 1 ? s.score.toFixed(1) : s.score} / ${s.total}</td><td>${s.minutes} min</td></tr>`).join("")}</tbody>
-      </table>
-    </section>`;
+      <table class="recent"><thead><tr><th>When</th><th>Area</th><th>Score</th><th>Time</th></tr></thead>
+      <tbody>${d.recentSessions.map((s) => `<tr><td>${fmtTime(s.at)}</td><td>${NAMES[s.subtest] || s.subtest}</td><td><b>${s.score % 1 ? s.score.toFixed(1) : s.score}</b> / ${s.total}</td><td>${s.minutes} min</td></tr>`).join("")}</tbody></table>
+    </section>
+    ${pinInfo.pinSet ? pinPanel() : ""}`;
 
-  bindChartHover();
-  $app.querySelectorAll("[data-sub]").forEach((b) => b.addEventListener("click", () => { filter.subtest = b.dataset.sub; render(); location.hash = "missed"; }));
-  $app.querySelector("[data-open]").addEventListener("click", () => { filter.open = !filter.open; render(); location.hash = "missed"; });
+  bindChart();
+  bindPin();
+  $app.querySelectorAll("[data-sub]").forEach((b) => b.addEventListener("click", () => { filter.subtest = b.dataset.sub; render(); document.getElementById("missed").scrollIntoView(); }));
+  $app.querySelector("[data-open]").addEventListener("click", () => { filter.open = !filter.open; render(); document.getElementById("missed").scrollIntoView(); });
 }
 
-function weakSkills() {
+function bindPin() {
+  const form = $app.querySelector(".pinform");
+  if (!form) return;
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const input = form.querySelector("input"), msg = $app.querySelector(".pinmsg");
+    if (!/^\d{6}$/.test(input.value)) { msg.textContent = "Please enter exactly 6 digits."; return; }
+    const res = await fetch("/api/parent/pin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ pin: input.value }) });
+    const body = await res.json().catch(() => ({}));
+    input.value = "";
+    if (res.ok) { pinInfo.pinSet = true; msg.textContent = "✓ PIN saved. Let her know the new PIN in person."; }
+    else msg.textContent = body.error || "Couldn't save the PIN.";
+  });
+}
+
+function focus() {
   const s = data.skills.filter((x) => x.answered >= 4).sort((a, b) => a.accuracy - b.accuracy).slice(0, 3);
   if (!s.length) return "";
-  return `<p class="note" style="margin:14px 0 0">Skills to focus on (4+ questions answered): ${s.map((x) => `<b>${esc(nice(x.skill))}</b> (${NAMES[x.subtest].split(" ")[0]}, ${pct(x.accuracy)})`).join(", ")}</p>`;
+  return `<div class="focus">Skills to focus on: ${s.map((x) => `<b>${esc(nice(x.skill))}</b> (${NAMES[x.subtest].split(" ")[0]}, ${pct(x.accuracy)})`).join(" · ")}</div>`;
 }
 
 function missedList() {
-  // One row per question (most recent miss), filtered.
   const seen = new Set();
   const rows = data.missed.filter((m) => {
     if (seen.has(m.questionId)) return false;
@@ -167,13 +181,14 @@ function missedList() {
     if (filter.open && m.sinceCorrected) return false;
     return true;
   });
-  if (!rows.length) return `<p class="empty">${filter.open ? "Nothing outstanding here. Every missed question has since been answered correctly." : "No missed questions."}</p>`;
+  if (!rows.length) return `<p class="empty">${filter.open ? "Nothing outstanding. Every missed question has since been answered correctly." : "No missed questions."}</p>`;
   return rows.map((m) => `
     <details class="miss">
       <summary>
+        ${sq(m.subtest, m.subtest, 18)}
         <div><div class="q">${esc(m.prompt.split("\n").filter(Boolean).slice(-1)[0])}</div>
-        <div class="meta"><span class="sw" style="--c:var(--${m.subtest})"></span>${NAMES[m.subtest]} · L${m.level} · ${esc(nice(m.skill))}${m.stimulusTitle ? ` · “${esc(m.stimulusTitle)}”` : ""} · ${fmtDate(m.at)}</div></div>
-        <span class="badge ${m.sinceCorrected ? "fixed" : "open"}">${m.sinceCorrected ? "Since corrected" : m.close ? "Close" : "To review"}</span>
+        <div class="meta">${NAMES[m.subtest]} · L${m.level} · ${esc(nice(m.skill))}${m.stimulusTitle ? ` · “${esc(m.stimulusTitle)}”` : ""} · ${fmtDate(m.at)}</div></div>
+        <span class="badge ${m.sinceCorrected ? "fixed" : m.close ? "close" : "open"}">${m.sinceCorrected ? "Since corrected" : m.close ? "Close" : "To review"}</span>
       </summary>
       <div class="body">
         ${m.prompt.includes("\n") ? `<p>${esc(m.prompt.split("\n\n")[0])}</p>` : ""}
