@@ -47,6 +47,12 @@ application for the `parent` and `api/parent` paths and set `ACCESS_TEAM_DOMAIN`
 Open the link in **Safari** → **Share** → **Add to Home Screen** → open it from the icon → enter the PIN once.
 The bottom bar has Home, Revisit mistakes, a big Play button for mixed practice, a timer switch and sign out.
 
+### 6. Test profile for parents ("Dad")
+On the parent page, scroll to **Test profile: Dad** and set a 6-digit PIN (it must differ from Chloe's).
+Then open the same app link and enter Dad's PIN. Dad gets his own levels, sessions and "revisit" list,
+shows a **Test profile** badge, and is never counted on the parent dashboard or in Chloe's levels.
+To switch profiles on one device, tap **Sign out** in the bottom bar and enter the other PIN.
+
 ## Topping up questions (home PC)
 
 Needs Node 18+, git, and Claude Code signed in.

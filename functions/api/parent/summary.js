@@ -3,14 +3,14 @@ import { requireParent } from "../../../lib/auth.js";
 import { getLevels } from "../../../lib/adaptive.js";
 import { QUESTIONS, STIMULI, SUBTESTS } from "../../../lib/bank.js";
 
-// Everything the parent dashboard shows, in one request.
+// Everything the parent dashboard shows, in one request. Chloe only: the "Dad" test profile is never included.
 export const onRequestGet = handler(async ({ request, env }) => {
   const DB = await db(env);
   const viewer = await requireParent(request, env, DB);
   const now = Date.now();
-  const sessions = (await DB.prepare("SELECT * FROM sessions WHERE finished_at IS NOT NULL ORDER BY finished_at DESC").all()).results;
-  const attempts = (await DB.prepare("SELECT * FROM attempts ORDER BY created_at DESC").all()).results;
-  const history = (await DB.prepare("SELECT * FROM level_history ORDER BY at").all()).results;
+  const sessions = (await DB.prepare("SELECT * FROM sessions WHERE student = 'chloe' AND finished_at IS NOT NULL ORDER BY finished_at DESC").all()).results;
+  const attempts = (await DB.prepare("SELECT * FROM attempts WHERE student = 'chloe' ORDER BY created_at DESC").all()).results;
+  const history = (await DB.prepare("SELECT * FROM level_history WHERE student = 'chloe' ORDER BY at").all()).results;
   const levels = await getLevels(DB, env);
 
   const score = (a) => (a.correct ? 1 : a.close ? 0.5 : 0);

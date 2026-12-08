@@ -111,9 +111,23 @@ function pinPanel() {
   return `<section class="panel glass ${first ? "setup" : ""}" id="pin">
     <h2>${sq("violet", "lock", 18)} ${first ? `Set ${esc(data.student)}'s PIN to get started` : `${esc(data.student)}'s PIN`}</h2>
     <p class="note" style="${first ? "color:var(--ink-2)" : ""}">${first ? "She'll enter this 6-digit PIN once on her iPad or iPhone." : "Changing it signs her out on every device until she enters the new one."} Avoid birthdays.</p>
-    <form class="pinform" autocomplete="off">
-      <input inputmode="numeric" pattern="\\d{6}" maxlength="6" placeholder="••••••" aria-label="New 6-digit PIN" required>
+    <form class="pinform" data-student="chloe" autocomplete="off">
+      <input inputmode="numeric" pattern="\\d{6}" maxlength="6" placeholder="••••••" aria-label="New 6-digit PIN for ${esc(data.student)}" required>
       <button class="btn" type="submit">${first ? "Set PIN" : "Change PIN"}</button>
+    </form>
+    <div class="pinmsg"></div>
+  </section>`;
+}
+
+// Dad's test profile: same app, separate PIN and data, never counted in this dashboard.
+function dadPanel() {
+  const set = pinInfo.dadPinSet;
+  return `<section class="panel glass" id="dad">
+    <h2>${sq("QR", "SJ", 18)} Test profile: Dad</h2>
+    <p class="note">Try the practice sessions yourself. Open ${esc(location.origin)} and enter Dad's PIN. Dad's levels, answers and mistakes are kept completely separate and aren't shown on this page. It must be different from ${esc(data.student)}'s PIN.</p>
+    <form class="pinform" data-student="dad" autocomplete="off">
+      <input inputmode="numeric" pattern="\\d{6}" maxlength="6" placeholder="••••••" aria-label="New 6-digit PIN for Dad" required>
+      <button class="btn ${set ? "ghost" : ""}" type="submit">${set ? "Change Dad's PIN" : "Set Dad's PIN"}</button>
     </form>
     <div class="pinmsg"></div>
   </section>`;
@@ -126,7 +140,7 @@ function render() {
       <button class="pill glass viewer" data-signout title="Sign out on this device"><span class="dotic" style="background:var(--grad)">${icon("out", 14, 2.2)}</span>Sign out</button>
     </header>`;
   if (!t.answered) {
-    $app.innerHTML = head + pinPanel() + `<section class="panel glass empty">No practice sessions yet. Once ${esc(d.student)} finishes her first session, her results will show up here.</section>`;
+    $app.innerHTML = head + pinPanel() + `<section class="panel glass empty">No practice sessions yet. Once ${esc(d.student)} finishes her first session, her results will show up here.</section>` + dadPanel();
     bindPin();
     return;
   }
@@ -179,7 +193,8 @@ function render() {
       <table class="recent"><thead><tr><th>When</th><th>Area</th><th>Score</th><th>Time</th></tr></thead>
       <tbody>${d.recentSessions.map((s) => `<tr><td>${fmtTime(s.at)}</td><td>${NAMES[s.subtest] || s.subtest}</td><td><b>${s.score % 1 ? s.score.toFixed(1) : s.score}</b> / ${s.total}</td><td>${s.minutes} min</td></tr>`).join("")}</tbody></table>
     </section>
-    ${pinInfo.pinSet ? pinPanel() : ""}`;
+    ${pinInfo.pinSet ? pinPanel() : ""}
+    ${dadPanel()}`;
 
   bindChart();
   bindPin();
@@ -189,18 +204,18 @@ function render() {
 
 function bindPin() {
   $app.querySelector("[data-signout]")?.addEventListener("click", () => { tok.set(null); signIn(); });
-  const form = $app.querySelector(".pinform");
-  if (!form) return;
-  form.addEventListener("submit", async (e) => {
+  $app.querySelectorAll(".pinform").forEach((form) => form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const input = form.querySelector("input"), msg = $app.querySelector(".pinmsg");
+    const student = form.dataset.student;
+    const input = form.querySelector("input"), msg = form.parentElement.querySelector(".pinmsg");
     if (!/^\d{6}$/.test(input.value)) { msg.textContent = "Please enter exactly 6 digits."; return; }
-    const res = await authed("/api/parent/pin", { method: "POST", body: JSON.stringify({ pin: input.value }) });
+    const res = await authed("/api/parent/pin", { method: "POST", body: JSON.stringify({ pin: input.value, student }) });
     const body = await res.json().catch(() => ({}));
     input.value = "";
-    if (res.ok) { pinInfo.pinSet = true; msg.textContent = "✓ PIN saved. Let her know the new PIN in person."; }
-    else msg.textContent = body.error || "Couldn't save the PIN.";
-  });
+    if (!res.ok) { msg.textContent = body.error || "Couldn't save the PIN."; return; }
+    if (student === "dad") { pinInfo.dadPinSet = true; msg.textContent = "✓ Dad's PIN saved. Sign in with it in the app to try it out."; }
+    else { pinInfo.pinSet = true; msg.textContent = "✓ PIN saved. Let her know the new PIN in person."; }
+  }));
 }
 
 function focus() {

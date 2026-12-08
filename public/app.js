@@ -64,7 +64,7 @@ function nav(active) {
     if (n === "review") startSession("REVIEW");
     if (n === "mix") startSession("MIX");
     if (n === "timer") { store.timer = !store.timer; b.classList.toggle("on", store.timer); toast(store.timer ? "Timer on: you'll see your pace" : "Timer off"); }
-    if (n === "out" && confirm("Sign out on this device?")) { store.token = null; renderPin(); }
+    if (n === "out" && confirm(`Sign out ${ME?.name ? ME.name + " " : ""}on this device? Another profile can then sign in with their own PIN.`)) { store.token = null; renderPin(); }
   });
   document.body.append(el);
 }
@@ -73,6 +73,7 @@ const noNav = () => { document.querySelector(".nav")?.remove(); document.body.cl
 // ---------------- PIN ----------------
 function renderPin(message = "") {
   noNav();
+  ME = null; // never show the previous profile's data after signing out
   let pin = "";
   $app.innerHTML = `
     <section class="pin-wrap"><div class="pin-card glass">
@@ -133,7 +134,7 @@ async function renderHome() {
           <div class="wash">
             <div class="eyebrow">${greet}</div>
             <h1 style="margin-top:2px">${esc(me.name)}</h1>
-            <p class="sub">UCAT prep · ${me.sessionsDone} session${me.sessionsDone === 1 ? "" : "s"} completed</p>
+            <p class="sub">${me.isTest ? `<span class="testbadge">Test profile</span> ` : ""}UCAT prep · ${me.sessionsDone} session${me.sessionsDone === 1 ? "" : "s"} completed</p>
             <div class="mini">
               <div><span class="icon-sq g-VR">${icon("calendar", 20)}</span><div><b>${me.sessionsThisWeek} this week</b><span>sessions</span></div></div>
               <div><span class="icon-sq g-DM">${icon("target", 20)}</span><div><b>${me.toReview} to revisit</b><span>questions</span></div></div>
