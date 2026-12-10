@@ -301,6 +301,456 @@
       "answer": 1,
       "explanation": "Option B offers other changes that could explain the fall, so we can't be sure the reminders caused it. A slightly supports the conclusion, and C and D are irrelevant to cause.",
       "trap": "Choosing an irrelevant fact (cost) instead of an alternative explanation. To weaken 'X caused Y', look for another possible cause."
+    },
+    {
+      "id": "dm-1-b1-01",
+      "level": 1,
+      "skill": "deduction",
+      "prompt": "None of the players in the school netball team are in Year 7. Priya is in Year 7.\n\nWhich of the following must be true?",
+      "options": [
+        "Priya does not like netball.",
+        "Priya is not in the school netball team.",
+        "Everyone in Year 8 is in the netball team.",
+        "Priya will join the netball team next year."
+      ],
+      "answer": 1,
+      "explanation": "No netball team player is in Year 7, and Priya is in Year 7, so she cannot be in the team. Nothing is said about whether she likes netball, about Year 8 students, or about next year.",
+      "trap": "Option A sounds sensible, but not being in the team doesn't tell you anything about what Priya likes."
+    },
+    {
+      "id": "dm-1-b1-02",
+      "level": 1,
+      "skill": "puzzle",
+      "prompt": "Lena has swimming, piano and art lessons on Monday, Tuesday and Wednesday, one lesson each day. Piano is not on Monday. Art is the day after swimming.\n\nOn which day is piano?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "It cannot be worked out"
+      ],
+      "answer": 2,
+      "explanation": "Art straight after swimming means swimming–art is either Monday–Tuesday or Tuesday–Wednesday. The second option would put piano on Monday, which isn't allowed. So it's swimming Monday, art Tuesday, piano Wednesday.",
+      "trap": "Stopping after the first clue and choosing 'cannot be worked out'. Try each possibility and cross out the ones that break a rule."
+    },
+    {
+      "id": "dm-1-b1-03",
+      "level": 1,
+      "skill": "venn",
+      "prompt": "At a birthday party, 25 children were asked about the food. 14 had cake, 9 had ice cream, and 4 had both.\n\nHow many children had cake but no ice cream?",
+      "options": [
+        "14",
+        "5",
+        "10",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "The 14 cake-eaters include the 4 who also had ice cream. Cake only = 14 − 4 = 10.",
+      "trap": "Answering 14, which counts the children who had both as well as those who had cake only."
+    },
+    {
+      "id": "dm-1-b1-04",
+      "level": 1,
+      "skill": "probability",
+      "prompt": "Twenty raffle tickets are sold at a school fete, and one winning ticket is drawn at random. Jack bought 4 of the tickets.\n\nWhat is the probability that Jack wins?",
+      "options": [
+        "1/4",
+        "1/5",
+        "1/20",
+        "4/5"
+      ],
+      "answer": 1,
+      "explanation": "Jack has 4 of the 20 tickets, so his chance is 4/20, which simplifies to 1/5.",
+      "trap": "Comparing Jack's tickets with everyone else's (4 against 16, giving 1/4) instead of with all 20 tickets."
+    },
+    {
+      "id": "dm-1-b1-05",
+      "level": 1,
+      "skill": "arguments",
+      "prompt": "Should the school make its lunch break 15 minutes longer?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – my friends and I would like more time to chat.",
+        "No – lunch has always been 40 minutes long at this school.",
+        "Yes – a longer break gives students time to eat properly and be active, which can help them concentrate in afternoon classes.",
+        "No – the lunch bell is very loud."
+      ],
+      "answer": 2,
+      "explanation": "Option C answers the question directly and gives an important reason linked to students' health and learning. A is personal preference, B is an appeal to tradition, and D has nothing to do with the length of the break.",
+      "trap": "Picking A because it sounds like a real student reason. Personal wishes are weaker than a reason that affects everyone's learning."
+    },
+    {
+      "id": "dm-1-b1-06",
+      "level": 1,
+      "skill": "assumptions",
+      "prompt": "Ella says: \"The weather forecast says it will rain tomorrow, so I'll take my umbrella to school.\"\n\nWhich assumption is Ella making?",
+      "options": [
+        "The forecast is likely to be right.",
+        "It rains every day in winter.",
+        "Her friends will also bring umbrellas.",
+        "Umbrellas are not allowed at school."
+      ],
+      "answer": 0,
+      "explanation": "Ella only takes the umbrella because of the forecast, so she must believe it is likely to be correct. The other options are not needed for her plan to make sense.",
+      "trap": "Choosing a statement that might be true (like B) but that Ella's reasoning doesn't depend on."
+    },
+    {
+      "id": "dm-2-b1-01",
+      "level": 2,
+      "skill": "deduction",
+      "prompt": "Everyone on the Year 9 bushwalk carried a water bottle. Some of the bushwalkers wore hats.\n\nWhich conclusion must be true?",
+      "options": [
+        "Everyone who carried a water bottle went on the bushwalk.",
+        "All the bushwalkers wore hats.",
+        "Some people who wore hats carried a water bottle.",
+        "Nobody who wore a hat carried a water bottle."
+      ],
+      "answer": 2,
+      "explanation": "The hat-wearers were bushwalkers, and every bushwalker carried a water bottle. So at least some hat-wearers carried one.",
+      "trap": "Option A reverses the first statement: people who weren't on the walk could also have carried water bottles."
+    },
+    {
+      "id": "dm-2-b1-02",
+      "level": 2,
+      "skill": "puzzle",
+      "prompt": "Five friends sit in a row of cinema seats numbered 1 to 5 from left to right. Cy sits in the middle seat. Di sits immediately to the left of Ana. Bo does not sit at either end of the row. Eli sits somewhere to the right of Ana.\n\nWho sits in seat 4?",
+      "options": [
+        "Ana",
+        "Eli",
+        "It cannot be worked out",
+        "Bo"
+      ],
+      "answer": 3,
+      "explanation": "Cy is in seat 3, so Bo must be in seat 2 or 4, and Di–Ana must be seats 1–2 or 4–5. If Bo were in seat 2, Di–Ana would be 4–5 and Eli would have no seat to Ana's right. So Bo is in seat 4 (Di 1, Ana 2, Cy 3, Eli 5).",
+      "trap": "Forgetting the last clue about Eli, which leaves two possibilities and tempts you into 'cannot be worked out'."
+    },
+    {
+      "id": "dm-2-b1-03",
+      "level": 2,
+      "skill": "venn",
+      "prompt": "Forty people came to a community garden working bee. 22 planted trees, 15 picked up rubbish, and 8 did neither.\n\nHow many people both planted trees and picked up rubbish?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "People who did at least one job = 40 − 8 = 32. Adding the two groups gives 22 + 15 = 37, which is 5 more than 32, so 5 people were counted twice and did both.",
+      "trap": "Forgetting the 8 who did neither and working out 40 − 37 = 3."
+    },
+    {
+      "id": "dm-2-b1-04",
+      "level": 2,
+      "skill": "probability",
+      "prompt": "A spinner has ten equal sections numbered 1 to 10.\n\nWhat is the probability that it lands on a number that is even OR a multiple of 3?",
+      "options": [
+        "7/10",
+        "4/5",
+        "1/2",
+        "3/10"
+      ],
+      "answer": 0,
+      "explanation": "Even numbers: 2, 4, 6, 8, 10. Multiples of 3: 3, 6, 9. Joining the lists without repeating 6 gives 2, 3, 4, 6, 8, 9, 10, which is 7 numbers, so 7/10.",
+      "trap": "Adding 5 + 3 = 8 and counting the number 6 twice."
+    },
+    {
+      "id": "dm-2-b1-05",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Should high schools in Australia start the school day later, at 9:30 am?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – most students would prefer to sleep in.",
+        "No – school has started at 9 am for as long as anyone can remember.",
+        "No – bus companies would have to print new timetables.",
+        "Yes – teenagers' body clocks tend to shift later, so a later start could give them more sleep and help them concentrate in class."
+      ],
+      "answer": 3,
+      "explanation": "Option D answers the question directly and links the change to a significant benefit for learning. A is just preference, B is an appeal to tradition, and C is a minor inconvenience.",
+      "trap": "Choosing C because it's a real practical effect. A small one-off hassle isn't a strong reason against a change."
+    },
+    {
+      "id": "dm-2-b1-06",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Sophie started playing music to her tomato plants every day. Over the next month they grew taller than ever before. She concludes that music helps tomato plants grow.\n\nWhich of the following, if true, most strengthens Sophie's conclusion?",
+      "options": [
+        "Tomato plants from the same packet of seeds, kept in the same sunny spot and watered the same way but with no music, grew much less over that month.",
+        "Sophie's favourite music is classical.",
+        "Tomatoes are one of the most popular vegetables grown in Australian gardens.",
+        "Sophie's tomato plants produced some fruit that month."
+      ],
+      "answer": 0,
+      "explanation": "Option A compares plants that were treated the same in every way except the music, and only the music plants grew more. That makes music a more likely cause. The others don't tell us anything about what caused the growth.",
+      "trap": "Choosing D because fruit sounds like healthy growth, but it doesn't show the music made any difference."
+    },
+    {
+      "id": "dm-3-b1-01",
+      "level": 3,
+      "skill": "deduction",
+      "prompt": "The club has a rule: if it rains on Saturday morning, the cricket match is cancelled. Last Saturday, the cricket match was not cancelled.\n\nAssuming the rule was followed, which of the following must be true?",
+      "options": [
+        "It rained on Saturday afternoon.",
+        "It did not rain on Saturday morning.",
+        "It was sunny all day on Saturday.",
+        "It cannot be worked out whether it rained on Saturday morning."
+      ],
+      "answer": 1,
+      "explanation": "Rain on Saturday morning always leads to a cancellation. The match wasn't cancelled, so it can't have rained that morning. We know nothing about the afternoon, and 'not raining' doesn't mean 'sunny all day'.",
+      "trap": "Option C goes too far: no rain in the morning doesn't tell you it was sunny, or what happened later in the day."
+    },
+    {
+      "id": "dm-3-b1-02",
+      "level": 3,
+      "skill": "puzzle",
+      "prompt": "Four acts – Band, Choir, Dance and Drama – perform on the stage at a school fair at 1 pm, 2 pm, 3 pm and 4 pm. Each act is from a different year group: 7, 8, 9 or 10.\n• The Year 8 act performs at 1 pm.\n• The Year 9 act performs at 2 pm.\n• Choir performs immediately before Dance.\n• Band is the Year 10 act.\n• Band performs earlier than Drama.\n\nWhich act does Year 7 perform?",
+      "options": [
+        "Band",
+        "Choir",
+        "Dance",
+        "Drama"
+      ],
+      "answer": 3,
+      "explanation": "Band is Year 10, so it can't be at 1 pm or 2 pm, and it must come before Drama, so Band is at 3 pm and Drama at 4 pm. Choir–Dance fill 1 pm and 2 pm. That leaves Year 7 for the 4 pm act, which is Drama.",
+      "trap": "Placing Choir and Dance first and then guessing the rest. Start with the act that has the most clues attached (Band)."
+    },
+    {
+      "id": "dm-3-b1-03",
+      "level": 3,
+      "skill": "venn",
+      "prompt": "In a survey of 80 households, 45 have a dog and 30 have a cat. The number of households with only a dog is twice the number with only a cat.\n\nHow many households have neither a dog nor a cat?",
+      "options": [
+        "5",
+        "15",
+        "35",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "Let b be the number with both. Then 45 − b = 2 × (30 − b), so 45 − b = 60 − 2b and b = 15. At least one pet = 45 + 30 − 15 = 60, so neither = 80 − 60 = 20.",
+      "trap": "Getting 5 by working out 80 − 45 − 30 and forgetting that the 15 households with both were counted twice."
+    },
+    {
+      "id": "dm-3-b1-04",
+      "level": 3,
+      "skill": "probability",
+      "prompt": "The chance that Noah's school bus is late on any given day is 0.2, and whether it is late one day doesn't affect any other day.\n\nWhat is the probability that the bus is late on at least one of Monday and Tuesday?",
+      "options": [
+        "0.4",
+        "0.36",
+        "0.04",
+        "0.32"
+      ],
+      "answer": 1,
+      "explanation": "Find the chance it is on time both days: 0.8 × 0.8 = 0.64. Late on at least one day = 1 − 0.64 = 0.36.",
+      "trap": "Adding 0.2 + 0.2 = 0.4, which counts the 'late both days' case twice."
+    },
+    {
+      "id": "dm-3-b1-05",
+      "level": 3,
+      "skill": "arguments",
+      "prompt": "Should the local council build a skate park in the town's main park?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – skateboarding is now an Olympic sport.",
+        "No – skaters are always noisy and cause trouble.",
+        "Yes – it would give young people a safe, purpose-built place to skate, instead of using roads and car parks.",
+        "No – the main park has always been a quiet place."
+      ],
+      "answer": 2,
+      "explanation": "Option C directly addresses the question and gives a significant reason (safety) that applies to the local community. A has little to do with this town, B is a sweeping generalisation, and D is an appeal to tradition.",
+      "trap": "Picking A because the Olympics sound important. Being an Olympic sport doesn't show that this town needs a skate park."
+    },
+    {
+      "id": "dm-3-b1-06",
+      "level": 3,
+      "skill": "assumptions",
+      "prompt": "A café owner says: \"Since we put up a sign advertising our new vegan menu, our sales have gone up. So we should put the same sign up in our other two cafés to increase their sales.\"\n\nWhich assumption is the owner making?",
+      "options": [
+        "The sign caused the increase in sales.",
+        "Most of the café's customers are vegan.",
+        "Without the sign, sales would have fallen sharply.",
+        "Vegan food is healthier than other food."
+      ],
+      "answer": 0,
+      "explanation": "The plan only makes sense if the sign is what boosted sales; otherwise copying the sign wouldn't help the other cafés. The owner doesn't need most customers to be vegan, or sales to have fallen without the sign.",
+      "trap": "Choosing C, which is a much stronger claim than the owner needs. The owner only assumes the sign helped, not that sales would have dropped without it."
+    },
+    {
+      "id": "dm-4-b1-01",
+      "level": 4,
+      "skill": "deduction",
+      "prompt": "At a radiology clinic, no patient who has eaten in the previous 6 hours can have the abdominal scan. Every patient who had the scan completed a safety checklist. Some patients who completed the safety checklist had eaten in the previous 6 hours.\n\nWhich conclusion must be true?",
+      "options": [
+        "Every patient who had not eaten had the scan.",
+        "Some patients who completed the safety checklist did not have the scan.",
+        "All patients who completed the checklist had the scan.",
+        "Some patients who had the scan had eaten in the previous 6 hours."
+      ],
+      "answer": 1,
+      "explanation": "Some checklist patients had eaten, and nobody who had eaten could have the scan. So those patients completed the checklist but did not have the scan.",
+      "trap": "Option A reverses the first statement: not having eaten makes a patient able to have the scan, not certain to have it."
+    },
+    {
+      "id": "dm-4-b1-02",
+      "level": 4,
+      "skill": "puzzle",
+      "prompt": "A bike lock has a three-digit code using three different digits from 1 to 9. Here are some guesses and what they reveal:\n• 2 4 7: one digit is correct but in the wrong place.\n• 2 9 1: one digit is correct and in the right place.\n• 5 3 8: no digit is correct.\n• 7 1 6: one digit is correct and in the right place.\n\nWhat is the code?",
+      "options": [
+        "4 6 1",
+        "4 9 6",
+        "7 9 6",
+        "6 9 4"
+      ],
+      "answer": 1,
+      "explanation": "2 can't be correct (it is first in two guesses with different feedback), and 1 can't be last (then the 1 in 7 1 6 would be a misplaced correct digit), so 9 is in the middle. In 7 1 6, if 7 were first, 4 and 6 would both be ruled out and no digit would be left for the end, so 6 is last and 7 is out. Clue 1 then needs 4 in the code, giving 4 9 6.",
+      "trap": "Stopping after three clues: 4 6 1 and 7 9 6 both fit the first three, so you must check every clue."
+    },
+    {
+      "id": "dm-4-b1-03",
+      "level": 4,
+      "skill": "venn",
+      "prompt": "A hospital has 50 volunteers. 24 help in the café, 20 at the information desk and 18 visit patients on the wards. 7 help in both the café and at the desk, 6 in both the café and on the wards, and 5 at both the desk and on the wards. These pair counts each include the 2 volunteers who help in all three areas.\n\nHow many volunteers help in exactly one area?",
+      "options": [
+        "26",
+        "46",
+        "32",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Café only = 24 − 7 − 6 + 2 = 13, desk only = 20 − 7 − 5 + 2 = 10, wards only = 18 − 6 − 5 + 2 = 9. Exactly one area = 13 + 10 + 9 = 32.",
+      "trap": "Getting 26 by subtracting the pair counts without adding back the 2 volunteers who were removed twice."
+    },
+    {
+      "id": "dm-4-b1-04",
+      "level": 4,
+      "skill": "probability",
+      "prompt": "A drawer contains 5 black socks and 3 white socks. Two socks are taken out at random, one after the other, without putting the first one back.\n\nWhat is the probability that the two socks are the same colour?",
+      "options": [
+        "13/28",
+        "5/14",
+        "17/32",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Both black: 5/8 × 4/7 = 20/56. Both white: 3/8 × 2/7 = 6/56. Same colour = 26/56 = 13/28.",
+      "trap": "Getting 17/32 by using 5/8 and 3/8 for the second sock too, as if the first sock had been put back."
+    },
+    {
+      "id": "dm-4-b1-05",
+      "level": 4,
+      "skill": "arguments",
+      "prompt": "A study found that students who eat breakfast at home get higher test scores, on average, than students who skip breakfast. A principal argues that providing free breakfasts at school will raise students' test scores.\n\nWhich of the following, if true, most weakens the principal's argument?",
+      "options": [
+        "Some students say they aren't hungry in the morning.",
+        "The students in the study who ate breakfast at home were also much more likely to get a full night's sleep and help with homework.",
+        "Free breakfast programs cost money to run.",
+        "The test scores in the study were checked by two teachers."
+      ],
+      "answer": 1,
+      "explanation": "Option B gives other differences between the two groups that could explain the higher scores, so breakfast itself may not be the cause. A and C are side issues, and D makes the results more reliable rather than less.",
+      "trap": "Choosing C because cost is a real concern, but it doesn't challenge the claim that breakfasts will raise scores."
+    },
+    {
+      "id": "dm-4-b1-06",
+      "level": 4,
+      "skill": "assumptions",
+      "prompt": "A health manager says: \"Patients at Clinic A wait an average of 15 minutes to be seen, compared with 40 minutes at Clinic B. Clinic A uses an online booking system, so Clinic B should switch to the same system to cut its waiting times.\"\n\nWhich assumption is the manager making?",
+      "options": [
+        "Patients prefer booking online to booking by phone.",
+        "Clinic B currently has no booking system at all.",
+        "The difference in waiting times is mainly due to the booking system, not other differences such as staff numbers or patient load.",
+        "Clinic A's waiting times will never get longer."
+      ],
+      "answer": 2,
+      "explanation": "The recommendation only works if the booking system is what makes Clinic A faster. If Clinic A simply has more staff or fewer patients, copying its booking system might not help Clinic B.",
+      "trap": "Choosing A, which might be true but isn't needed for the manager's argument about waiting times."
+    },
+    {
+      "id": "dm-5-b1-01",
+      "level": 5,
+      "skill": "deduction",
+      "prompt": "At a hospital, all pharmacists have completed the advanced medicines course. No staff member who has completed the advanced medicines course works night shifts. Some staff who work night shifts are nurses.\n\nWhich of the following CANNOT be true?",
+      "options": [
+        "Some nurses have completed the advanced medicines course.",
+        "Some pharmacists work night shifts.",
+        "No nurse is a pharmacist.",
+        "Some staff who have completed the course are not pharmacists."
+      ],
+      "answer": 1,
+      "explanation": "Every pharmacist has done the course, and nobody who has done the course works nights, so no pharmacist can work night shifts. The other options are possible: for example, nurses who don't work nights could have done the course.",
+      "trap": "Choosing A by assuming all nurses work nights. Only some night-shift workers are said to be nurses, so other nurses could have done the course."
+    },
+    {
+      "id": "dm-5-b1-02",
+      "level": 5,
+      "skill": "puzzle",
+      "prompt": "Six members of a clinic team – Ahmed, Bella, Carlos, Dimitri, Emma and Farah – sit equally spaced around a round table.\n• Ahmed sits directly opposite Bella.\n• Carlos sits next to Ahmed.\n• Emma does not sit next to Bella.\n• Farah does not sit next to Carlos.\n\nWho sits directly opposite Carlos?",
+      "options": [
+        "Dimitri",
+        "Emma",
+        "It cannot be worked out",
+        "Farah"
+      ],
+      "answer": 3,
+      "explanation": "Around the table there is Ahmed, the two seats beside him, the two seats beside Bella, and Bella. Emma can't be beside Bella, so Emma and Carlos take the two seats beside Ahmed. Dimitri and Farah take the seats beside Bella, and Farah must take the one not touching Carlos, which is the seat directly opposite him.",
+      "trap": "Choosing 'cannot be worked out' because Carlos could be on either side of Ahmed. Both mirror-image layouts put Farah opposite Carlos."
+    },
+    {
+      "id": "dm-5-b1-03",
+      "level": 5,
+      "skill": "venn",
+      "prompt": "A clinic surveyed 120 patients about three symptoms. 50 had headaches, 45 had fatigue and 30 had nausea. 15 had headaches and fatigue, 10 had headaches and nausea, and 14 had fatigue and nausea (each pair count includes anyone with all three). 28 patients had none of the three symptoms.\n\nHow many patients had exactly one symptom?",
+      "options": [
+        "47",
+        "71",
+        "92",
+        "65"
+      ],
+      "answer": 3,
+      "explanation": "At least one = 120 − 28 = 92, and 50 + 45 + 30 − 15 − 10 − 14 = 86, so 6 had all three. Only headache = 50 − 15 − 10 + 6 = 31, only fatigue = 45 − 15 − 14 + 6 = 22, only nausea = 30 − 10 − 14 + 6 = 12, giving 31 + 22 + 12 = 65.",
+      "trap": "Getting 47 by not finding the 6 patients with all three symptoms first and so never adding them back."
+    },
+    {
+      "id": "dm-5-b1-04",
+      "level": 5,
+      "skill": "probability",
+      "prompt": "A screening test is given to 1000 people. 20 of them have a particular condition. The test is positive for 18 of the 20 people who have the condition, and for 98 of the 980 people who don't.\n\nA person's test is positive. What is the probability that they have the condition?",
+      "options": [
+        "9/58",
+        "9/10",
+        "9/500",
+        "29/250"
+      ],
+      "answer": 0,
+      "explanation": "Total positive tests = 18 + 98 = 116. Of these, 18 have the condition, so the probability is 18/116 = 9/58 (about 16%).",
+      "trap": "Choosing 9/10, which is the chance of a positive test for someone who has the condition, not the chance of having the condition given a positive test."
+    },
+    {
+      "id": "dm-5-b1-05",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "Should hospitals require all visitors to wear a face mask during the winter flu season?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – it would show the community that the hospital takes infection seriously.",
+        "No – masks don't stop every infection, so the rule would be useless.",
+        "Yes – masks reduce the spread of respiratory infections, protecting patients who are already unwell and more vulnerable to serious illness.",
+        "Yes – many hospitals overseas already require masks."
+      ],
+      "answer": 2,
+      "explanation": "Option C directly addresses the question with a significant, relevant reason: protecting vulnerable patients. A is about image rather than health, B jumps from 'not perfect' to 'useless', and D just copies what others do.",
+      "trap": "Choosing A because it is a 'Yes' that sounds responsible. Public image is a weaker reason than the direct health benefit to patients."
+    },
+    {
+      "id": "dm-5-b1-06",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "Students at a school could choose whether to use a new maths practice app for a term. Those who used it improved their test scores by an average of 12%, compared with 4% for those who didn't. The principal concludes that making the app compulsory for every student will raise scores by about 12%.\n\nWhich of the following, if true, most weakens the principal's conclusion?",
+      "options": [
+        "The app costs the school $5 per student per term.",
+        "Some students who used the app said it was boring.",
+        "The students who chose to use the app were mostly those who were already highly motivated and doing extra study at home.",
+        "Both groups sat the same end-of-term test."
+      ],
+      "answer": 2,
+      "explanation": "Option C shows that the app users were different to begin with, so their extra improvement might come from motivation and extra study rather than the app. If so, forcing everyone to use it may not produce a 12% rise. A and B don't affect whether the app raises scores, and D makes the comparison fairer.",
+      "trap": "Choosing A or B because they're reasons not to like the app. To weaken a conclusion about cause and effect, look for another explanation of the result."
     }
   ]
 }

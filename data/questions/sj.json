@@ -20,148 +20,848 @@
     "sj-5": {
       "title": "The family barbecue",
       "text": "Daniel is a final-year medical student. At a family barbecue, his uncle asks him how their neighbour is doing. Daniel knows that the neighbour was admitted to the ward where he is on placement last week.\n\nHow important are each of the following considerations for Daniel when deciding how to respond?"
+    },
+    "sj-1-b1-a": {
+      "title": "The copied homework",
+      "text": "Lily, 13, and her friend Sam are in the same maths class. For the past week, Sam has asked to copy Lily's homework every morning before school, saying he doesn't understand the new topic.\n\nHow appropriate are each of the following responses by Lily?"
+    },
+    "sj-1-b1-b": {
+      "title": "The scooter at the park",
+      "text": "Noah, 13, is looking after his six-year-old sister, Ella, at the local park for half an hour while their dad goes to the shops. Ella wants to ride her scooter down a steep path that ends at a busy road.\n\nHow important are each of the following considerations for Noah when deciding what to do?"
+    },
+    "sj-2-b1-a": {
+      "title": "The group chat photo",
+      "text": "Zara is in a Year 9 group chat with about 30 classmates. Someone posts an edited, unflattering photo of a classmate, Priya, who is not in the chat. Several people reply with laughing emojis.\n\nHow appropriate are each of the following responses by Zara?"
+    },
+    "sj-2-b1-b": {
+      "title": "The cracked tablet",
+      "text": "Oscar, 14, borrowed his mum's tablet without asking while she was at work. He dropped it and the screen cracked. His mum hasn't noticed yet.\n\nHow important are each of the following considerations for Oscar when deciding what to do?"
+    },
+    "sj-3-b1-a": {
+      "title": "The supermarket spill",
+      "text": "Kai, 16, works part-time at a supermarket. On his way to his break, he notices a large puddle of spilt juice in a busy aisle. There is no warning sign, and customers are walking past.\n\nHow appropriate are each of the following responses by Kai?"
+    },
+    "sj-3-b1-b": {
+      "title": "The swim club photos",
+      "text": "Grace, 16, volunteers as an assistant coach at her local swimming club. The head coach asks her to take photos of the junior squad training and post them on her personal Instagram to promote the club. Grace knows the club has a rule that children can only be photographed with parental permission.\n\nHow important are each of the following considerations for Grace when deciding what to do?"
+    },
+    "sj-4-b1-a": {
+      "title": "The tea room selfie",
+      "text": "Ben is a medical student on a hospital placement. In the staff tea room, a fellow student, Hannah, shows him a selfie she is about to post to her 'close friends' story. In the background, a ward whiteboard showing patients' names and bed numbers is clearly readable.\n\nHow appropriate are each of the following responses by Ben?"
+    },
+    "sj-4-b1-b": {
+      "title": "The wrong chart",
+      "text": "Lucas is a medical student on a busy hospital ward. A doctor asked him to record a patient's blood pressure. An hour later, Lucas realises he wrote the reading in a different patient's notes. The doctor who asked him is now seeing another patient.\n\nHow important are each of the following considerations for Lucas when deciding what to do?"
+    },
+    "sj-5-b1-a": {
+      "title": "The night shift",
+      "text": "Sophie is a junior doctor about to start a night shift. In the handover room, she notices that another junior doctor, Matt, smells strongly of alcohol, is slurring his words and seems unsteady. He is about to take responsibility for patients on two wards.\n\nHow appropriate are each of the following responses by Sophie?"
+    },
+    "sj-5-b1-b": {
+      "title": "The blood test",
+      "text": "Ethan is a final-year medical student. A senior doctor asks him to take a blood sample from Mrs Tran, who speaks limited English. When Ethan approaches, Mrs Tran looks confused and pulls her arm away. Her teenage grandson, who is visiting, offers to translate.\n\nHow important are each of the following considerations for Ethan when deciding what to do?"
     }
   },
   "questions": [
     {
-      "id": "sj-1-01", "level": 1, "stimulus": "sj-1", "skill": "appropriateness",
+      "id": "sj-1-01",
+      "level": 1,
+      "stimulus": "sj-1",
+      "skill": "appropriateness",
       "prompt": "Jess talks to Tom privately to check that he's OK and to ask what he still needs to do.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 0,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
       "explanation": "Speaking to the person directly and privately is respectful and gives Tom a chance to explain. He may have a good reason. It's the best first step.",
       "trap": "Thinking a soft approach is 'too nice'. A private, supportive conversation is usually the ideal first move."
     },
     {
-      "id": "sj-1-02", "level": 1, "stimulus": "sj-1", "skill": "appropriateness",
+      "id": "sj-1-02",
+      "level": 1,
+      "stimulus": "sj-1",
+      "skill": "appropriateness",
       "prompt": "Jess quietly does Tom's part herself without telling anyone.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 2,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 2,
       "explanation": "The project gets finished, so it isn't awful. But it doesn't deal with the problem, it's unfair to Jess, and the teacher won't know who did the work.",
       "trap": "Rating it highly because it 'solves' the problem. Ask whether it deals with the real issue or just hides it."
     },
     {
-      "id": "sj-1-03", "level": 1, "stimulus": "sj-1", "skill": "appropriateness",
+      "id": "sj-1-03",
+      "level": 1,
+      "stimulus": "sj-1",
+      "skill": "appropriateness",
       "prompt": "Jess posts in the class group chat that Tom is lazy.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 3,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
       "explanation": "Publicly calling someone names is disrespectful and could be bullying. It makes the situation worse and doesn't get the work done.",
       "trap": "None really. Public criticism is almost always very inappropriate."
     },
     {
-      "id": "sj-1-04", "level": 1, "stimulus": "sj-1", "skill": "appropriateness",
+      "id": "sj-1-04",
+      "level": 1,
+      "stimulus": "sj-1",
+      "skill": "appropriateness",
       "prompt": "Jess tells the teacher that the group is behind and asks for advice on how to share the work.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 1,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
       "explanation": "Asking for help is sensible, and the teacher needs to know with the deadline so close. Ideally, though, Jess would talk to Tom first.",
       "trap": "Choosing 'Very appropriate'. It's a good response, but skipping the direct conversation keeps it from being ideal."
     },
     {
-      "id": "sj-2-01", "level": 2, "stimulus": "sj-2", "skill": "importance",
+      "id": "sj-2-01",
+      "level": 2,
+      "stimulus": "sj-2",
+      "skill": "importance",
       "prompt": "The child may have an injury that could get worse if they keep playing.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 0,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
       "explanation": "A child's safety and wellbeing come first. A possible injury is the most important thing Ravi has to weigh up.",
       "trap": "None. Safety considerations are almost always 'Very important'."
     },
     {
-      "id": "sj-2-02", "level": 2, "stimulus": "sj-2", "skill": "importance",
+      "id": "sj-2-02",
+      "level": 2,
+      "stimulus": "sj-2",
+      "skill": "importance",
       "prompt": "The team is winning, and the child is one of the best players.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 3,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
       "explanation": "Winning a children's game should never outweigh a possible injury. This shouldn't influence Ravi's decision at all.",
       "trap": "Choosing 'Of minor importance'. If something shouldn't affect the decision at all, it's 'Not important at all'."
     },
     {
-      "id": "sj-2-03", "level": 2, "stimulus": "sj-2", "skill": "importance",
+      "id": "sj-2-03",
+      "level": 2,
+      "stimulus": "sj-2",
+      "skill": "importance",
       "prompt": "The child's parent is on the sideline and could be asked to help.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 1,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
       "explanation": "Involving the parent is a sensible way to check on the child and share the decision. It matters, but it's less central than the child's safety itself.",
       "trap": "Ignoring helpful people nearby. Good decisions often involve the right people."
     },
     {
-      "id": "sj-2-04", "level": 2, "stimulus": "sj-2", "skill": "importance",
+      "id": "sj-2-04",
+      "level": 2,
+      "stimulus": "sj-2",
+      "skill": "importance",
       "prompt": "The child says they feel fine and want to keep playing.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 2,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
       "explanation": "The child's view is worth hearing, but young children often play down injuries to stay in the game. With visible limping, their reassurance shouldn't carry much weight.",
       "trap": "Rating it 'Important' because you should respect what people say. Here, what Ravi can see matters more."
     },
     {
-      "id": "sj-3-01", "level": 3, "stimulus": "sj-3", "skill": "appropriateness",
+      "id": "sj-3-01",
+      "level": 3,
+      "stimulus": "sj-3",
+      "skill": "appropriateness",
       "prompt": "Mai pretends she didn't see anything.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 3,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
       "explanation": "Ignoring possible theft lets it continue and puts the business and other staff at risk. Friendship doesn't change that.",
       "trap": "Letting loyalty to a friend soften your rating. Honesty and integrity come first."
     },
     {
-      "id": "sj-3-02", "level": 3, "stimulus": "sj-3", "skill": "appropriateness",
+      "id": "sj-3-02",
+      "level": 3,
+      "stimulus": "sj-3",
+      "skill": "appropriateness",
       "prompt": "Mai talks to Josh privately, tells him what she saw, and encourages him to return the money and speak to the manager.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 1,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
       "explanation": "Giving Josh a chance to explain and put it right is fair. There might be an innocent explanation. But the manager still needs to know, and this relies on Josh following through.",
       "trap": "Rating it 'Very appropriate'. It's reasonable, but on its own it may not make sure the issue is properly dealt with."
     },
     {
-      "id": "sj-3-03", "level": 3, "stimulus": "sj-3", "skill": "appropriateness",
+      "id": "sj-3-03",
+      "level": 3,
+      "stimulus": "sj-3",
+      "skill": "appropriateness",
       "prompt": "Mai tells the manager what she saw, sticking to the facts.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 0,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
       "explanation": "Reporting honestly and factually to the person responsible is the right thing to do. Sticking to the facts (not guesses or accusations) keeps it fair to Josh.",
       "trap": "Feeling that reporting a friend is 'dobbing'. In SJT, honest, factual reporting to the right person is highly appropriate."
     },
     {
-      "id": "sj-3-04", "level": 3, "stimulus": "sj-3", "skill": "appropriateness",
+      "id": "sj-3-04",
+      "level": 3,
+      "stimulus": "sj-3",
+      "skill": "appropriateness",
       "prompt": "Mai waits to see if it happens again before deciding what to do.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 2,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 2,
       "explanation": "Delaying lets the possible theft continue and avoids responsibility. It isn't the worst option because Mai hasn't ruled out acting, but she already has enough reason to do something.",
       "trap": "Thinking 'waiting for more evidence' is careful. She clearly saw it happen, so waiting is avoidance."
     },
     {
-      "id": "sj-4-01", "level": 4, "stimulus": "sj-4", "skill": "appropriateness",
+      "id": "sj-4-01",
+      "level": 4,
+      "stimulus": "sj-4",
+      "skill": "appropriateness",
       "prompt": "Amira says nothing, assuming the senior doctor knows best.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 3,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
       "explanation": "A possible tenfold overdose could seriously harm the patient. Patient safety outweighs any awkwardness about questioning a senior colleague.",
       "trap": "Deferring to seniority. Everyone, including students, is responsible for raising safety concerns."
     },
     {
-      "id": "sj-4-02", "level": 4, "stimulus": "sj-4", "skill": "appropriateness",
+      "id": "sj-4-02",
+      "level": 4,
+      "stimulus": "sj-4",
+      "skill": "appropriateness",
       "prompt": "Amira politely raises her concern with the doctor as soon as possible, asking whether the dose is correct.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 0,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
       "explanation": "She raises the concern quickly, with the person who can fix it, in a respectful way that allows for her own possible mistake. This is the ideal response.",
       "trap": "Worrying it is 'not her place'. Raising a concern politely and promptly is exactly what's expected."
     },
     {
-      "id": "sj-4-03", "level": 4, "stimulus": "sj-4", "skill": "appropriateness",
+      "id": "sj-4-03",
+      "level": 4,
+      "stimulus": "sj-4",
+      "skill": "appropriateness",
       "prompt": "Amira mentions her concern to the nurse who will give the medication, so it can be checked first.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 1,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
       "explanation": "This helps protect the patient, because the nurse can check before giving it. But going straight to the doctor who wrote the chart is more direct and lets them correct it.",
       "trap": "Rating it 'Inappropriate' for going around the doctor. It still protects the patient, so it's appropriate, just not ideal."
     },
     {
-      "id": "sj-4-04", "level": 4, "stimulus": "sj-4", "skill": "appropriateness",
+      "id": "sj-4-04",
+      "level": 4,
+      "stimulus": "sj-4",
+      "skill": "appropriateness",
       "prompt": "Amira waits until the end of her placement and mentions it on her feedback form.",
-      "options": ["Very appropriate", "Appropriate, but not ideal", "Inappropriate, but not awful", "Very inappropriate"], "answer": 3,
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
       "explanation": "The dose is due within the hour. Raising it weeks later does nothing to protect this patient, so it's very inappropriate.",
       "trap": "Thinking any reporting is better than none. Timing matters when there's an immediate risk."
     },
     {
-      "id": "sj-5-01", "level": 5, "stimulus": "sj-5", "skill": "importance",
+      "id": "sj-5-01",
+      "level": 5,
+      "stimulus": "sj-5",
+      "skill": "importance",
       "prompt": "Patients have a right to confidentiality about their health information.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 0,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
       "explanation": "Confidentiality is a core duty for everyone in healthcare, including students. It is the central issue in this situation.",
       "trap": "None. Confidentiality questions almost always rate this 'Very important'."
     },
     {
-      "id": "sj-5-02", "level": 5, "stimulus": "sj-5", "skill": "importance",
+      "id": "sj-5-02",
+      "level": 5,
+      "stimulus": "sj-5",
+      "skill": "importance",
       "prompt": "His uncle is only asking because he is worried about the neighbour.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 2,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
       "explanation": "Good intentions don't change Daniel's duty of confidentiality. It might affect how kindly he responds, but not what he shares.",
       "trap": "Rating it 'Important' because the uncle means well. Kind motives don't make sharing patient information OK."
     },
     {
-      "id": "sj-5-03", "level": 5, "stimulus": "sj-5", "skill": "importance",
+      "id": "sj-5-03",
+      "level": 5,
+      "stimulus": "sj-5",
+      "skill": "importance",
       "prompt": "Whether the neighbour has already told people in the street about their illness.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 3,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
       "explanation": "Even if the neighbour has told others, that's their choice. Daniel learned the information as part of his medical role, so he still mustn't share it.",
       "trap": "Thinking 'it's not a secret anymore'. A patient sharing their own news doesn't release a health worker from confidentiality."
     },
     {
-      "id": "sj-5-04", "level": 5, "stimulus": "sj-5", "skill": "importance",
+      "id": "sj-5-04",
+      "level": 5,
+      "stimulus": "sj-5",
+      "skill": "importance",
       "prompt": "How Daniel can decline politely while keeping a good relationship with his uncle.",
-      "options": ["Very important", "Important", "Of minor importance", "Not important at all"], "answer": 1,
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
       "explanation": "Declining tactfully (for example, 'I'm not able to talk about anyone I might see at the hospital') maintains the relationship. It matters, but it's secondary to protecting confidentiality.",
       "trap": "Rating it 'Not important'. How you say no matters too, although it's not the top priority."
+    },
+    {
+      "id": "sj-1-b1-01",
+      "level": 1,
+      "stimulus": "sj-1-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Lily offers to go through the questions with Sam at lunch so he can learn to do them himself.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "This helps Sam with the real problem (not understanding the topic) without being dishonest. It is kind and fair to both of them.",
+      "trap": "Thinking the only choices are 'let him copy' or 'say no'. Helping someone learn is often the ideal middle path."
+    },
+    {
+      "id": "sj-1-b1-02",
+      "level": 1,
+      "stimulus": "sj-1-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Lily lets Sam copy and tells him to change a few words so the teacher won't notice.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "This is actively helping to deceive the teacher, and Sam still won't learn the topic. Both of them could get into trouble.",
+      "trap": "Rating it softer because Lily is 'just being a good friend'. Helping to hide cheating is very inappropriate."
+    },
+    {
+      "id": "sj-1-b1-03",
+      "level": 1,
+      "stimulus": "sj-1-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Lily politely tells Sam he can't copy any more, but doesn't offer any other help.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Saying no is honest and stops the copying, so it is appropriate. But Sam still doesn't understand the work, so helping him or suggesting he ask the teacher would be better.",
+      "trap": "Choosing 'Very appropriate' because it's honest. It's the right call, but it ignores the reason Sam was copying."
+    },
+    {
+      "id": "sj-1-b1-04",
+      "level": 1,
+      "stimulus": "sj-1-b1-b",
+      "skill": "importance",
+      "prompt": "The path ends at a busy road, so Ella could roll into traffic.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Ella's safety is Noah's main responsibility while he is looking after her. A risk of reaching a busy road outweighs everything else.",
+      "trap": "None. A child's safety is almost always 'Very important'."
+    },
+    {
+      "id": "sj-1-b1-05",
+      "level": 1,
+      "stimulus": "sj-1-b1-b",
+      "skill": "importance",
+      "prompt": "Ella will probably get upset if Noah says no.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Noah can be kind and offer something safer to do, but Ella being upset shouldn't change the decision. It only affects how he says no.",
+      "trap": "Rating it 'Important' because you don't want a child to be sad. Feelings matter less than safety here."
+    },
+    {
+      "id": "sj-1-b1-06",
+      "level": 1,
+      "stimulus": "sj-1-b1-b",
+      "skill": "importance",
+      "prompt": "Noah's friends are at the park and might think he is being bossy.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "What his friends think has nothing to do with keeping Ella safe. It shouldn't affect his decision at all.",
+      "trap": "Choosing 'Of minor importance'. If something shouldn't influence the decision at all, it's 'Not important at all'."
+    },
+    {
+      "id": "sj-2-b1-01",
+      "level": 2,
+      "stimulus": "sj-2-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Zara adds a laughing emoji so she doesn't seem left out.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Joining in makes the unkind post worse and adds to what could be bullying. Fitting in is not a good reason to hurt someone.",
+      "trap": "Thinking a single emoji is harmless. Joining in, even in a small way, supports the bullying."
+    },
+    {
+      "id": "sj-2-b1-02",
+      "level": 2,
+      "stimulus": "sj-2-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Zara checks privately that Priya is OK and offers to help her tell a teacher.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "This supports the person being targeted and gets a trusted adult involved who can deal with it properly. It is kind and responsible.",
+      "trap": "Worrying that telling a teacher is 'dobbing'. Getting help for online bullying is the right thing to do."
+    },
+    {
+      "id": "sj-2-b1-03",
+      "level": 2,
+      "stimulus": "sj-2-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Zara quietly leaves the group chat without saying anything.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 2,
+      "explanation": "Zara stops being part of it, so it isn't awful. But she does nothing to help Priya or stop the post spreading.",
+      "trap": "Rating it 'Appropriate' because she didn't join in. Not taking part is better than joining in, but it still leaves Priya unsupported."
+    },
+    {
+      "id": "sj-2-b1-04",
+      "level": 2,
+      "stimulus": "sj-2-b1-b",
+      "skill": "importance",
+      "prompt": "Being honest with his mum about what happened.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Honesty is the core issue. His mum will find the crack anyway, and telling her himself is the right thing to do.",
+      "trap": "None. Honesty is almost always 'Very important' in SJ questions."
+    },
+    {
+      "id": "sj-2-b1-05",
+      "level": 2,
+      "stimulus": "sj-2-b1-b",
+      "skill": "importance",
+      "prompt": "His mum might be cross and take away his phone for a week.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Oscar may naturally worry about consequences, but fear of a punishment shouldn't stop him being honest. It barely matters to the decision.",
+      "trap": "Rating it 'Important' because consequences feel big. Worry about being punished is never a good reason to hide the truth."
+    },
+    {
+      "id": "sj-2-b1-06",
+      "level": 2,
+      "stimulus": "sj-2-b1-b",
+      "skill": "importance",
+      "prompt": "Offering to use some of his pocket money towards fixing the screen.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "Offering to help put things right shows responsibility and respect, so it matters. But it comes second to owning up in the first place.",
+      "trap": "Rating it 'Very important'. Making amends is good, but honesty is the main issue here."
+    },
+    {
+      "id": "sj-3-b1-01",
+      "level": 3,
+      "stimulus": "sj-3-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Kai puts out a wet floor sign, stays near the spill, and asks a colleague to call for a cleaner.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "He deals with the hazard straight away and makes sure it gets cleaned up properly. Customer safety comes before his break.",
+      "trap": "Thinking 'it's not my job because I'm on my break'. Anyone who spots a hazard at work should act on it."
+    },
+    {
+      "id": "sj-3-b1-02",
+      "level": 3,
+      "stimulus": "sj-3-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Kai tells the nearest colleague about the spill and then goes on his break.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Passing it on means someone should deal with it, so it's appropriate. But Kai can't be sure it happens quickly, and he could easily have put a sign out first.",
+      "trap": "Choosing 'Very appropriate'. Reporting is good, but making the area safe himself first would be better."
+    },
+    {
+      "id": "sj-3-b1-03",
+      "level": 3,
+      "stimulus": "sj-3-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Kai goes on his break and mentions the spill to his supervisor when he gets back.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Kai knows there is a hazard right now, with customers walking past and no warning sign, but leaves it for the whole of his break. Someone could slip and be hurt before anyone else knows about it. Mentioning it later does nothing to keep people safe now.",
+      "trap": "Rating it 'Inappropriate, but not awful' because he does report it in the end. When someone could get hurt right now, reporting it later is not good enough."
+    },
+    {
+      "id": "sj-3-b1-04",
+      "level": 3,
+      "stimulus": "sj-3-b1-b",
+      "skill": "importance",
+      "prompt": "Some parents have not given permission for their children to be photographed.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Protecting children's privacy and following their parents' wishes is the central issue. This should decide what Grace does.",
+      "trap": "None. Children's safety and privacy are 'Very important'."
+    },
+    {
+      "id": "sj-3-b1-05",
+      "level": 3,
+      "stimulus": "sj-3-b1-b",
+      "skill": "importance",
+      "prompt": "The request came directly from the head coach, who is in charge of Grace.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Grace should be respectful to the coach, but an instruction from a senior person doesn't override the club's child-safety rule. She should politely raise the rule with him.",
+      "trap": "Rating it 'Important' because you should follow your boss. Seniority doesn't make breaking a safety rule OK."
+    },
+    {
+      "id": "sj-3-b1-06",
+      "level": 3,
+      "stimulus": "sj-3-b1-b",
+      "skill": "importance",
+      "prompt": "Posting the photos could help Grace gain more followers on her own account.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "Grace's personal follower count has nothing to do with doing the right thing for the children. It shouldn't influence her at all.",
+      "trap": "Choosing 'Of minor importance'. A purely personal benefit like this shouldn't play any part in the decision."
+    },
+    {
+      "id": "sj-4-b1-01",
+      "level": 4,
+      "stimulus": "sj-4-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Ben points out that patient names are visible and suggests Hannah doesn't post the photo.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "This prevents a confidentiality breach before it happens and gives Hannah the chance to fix her own mistake. It is prompt, direct and respectful.",
+      "trap": "Thinking it's awkward to correct a peer. Speaking up early, kindly, is exactly what's expected."
+    },
+    {
+      "id": "sj-4-b1-02",
+      "level": 4,
+      "stimulus": "sj-4-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Ben says nothing, because the photo is only going to Hannah's close friends.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Patient names would still be shared with people who have no right to see them, and posts can be screenshotted. Staying silent lets a serious breach happen.",
+      "trap": "Believing a 'private' story is safe. Any sharing of patient information outside the care team breaches confidentiality."
+    },
+    {
+      "id": "sj-4-b1-03",
+      "level": 4,
+      "stimulus": "sj-4-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Ben reports Hannah to their clinical supervisor straight away, without speaking to her first.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Involving the supervisor protects patients, so it's appropriate. But the photo hasn't been posted yet, so a quick word with Hannah first could stop it immediately and fairly.",
+      "trap": "Rating it 'Inappropriate' for not going to Hannah first. It still protects patients, so it's appropriate, just not ideal."
+    },
+    {
+      "id": "sj-4-b1-04",
+      "level": 4,
+      "stimulus": "sj-4-b1-b",
+      "skill": "importance",
+      "prompt": "The wrong reading could lead to the wrong treatment for either patient.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Incorrect records can directly harm patients. Patient safety is the most important reason to act quickly.",
+      "trap": "None. Patient safety is almost always 'Very important'."
+    },
+    {
+      "id": "sj-4-b1-05",
+      "level": 4,
+      "stimulus": "sj-4-b1-b",
+      "skill": "importance",
+      "prompt": "The ward is busy and the doctor is with another patient right now.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "This might affect exactly when or how Lucas tells the doctor (or another senior), but it shouldn't stop or seriously delay him. He could also tell the nurse in charge.",
+      "trap": "Rating it 'Important'. A busy ward is no reason to put off fixing a record error."
+    },
+    {
+      "id": "sj-4-b1-06",
+      "level": 4,
+      "stimulus": "sj-4-b1-b",
+      "skill": "importance",
+      "prompt": "Admitting the mistake might make the team think less of him.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "Worrying about his reputation should play no part when patient safety is at stake. In fact, owning up to mistakes earns trust.",
+      "trap": "Choosing 'Of minor importance' because it's a natural feeling. If it shouldn't affect the decision, it's 'Not important at all'."
+    },
+    {
+      "id": "sj-5-b1-01",
+      "level": 5,
+      "stimulus": "sj-5-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Sophie tells the senior doctor in charge straight away, so that Matt does not look after patients.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Matt appears unfit to work and patients are at immediate risk. Raising it promptly with the right person is the ideal response.",
+      "trap": "Feeling it's disloyal to a colleague. Patient safety comes first, and getting Matt off duty also protects him."
+    },
+    {
+      "id": "sj-5-b1-02",
+      "level": 5,
+      "stimulus": "sj-5-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Sophie speaks to Matt privately and encourages him to tell the senior doctor that he isn't fit to work.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Talking to Matt is respectful and gives him the chance to do the right thing. But it relies on him following through, and Sophie must make sure a senior knows before he sees patients.",
+      "trap": "Choosing 'Very appropriate'. A private chat is good, but on its own it doesn't guarantee patients are protected."
+    },
+    {
+      "id": "sj-5-b1-03",
+      "level": 5,
+      "stimulus": "sj-5-b1-a",
+      "skill": "appropriateness",
+      "prompt": "Sophie suggests Matt has a strong coffee and offers to keep an eye on him during the shift.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Coffee does not make someone fit to work, and Sophie can't supervise him while doing her own job. Patients would be put at serious risk.",
+      "trap": "Thinking this is a kind compromise. Covering for an impaired colleague is very inappropriate."
+    },
+    {
+      "id": "sj-5-b1-04",
+      "level": 5,
+      "stimulus": "sj-5-b1-b",
+      "skill": "importance",
+      "prompt": "Whether Mrs Tran understands what the test involves and agrees to it.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "A patient must give informed consent before any procedure. Her confusion and pulling away show this hasn't happened yet.",
+      "trap": "None. Consent is almost always 'Very important'."
+    },
+    {
+      "id": "sj-5-b1-05",
+      "level": 5,
+      "stimulus": "sj-5-b1-b",
+      "skill": "importance",
+      "prompt": "Arranging a professional interpreter rather than relying on her grandson.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "Professional interpreters are more accurate and keep the conversation private, which matters for proper consent. It is important, but it's the means to the main goal of her understanding and agreeing.",
+      "trap": "Thinking family is always fine to translate. A teenage relative may not translate medical details accurately, and Mrs Tran may not speak freely."
+    },
+    {
+      "id": "sj-5-b1-06",
+      "level": 5,
+      "stimulus": "sj-5-b1-b",
+      "skill": "importance",
+      "prompt": "The senior doctor would like the result back before the end of the day.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Timing matters a little for her care, but it doesn't justify going ahead without proper consent. Ethan can tell the doctor about the delay.",
+      "trap": "Rating it 'Important' because a senior asked. A deadline never overrides the need for consent."
     }
   ]
 }

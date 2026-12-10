@@ -139,6 +139,354 @@
           ]
         ]
       }
+    },
+    "qr-1-b1-a": {
+      "title": "Phone plan comparison",
+      "text": "Three monthly mobile phone plans offered by an Australian phone company (prices in A$):",
+      "table": {
+        "headers": [
+          "Plan",
+          "Cost per month",
+          "Data per month"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "A$25.00",
+            "10 GB"
+          ],
+          [
+            "Plus",
+            "A$35.00",
+            "40 GB"
+          ],
+          [
+            "Max",
+            "A$50.00",
+            "100 GB"
+          ]
+        ]
+      }
+    },
+    "qr-1-b1-b": {
+      "title": "Swimming carnival",
+      "text": "Placings won by each house at a school swimming carnival. A 1st place earns 5 points, a 2nd place earns 3 points and a 3rd place earns 1 point.",
+      "table": {
+        "headers": [
+          "House",
+          "1st places",
+          "2nd places",
+          "3rd places"
+        ],
+        "rows": [
+          [
+            "Banksia",
+            "6",
+            "4",
+            "5"
+          ],
+          [
+            "Waratah",
+            "5",
+            "7",
+            "3"
+          ],
+          [
+            "Wattle",
+            "7",
+            "2",
+            "6"
+          ],
+          [
+            "Grevillea",
+            "4",
+            "5",
+            "8"
+          ]
+        ]
+      }
+    },
+    "qr-2-b1-a": {
+      "title": "Bakery weekly sales",
+      "text": "A suburban bakery in Wollongong recorded its sales of four items over one week:",
+      "table": {
+        "headers": [
+          "Item",
+          "Price each",
+          "Number sold"
+        ],
+        "rows": [
+          [
+            "Sourdough loaf",
+            "A$8.50",
+            "120"
+          ],
+          [
+            "Croissant",
+            "A$4.20",
+            "310"
+          ],
+          [
+            "Meat pie",
+            "A$6.80",
+            "230"
+          ],
+          [
+            "Lamington",
+            "A$3.50",
+            "180"
+          ]
+        ]
+      }
+    },
+    "qr-2-b1-b": {
+      "title": "Train timetable",
+      "text": "Part of a weekday morning timetable for a Sydney train heading west. The peak single fare from Central to Penrith is A$5.36. Off-peak fares are 30% cheaper than peak fares.",
+      "table": {
+        "headers": [
+          "Station",
+          "Departs",
+          "Distance from Central"
+        ],
+        "rows": [
+          [
+            "Central",
+            "07:42",
+            "0 km"
+          ],
+          [
+            "Strathfield",
+            "07:58",
+            "12 km"
+          ],
+          [
+            "Parramatta",
+            "08:14",
+            "23 km"
+          ],
+          [
+            "Blacktown",
+            "08:29",
+            "34 km"
+          ],
+          [
+            "Penrith",
+            "08:51",
+            "55 km"
+          ]
+        ]
+      }
+    },
+    "qr-3-b1-a": {
+      "title": "Scaling an Anzac biscuit recipe",
+      "text": "This recipe makes 24 Anzac biscuits. All ingredients scale in proportion to the number of biscuits. The supermarket sells butter only in 250 g blocks costing A$5.40 each.",
+      "table": {
+        "headers": [
+          "Ingredient",
+          "Amount for 24 biscuits"
+        ],
+        "rows": [
+          [
+            "Rolled oats",
+            "90 g"
+          ],
+          [
+            "Plain flour",
+            "150 g"
+          ],
+          [
+            "Desiccated coconut",
+            "85 g"
+          ],
+          [
+            "Brown sugar",
+            "165 g"
+          ],
+          [
+            "Butter",
+            "125 g"
+          ],
+          [
+            "Golden syrup",
+            "40 g"
+          ]
+        ]
+      }
+    },
+    "qr-3-b1-b": {
+      "title": "Rooftop solar output",
+      "text": "A Sydney household has a 6.6 kW rooftop solar system. The table shows the average daily electricity produced by the panels and used by the household in four months. Any solar electricity the household does not use is exported to the grid, earning a feed-in tariff of 6c per kWh.",
+      "table": {
+        "headers": [
+          "Month",
+          "Average daily output (kWh)",
+          "Average daily use (kWh)"
+        ],
+        "rows": [
+          [
+            "January",
+            "32.4",
+            "24.0"
+          ],
+          [
+            "April",
+            "22.1",
+            "20.0"
+          ],
+          [
+            "July",
+            "14.8",
+            "26.0"
+          ],
+          [
+            "October",
+            "27.5",
+            "21.0"
+          ]
+        ]
+      }
+    },
+    "qr-4-b1-a": {
+      "title": "Currency exchange for a holiday",
+      "text": "Rates at an airport currency booth in Melbourne. 'Booth sells' is used when you buy foreign currency with A$; 'Booth buys back' is used when you sell foreign currency back for A$. When you buy foreign currency, the booth first deducts a commission of 2% of the A$ amount, then converts the rest. There is no commission when the booth buys currency back.",
+      "table": {
+        "headers": [
+          "Currency",
+          "Booth sells (A$1 =)",
+          "Booth buys back (A$1 =)"
+        ],
+        "rows": [
+          [
+            "Japanese yen (¥)",
+            "96.50",
+            "104.00"
+          ],
+          [
+            "New Zealand dollar (NZ$)",
+            "1.08",
+            "1.12"
+          ],
+          [
+            "US dollar (US$)",
+            "0.64",
+            "0.69"
+          ],
+          [
+            "Euro (€)",
+            "0.59",
+            "0.63"
+          ]
+        ]
+      }
+    },
+    "qr-4-b1-b": {
+      "title": "Gym membership pricing",
+      "text": "A Brisbane gym offers three ways to pay. Students receive a 15% discount on the weekly fee and the annual fee, but not on the joining fee. Assume a year is 52 weeks.",
+      "table": {
+        "headers": [
+          "Option",
+          "Joining fee",
+          "Ongoing cost"
+        ],
+        "rows": [
+          [
+            "Casual",
+            "None",
+            "A$22.00 per visit"
+          ],
+          [
+            "Flex",
+            "A$49.00",
+            "A$14.95 per week"
+          ],
+          [
+            "Annual",
+            "None",
+            "A$690.00 per year, paid upfront"
+          ]
+        ]
+      }
+    },
+    "qr-5-b1-a": {
+      "title": "Pharmacy medicine stock",
+      "text": "A community pharmacy in Hobart is open 7 days a week. The table shows its stock at the start of trading on 1 March, the average number of capsules or tablets dispensed per day, and the current wholesale cost per pack. The pharmacy reorders a medicine as soon as its stock falls below a 7-day supply.",
+      "table": {
+        "headers": [
+          "Medicine",
+          "Pack size",
+          "Packs in stock",
+          "Dispensed per day",
+          "Wholesale cost per pack"
+        ],
+        "rows": [
+          [
+            "Amoxicillin capsules",
+            "20",
+            "46",
+            "38",
+            "A$6.80"
+          ],
+          [
+            "Metformin tablets",
+            "100",
+            "18",
+            "140",
+            "A$9.40"
+          ],
+          [
+            "Atorvastatin tablets",
+            "30",
+            "52",
+            "65",
+            "A$7.20"
+          ],
+          [
+            "Paracetamol tablets",
+            "100",
+            "35",
+            "410",
+            "A$3.10"
+          ]
+        ]
+      }
+    },
+    "qr-5-b1-b": {
+      "title": "Hospital ward occupancy",
+      "text": "Bed occupancy in four wards of a regional NSW hospital on Monday morning. Each ward must meet its own minimum nurse-to-patient ratio, based on the number of occupied beds. In addition, every ward needs one nurse in charge, who is not counted in the ratio.",
+      "table": {
+        "headers": [
+          "Ward",
+          "Beds",
+          "Occupancy",
+          "Nurse-to-patient ratio"
+        ],
+        "rows": [
+          [
+            "Cardiology",
+            "32",
+            "87.5%",
+            "1:4"
+          ],
+          [
+            "Orthopaedics",
+            "28",
+            "75%",
+            "1:5"
+          ],
+          [
+            "Paediatrics",
+            "24",
+            "62.5%",
+            "1:3"
+          ],
+          [
+            "Respiratory",
+            "30",
+            "90%",
+            "1:4"
+          ]
+        ]
+      }
     }
   },
   "questions": [
@@ -481,6 +829,516 @@
       "answer": 1,
       "explanation": "New participants = 120 × 90% = 108, compared with 90 before, so 18 more. 18 × $20 = $360.",
       "trap": "Giving the new Year 9 total ($2,160) instead of the increase. Check whether the question asks for a total or a change."
+    },
+    {
+      "id": "qr-1-b1-01",
+      "level": 1,
+      "stimulus": "qr-1-b1-a",
+      "skill": "arithmetic",
+      "prompt": "How much does the Plus plan cost for one year?",
+      "options": [
+        "A$300.00",
+        "A$385.00",
+        "A$420.00",
+        "A$455.00",
+        "A$600.00"
+      ],
+      "answer": 2,
+      "explanation": "There are 12 months in a year. 12 × A$35.00 = A$420.00.",
+      "trap": "Reading the price from the wrong row. Put your finger on the Plus row before you multiply."
+    },
+    {
+      "id": "qr-1-b1-02",
+      "level": 1,
+      "stimulus": "qr-1-b1-a",
+      "skill": "arithmetic",
+      "prompt": "Over 6 months, how much more would the Max plan cost than the Basic plan?",
+      "options": [
+        "A$25.00",
+        "A$60.00",
+        "A$90.00",
+        "A$150.00",
+        "A$300.00"
+      ],
+      "answer": 3,
+      "explanation": "Difference per month = A$50.00 − A$25.00 = A$25.00. Over 6 months: 6 × A$25.00 = A$150.00.",
+      "trap": "Stopping at A$25.00, the difference for one month. The question asks about 6 months."
+    },
+    {
+      "id": "qr-1-b1-03",
+      "level": 1,
+      "stimulus": "qr-1-b1-a",
+      "skill": "rates",
+      "prompt": "What is the cost per GB of data on the Plus plan, to the nearest cent?",
+      "options": [
+        "A$0.35",
+        "A$0.50",
+        "A$0.88",
+        "A$1.14",
+        "A$2.50"
+      ],
+      "answer": 2,
+      "explanation": "Cost per GB = cost ÷ data = A$35.00 ÷ 40 = A$0.875, which rounds to A$0.88.",
+      "trap": "Dividing the wrong way round (40 ÷ 35 = 1.14). 'Per GB' means divide by the GB."
+    },
+    {
+      "id": "qr-1-b1-04",
+      "level": 1,
+      "stimulus": "qr-1-b1-b",
+      "skill": "arithmetic",
+      "prompt": "How many points did Waratah score?",
+      "options": [
+        "15",
+        "32",
+        "41",
+        "47",
+        "49"
+      ],
+      "answer": 4,
+      "explanation": "(5 × 5) + (7 × 3) + (3 × 1) = 25 + 21 + 3 = 49 points.",
+      "trap": "Adding up the number of placings (15) instead of converting each placing into points."
+    },
+    {
+      "id": "qr-1-b1-05",
+      "level": 1,
+      "stimulus": "qr-1-b1-b",
+      "skill": "data-reading",
+      "prompt": "Which house scored the most points?",
+      "options": [
+        "Banksia",
+        "Waratah",
+        "Wattle",
+        "Grevillea",
+        "Banksia and Wattle tied"
+      ],
+      "answer": 1,
+      "explanation": "Points: Banksia 47, Waratah 49, Wattle 47, Grevillea 43. Waratah has the most.",
+      "trap": "Choosing Wattle because it won the most 1st places. Lots of 2nd places can add up to more points."
+    },
+    {
+      "id": "qr-1-b1-06",
+      "level": 1,
+      "stimulus": "qr-1-b1-b",
+      "skill": "averages",
+      "prompt": "What is the mean (average) number of 3rd places per house? Give your answer to 1 decimal place.",
+      "options": [
+        "4.4",
+        "4.5",
+        "5.5",
+        "7.3",
+        "8.0"
+      ],
+      "answer": 2,
+      "explanation": "Total 3rd places = 5 + 3 + 6 + 8 = 22. Mean = 22 ÷ 4 houses = 5.5.",
+      "trap": "Dividing by the wrong number. There are 4 houses, so divide by 4."
+    },
+    {
+      "id": "qr-2-b1-01",
+      "level": 2,
+      "stimulus": "qr-2-b1-a",
+      "skill": "arithmetic",
+      "prompt": "How much money did the bakery take from croissant sales this week?",
+      "options": [
+        "A$130.20",
+        "A$1,085.00",
+        "A$1,240.00",
+        "A$1,302.00",
+        "A$13,020.00"
+      ],
+      "answer": 3,
+      "explanation": "310 × A$4.20 = A$1,302.00. Quick method: 310 × 4 = 1,240, plus 310 × 0.2 = 62, gives 1,302.",
+      "trap": "Misplacing the decimal point (A$130.20 or A$13,020). Estimate first: about 300 × A$4 = A$1,200."
+    },
+    {
+      "id": "qr-2-b1-02",
+      "level": 2,
+      "stimulus": "qr-2-b1-a",
+      "skill": "percentages",
+      "prompt": "What percentage of all the items sold were meat pies? Give your answer to the nearest whole percent.",
+      "options": [
+        "21%",
+        "23%",
+        "25%",
+        "27%",
+        "35%"
+      ],
+      "answer": 3,
+      "explanation": "Total items sold = 120 + 310 + 230 + 180 = 840. Meat pies = 230 ÷ 840 × 100 = 27.4%, which rounds to 27%.",
+      "trap": "Using the money taken instead of the number sold (35%), or assuming each of the 4 items is a quarter (25%)."
+    },
+    {
+      "id": "qr-2-b1-03",
+      "level": 2,
+      "stimulus": "qr-2-b1-a",
+      "skill": "percentages",
+      "prompt": "Next week the bakery raises the price of a lamington by 20%, and sells 15% fewer lamingtons. How much money will it take from lamingtons next week?",
+      "options": [
+        "A$535.50",
+        "A$630.00",
+        "A$642.60",
+        "A$661.50",
+        "A$756.00"
+      ],
+      "answer": 2,
+      "explanation": "New price = A$3.50 × 1.2 = A$4.20. New number sold = 180 × 0.85 = 153. Takings = 153 × A$4.20 = A$642.60.",
+      "trap": "Combining the changes as +20% − 15% = +5% (A$661.50). Apply each change to its own quantity, then multiply."
+    },
+    {
+      "id": "qr-2-b1-04",
+      "level": 2,
+      "stimulus": "qr-2-b1-b",
+      "skill": "data-reading",
+      "prompt": "How long does the train take to travel from Strathfield to Penrith?",
+      "options": [
+        "22 min",
+        "37 min",
+        "53 min",
+        "69 min",
+        "93 min"
+      ],
+      "answer": 2,
+      "explanation": "07:58 to 08:00 is 2 min, and 08:00 to 08:51 is 51 min. Total = 2 + 51 = 53 min.",
+      "trap": "Subtracting the times like ordinary numbers (851 − 758 = 93). There are 60 minutes in an hour, not 100."
+    },
+    {
+      "id": "qr-2-b1-05",
+      "level": 2,
+      "stimulus": "qr-2-b1-b",
+      "skill": "speed-distance-time",
+      "prompt": "What is the train's average speed from Central to Penrith, to the nearest km/h?",
+      "options": [
+        "48 km/h",
+        "50 km/h",
+        "55 km/h",
+        "75 km/h",
+        "80 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Time = 08:51 − 07:42 = 69 min = 69/60 h = 1.15 h. Speed = 55 ÷ 1.15 = 47.8, which rounds to 48 km/h.",
+      "trap": "Writing 1 h 9 min as 1.09 h. Nine minutes is 9/60 = 0.15 h, so the time is 1.15 h."
+    },
+    {
+      "id": "qr-2-b1-06",
+      "level": 2,
+      "stimulus": "qr-2-b1-b",
+      "skill": "percentages",
+      "prompt": "Sam makes 4 off-peak return trips between Central and Penrith. What is his total fare? Do not round until the final answer, then give it to the nearest cent.",
+      "options": [
+        "A$12.86",
+        "A$15.01",
+        "A$21.44",
+        "A$30.02",
+        "A$42.88"
+      ],
+      "answer": 3,
+      "explanation": "Off-peak single = A$5.36 × 0.7 = A$3.752. 4 return trips = 8 single trips, so 8 × A$3.752 = A$30.016, which rounds to A$30.02.",
+      "trap": "Counting 4 trips instead of 8. Each return trip is two single journeys."
+    },
+    {
+      "id": "qr-3-b1-01",
+      "level": 3,
+      "stimulus": "qr-3-b1-a",
+      "skill": "ratios",
+      "prompt": "How much butter is needed to make 60 biscuits?",
+      "options": [
+        "50 g",
+        "185 g",
+        "250 g",
+        "312.5 g",
+        "375 g"
+      ],
+      "answer": 3,
+      "explanation": "Scale factor = 60 ÷ 24 = 2.5. Butter = 125 g × 2.5 = 312.5 g.",
+      "trap": "Rounding the scale factor to 2 or 3. 60 ÷ 24 is exactly 2.5, so use 2.5."
+    },
+    {
+      "id": "qr-3-b1-02",
+      "level": 3,
+      "stimulus": "qr-3-b1-a",
+      "skill": "ratios",
+      "prompt": "Ella has 400 g of brown sugar and plenty of every other ingredient. What is the greatest number of whole biscuits she can make?",
+      "options": [
+        "9",
+        "48",
+        "57",
+        "58",
+        "72"
+      ],
+      "answer": 3,
+      "explanation": "Sugar allows 400 ÷ 165 = 2.424 batches. 2.424 × 24 = 58.18, so she can make 58 whole biscuits.",
+      "trap": "Only counting whole batches (48 biscuits). Part of a batch is allowed because the recipe scales evenly."
+    },
+    {
+      "id": "qr-3-b1-03",
+      "level": 3,
+      "stimulus": "qr-3-b1-a",
+      "skill": "rates",
+      "prompt": "What will Ella pay for the butter needed to make 60 biscuits?",
+      "options": [
+        "A$5.40",
+        "A$6.75",
+        "A$10.80",
+        "A$13.50",
+        "A$16.20"
+      ],
+      "answer": 2,
+      "explanation": "60 biscuits need 312.5 g of butter. One block (250 g) is not enough, so she needs 2 blocks: 2 × A$5.40 = A$10.80.",
+      "trap": "Paying for part of a block (312.5 ÷ 250 × A$5.40 = A$6.75). Butter only comes in whole blocks, so round up."
+    },
+    {
+      "id": "qr-3-b1-04",
+      "level": 3,
+      "stimulus": "qr-3-b1-b",
+      "skill": "averages",
+      "prompt": "What is the mean of the average daily output for the four months shown?",
+      "options": [
+        "19.4 kWh",
+        "23.6 kWh",
+        "24.2 kWh",
+        "24.8 kWh",
+        "32.3 kWh"
+      ],
+      "answer": 2,
+      "explanation": "Total = 32.4 + 22.1 + 14.8 + 27.5 = 96.8. Mean = 96.8 ÷ 4 = 24.2 kWh.",
+      "trap": "Finding the median (24.8) or the midpoint of the highest and lowest (23.6) instead of the mean."
+    },
+    {
+      "id": "qr-3-b1-05",
+      "level": 3,
+      "stimulus": "qr-3-b1-b",
+      "skill": "percentages",
+      "prompt": "By what percentage is July's average daily output lower than January's? Give your answer to the nearest whole percent.",
+      "options": [
+        "18%",
+        "46%",
+        "54%",
+        "119%",
+        "219%"
+      ],
+      "answer": 2,
+      "explanation": "Decrease = 32.4 − 14.8 = 17.6 kWh. Percentage decrease = 17.6 ÷ 32.4 × 100 = 54.3%, which rounds to 54%.",
+      "trap": "Dividing by July's figure (giving 119%). A decrease from January must be divided by January's value, the starting point."
+    },
+    {
+      "id": "qr-3-b1-06",
+      "level": 3,
+      "stimulus": "qr-3-b1-b",
+      "skill": "rates",
+      "prompt": "October has 31 days. How much does the household earn from exported electricity in October, to the nearest cent?",
+      "options": [
+        "A$11.70",
+        "A$12.09",
+        "A$15.62",
+        "A$51.15",
+        "A$64.48"
+      ],
+      "answer": 1,
+      "explanation": "Surplus per day = 27.5 − 21.0 = 6.5 kWh. Over 31 days: 6.5 × 31 = 201.5 kWh. Earnings = 201.5 × A$0.06 = A$12.09.",
+      "trap": "Using the whole output (27.5 kWh) instead of only the surplus. The household is only paid for what it does not use itself."
+    },
+    {
+      "id": "qr-4-b1-01",
+      "level": 4,
+      "stimulus": "qr-4-b1-a",
+      "skill": "rates",
+      "prompt": "Priya exchanges A$1,500 for Japanese yen. How many yen does she receive, to the nearest yen?",
+      "options": [
+        "¥115,800",
+        "¥141,855",
+        "¥144,557",
+        "¥144,750",
+        "¥147,645"
+      ],
+      "answer": 1,
+      "explanation": "Commission = 2% × A$1,500 = A$30, leaving A$1,470. A$1,470 × 96.50 = ¥141,855.",
+      "trap": "Forgetting the commission (¥144,750), or taking off A$2 instead of 2%."
+    },
+    {
+      "id": "qr-4-b1-02",
+      "level": 4,
+      "stimulus": "qr-4-b1-a",
+      "skill": "rates",
+      "prompt": "After her trip, Priya sells her remaining ¥18,200 back to the booth. How many A$ does she receive, to the nearest cent?",
+      "options": [
+        "A$171.50",
+        "A$175.00",
+        "A$182.00",
+        "A$184.83",
+        "A$188.60"
+      ],
+      "answer": 1,
+      "explanation": "Use the buy-back rate: ¥18,200 ÷ 104.00 = A$175.00. No commission applies to buy-backs.",
+      "trap": "Using the 'Booth sells' rate of 96.50 (giving A$188.60). When you hand foreign cash back, use the buy-back column."
+    },
+    {
+      "id": "qr-4-b1-03",
+      "level": 4,
+      "stimulus": "qr-4-b1-a",
+      "skill": "rates",
+      "prompt": "Tom has NZ$540 left over. He sells it back to the booth for A$, then uses all of those A$ to buy US dollars. How many US dollars does he end up with, to the nearest cent?",
+      "options": [
+        "US$296.35",
+        "US$302.40",
+        "US$308.57",
+        "US$313.60",
+        "US$379.33"
+      ],
+      "answer": 1,
+      "explanation": "Step 1: NZ$540 ÷ 1.12 = A$482.14 (no commission). Step 2: take off 2%: A$482.14 × 0.98 = A$472.50. Step 3: × 0.64 = US$302.40.",
+      "trap": "Using the 'Booth sells' rate (1.08) for the NZ$ step, or charging the 2% commission twice. Commission applies only when buying foreign currency."
+    },
+    {
+      "id": "qr-4-b1-04",
+      "level": 4,
+      "stimulus": "qr-4-b1-b",
+      "skill": "arithmetic",
+      "prompt": "How much does the Flex option cost a non-student for one year?",
+      "options": [
+        "A$228.40",
+        "A$709.79",
+        "A$766.60",
+        "A$777.40",
+        "A$826.40"
+      ],
+      "answer": 4,
+      "explanation": "Weekly fees = 52 × A$14.95 = A$777.40. Add the joining fee: A$777.40 + A$49.00 = A$826.40.",
+      "trap": "Treating a year as 12 months of 4 weeks (48 weeks). The stimulus says to use 52 weeks."
+    },
+    {
+      "id": "qr-4-b1-05",
+      "level": 4,
+      "stimulus": "qr-4-b1-b",
+      "skill": "percentages",
+      "prompt": "For one year, how much does a student save by choosing Annual instead of Flex?",
+      "options": [
+        "A$74.29",
+        "A$115.94",
+        "A$123.29",
+        "A$136.40",
+        "A$239.90"
+      ],
+      "answer": 2,
+      "explanation": "Student Flex = A$49.00 + 0.85 × A$777.40 = A$709.79. Student Annual = 0.85 × A$690.00 = A$586.50. Saving = A$709.79 − A$586.50 = A$123.29.",
+      "trap": "Applying the 15% discount to the joining fee as well (giving A$115.94). Read which costs the discount covers."
+    },
+    {
+      "id": "qr-4-b1-06",
+      "level": 4,
+      "stimulus": "qr-4-b1-b",
+      "skill": "rates",
+      "prompt": "A non-student is choosing between Casual and Annual for one year. What is the smallest number of visits in the year for which Annual is cheaper than Casual?",
+      "options": [
+        "27 visits",
+        "31 visits",
+        "32 visits",
+        "36 visits",
+        "38 visits"
+      ],
+      "answer": 2,
+      "explanation": "A$690 ÷ A$22 = 31.36. At 31 visits Casual costs A$682, which is less than A$690. At 32 visits Casual costs A$704, so Annual is cheaper from 32 visits.",
+      "trap": "Rounding 31.36 down to 31. At 31 visits Casual is still cheaper, so you must round up."
+    },
+    {
+      "id": "qr-5-b1-01",
+      "level": 5,
+      "stimulus": "qr-5-b1-a",
+      "skill": "rates",
+      "prompt": "Assuming metformin is dispensed at the average rate, on which day does its stock first fall below a 7-day supply (at the end of trading)?",
+      "options": [
+        "5 March",
+        "6 March",
+        "7 March",
+        "12 March",
+        "13 March"
+      ],
+      "answer": 1,
+      "explanation": "7-day supply = 7 × 140 = 980 tablets. Stock = 18 × 100 = 1800. After 5 days: 1800 − 700 = 1100 (not yet below). After 6 days: 1800 − 840 = 960, below 980, so the date is 1 March + 5 days = 6 March.",
+      "trap": "Off-by-one date errors: 1 March is day 1, so the end of day 6 is 6 March, not 7 March. Also check the question asks for the reorder point, not when stock runs out."
+    },
+    {
+      "id": "qr-5-b1-02",
+      "level": 5,
+      "stimulus": "qr-5-b1-a",
+      "skill": "percentages",
+      "prompt": "The wholesaler raises the price of atorvastatin by 12.5%, then gives a 10% discount on any order of 40 or more packs. The pharmacy orders exactly enough whole packs for 30 days. What is the cost of the order, to the nearest cent?",
+      "options": [
+        "A$421.20",
+        "A$468.00",
+        "A$473.85",
+        "A$479.70",
+        "A$526.50"
+      ],
+      "answer": 2,
+      "explanation": "Tablets needed = 65 × 30 = 1,950 = 65 packs (so the discount applies). New price per pack = A$7.20 × 1.125 × 0.9 = A$7.29. Cost = 65 × A$7.29 = A$473.85.",
+      "trap": "Combining the changes as +12.5% − 10% = +2.5% (A$479.70). Successive percentage changes multiply: 1.125 × 0.9 = 1.0125."
+    },
+    {
+      "id": "qr-5-b1-03",
+      "level": 5,
+      "stimulus": "qr-5-b1-a",
+      "skill": "percentages",
+      "prompt": "The current wholesale cost of paracetamol is 24% higher than it was a year ago. What would the pharmacy's 1 March paracetamol stock have cost at last year's price, to the nearest cent?",
+      "options": [
+        "A$2.50",
+        "A$82.46",
+        "A$84.50",
+        "A$87.50",
+        "A$108.50"
+      ],
+      "answer": 3,
+      "explanation": "Current stock value = 35 × A$3.10 = A$108.50. This is 124% of last year's value, so last year's = A$108.50 ÷ 1.24 = A$87.50.",
+      "trap": "Taking 24% off the current value (A$82.46). The 24% is a percentage of last year's price, so divide by 1.24 instead."
+    },
+    {
+      "id": "qr-5-b1-04",
+      "level": 5,
+      "stimulus": "qr-5-b1-b",
+      "skill": "percentages",
+      "prompt": "What is the overall occupancy across all four wards combined, to 1 decimal place?",
+      "options": [
+        "20.2%",
+        "78.8%",
+        "79.8%",
+        "91.0%",
+        "125.3%"
+      ],
+      "answer": 2,
+      "explanation": "Occupied beds: 28 + 21 + 15 + 27 = 91. Total beds = 114. 91 ÷ 114 × 100 = 79.82%, which is 79.8% to 1 d.p.",
+      "trap": "Averaging the four percentages (78.8%). The wards are different sizes, so work out the actual numbers of beds first."
+    },
+    {
+      "id": "qr-5-b1-05",
+      "level": 5,
+      "stimulus": "qr-5-b1-b",
+      "skill": "ratios",
+      "prompt": "What is the minimum total number of nurses needed across the four wards on Monday morning?",
+      "options": [
+        "24",
+        "26",
+        "27",
+        "28",
+        "34"
+      ],
+      "answer": 3,
+      "explanation": "Ratio nurses per ward (rounded up): Cardiology 28 ÷ 4 = 7; Orthopaedics 21 ÷ 5 = 4.2 → 5; Paediatrics 15 ÷ 3 = 5; Respiratory 27 ÷ 4 = 6.75 → 7. Total 24, plus 4 nurses in charge = 28.",
+      "trap": "Adding the unrounded figures (22.95) and rounding the total. Each ward must meet its own ratio, so round up ward by ward."
+    },
+    {
+      "id": "qr-5-b1-06",
+      "level": 5,
+      "stimulus": "qr-5-b1-b",
+      "skill": "percentages",
+      "prompt": "The number of patients in Respiratory on Monday was 12.5% higher than on the previous Monday. What was Respiratory's occupancy on the previous Monday, to 1 decimal place?",
+      "options": [
+        "77.5%",
+        "78.8%",
+        "80.0%",
+        "88.9%",
+        "101.3%"
+      ],
+      "answer": 2,
+      "explanation": "Previous patients = 27 ÷ 1.125 = 24. Occupancy = 24 ÷ 30 × 100 = 80.0%.",
+      "trap": "Taking 12.5% off this Monday's figure (giving 78.8%). The 12.5% increase was calculated on the previous Monday's number, so divide by 1.125."
     }
   ]
 }
