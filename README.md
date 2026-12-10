@@ -53,6 +53,16 @@ Then open the same app link and enter Dad's PIN. Dad gets his own levels, sessio
 shows a **Test profile** badge, and is never counted on the parent dashboard or in Chloe's levels.
 To switch profiles on one device, tap **Sign out** in the bottom bar and enter the other PIN.
 
+### 7. Rewards and extras
+- **Streak:** a day counts when a full session is finished; 2 streak savers a month cover a missed day.
+- **Weekly goal:** 3 full sessions (Mon–Sun), shown as a ring on the home screen.
+- **17 badges** with a celebration screen, plus personal bests (Awards tab).
+- **Daily challenge:** 5 mixed questions once a day for +50 points (doesn't count as a full session).
+- **Skill map:** each skill is Mastered (80%+ over 6+ answers), Nearly there, Learning or Not started (Skills tab).
+- **Themes:** Ocean (500 pts), Sunset (1,500), Mint (3,000), Galaxy (6,000), under Profile. Points are never spent.
+- **Exam mode:** 15 questions from one area at real UCAT ANZ pace (VR 30s, DM 63s, QR 43s, SJ 23s per question), no feedback until a full review at the end.
+- Parents see Chloe's streak, weekly goal, badges and skill map on the dashboard.
+
 ## Topping up questions (home PC)
 
 Needs Node 18+, git, and Claude Code signed in.

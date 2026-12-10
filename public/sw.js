@@ -1,5 +1,5 @@
 // Caches the app shell so it opens instantly; questions and results always come live from the server.
-const VERSION = "ucat-v3";
+const VERSION = "ucat-v4";
 const SHELL = ["/", "/app.css", "/app.js", "/icons.js", "/manifest.webmanifest", "/icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {

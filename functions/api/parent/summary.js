@@ -2,6 +2,7 @@ import { db, handler, json } from "../../../lib/db.js";
 import { requireParent } from "../../../lib/auth.js";
 import { getLevels } from "../../../lib/adaptive.js";
 import { QUESTIONS, STIMULI, SUBTESTS } from "../../../lib/bank.js";
+import { getStats, badgeList, skillMap, awardBadges } from "../../../lib/rewards.js";
 
 // Everything the parent dashboard shows, in one request. Chloe only: the "Dad" test profile is never included.
 export const onRequestGet = handler(async ({ request, env }) => {
@@ -69,8 +70,19 @@ export const onRequestGet = handler(async ({ request, env }) => {
     })
     .filter(Boolean);
 
+  const stats = await getStats(DB, "chloe", levels);
+  await awardBadges(DB, "chloe", stats);
+  const rewards = {
+    streak: stats.streak, bestStreak: stats.bestStreak, saversLeft: stats.saversLeft, weekly: stats.weekly,
+    weeksGoalMet: stats.weeksGoalMet, points: stats.points, bestScore: stats.bestScore,
+    dailyDone: stats.dailyDone, examsDone: stats.examsDone,
+    badges: await badgeList(DB, "chloe"),
+    skills: await skillMap(DB, "chloe"),
+  };
+
   return json({
     viewer,
+    rewards,
     student: env.STUDENT_NAME || "Student",
     totals: {
       sessions: sessions.length,
@@ -85,7 +97,7 @@ export const onRequestGet = handler(async ({ request, env }) => {
     weeks,
     levelHistory: history,
     recentSessions: sessions.slice(0, 20).map((s) => ({
-      at: s.finished_at, subtest: s.subtest, score: s.correct, total: JSON.parse(s.question_ids).length,
+      at: s.finished_at, subtest: s.subtest, mode: s.mode, score: s.correct, total: JSON.parse(s.question_ids).length,
       minutes: Math.max(1, Math.round((s.finished_at - s.started_at) / 60000)),
     })),
     missed,

@@ -152,6 +152,8 @@ function render() {
       <div class="kpi glass">${sq("SJ", "target")}<div><b>${pct(t.accuracy30)}</b><span>correct, 30 days</span><small>All time: ${pct(t.accuracy)}</small></div></div>
     </section>
 
+    ${rewardsPanel()}
+
     <div class="two">
       <section class="panel glass chart">
         <h2>Sessions per week</h2>
@@ -178,6 +180,8 @@ function render() {
       ${focus()}
     </section>
 
+    ${skillPanel()}
+
     <section class="panel glass" id="missed">
       <h2>Questions she got wrong</h2>
       <p class="note">Tap one to see her answer, the right answer and the explanation. Missed questions come back in later sessions.</p>
@@ -191,7 +195,7 @@ function render() {
     <section class="panel glass">
       <h2>Recent sessions</h2>
       <table class="recent"><thead><tr><th>When</th><th>Area</th><th>Score</th><th>Time</th></tr></thead>
-      <tbody>${d.recentSessions.map((s) => `<tr><td>${fmtTime(s.at)}</td><td>${NAMES[s.subtest] || s.subtest}</td><td><b>${s.score % 1 ? s.score.toFixed(1) : s.score}</b> / ${s.total}</td><td>${s.minutes} min</td></tr>`).join("")}</tbody></table>
+      <tbody>${d.recentSessions.map((s) => `<tr><td>${fmtTime(s.at)}</td><td>${s.mode === "daily" ? "Daily challenge" : s.mode === "exam" ? `Exam · ${NAMES[s.subtest]}` : NAMES[s.subtest] || s.subtest}</td><td><b>${s.score % 1 ? s.score.toFixed(1) : s.score}</b> / ${s.total}</td><td>${s.minutes} min</td></tr>`).join("")}</tbody></table>
     </section>
     ${pinInfo.pinSet ? pinPanel() : ""}
     ${dadPanel()}`;
@@ -216,6 +220,37 @@ function bindPin() {
     if (student === "dad") { pinInfo.dadPinSet = true; msg.textContent = "✓ Dad's PIN saved. Sign in with it in the app to try it out."; }
     else { pinInfo.pinSet = true; msg.textContent = "✓ PIN saved. Let her know the new PIN in person."; }
   }));
+}
+
+function rewardsPanel() {
+  const r = data.rewards;
+  if (!r) return "";
+  const got = r.badges.filter((b) => b.earned);
+  return `<section class="panel glass">
+    <h2>Habits and awards</h2>
+    <p class="note">A day counts towards her streak when she finishes a full session. She gets 2 streak savers a month, so one missed day doesn't reset it. Weekly goal: ${r.weekly.goal} full sessions (Mon–Sun).</p>
+    <div class="tiles" style="margin-bottom:12px">
+      <div class="kpi glass">${sq("QR", "flame")}<div><b>${r.streak}</b><span>day streak</span><small>Best: ${r.bestStreak} · ${r.saversLeft} saver${r.saversLeft === 1 ? "" : "s"} left</small></div></div>
+      <div class="kpi glass">${sq("VR", "target")}<div><b>${Math.min(r.weekly.done, r.weekly.goal)}/${r.weekly.goal}</b><span>weekly goal</span><small>Met ${r.weeksGoalMet} week${r.weeksGoalMet === 1 ? "" : "s"} so far</small></div></div>
+      <div class="kpi glass">${sq("DM", "trophy")}<div><b>${got.length}/${r.badges.length}</b><span>badges</span><small>${r.dailyDone} daily challenge${r.dailyDone === 1 ? "" : "s"} · ${r.examsDone} exam${r.examsDone === 1 ? "" : "s"}</small></div></div>
+      <div class="kpi glass">${sq("SJ", "gem")}<div><b>${r.points.toLocaleString("en-AU")}</b><span>points</span><small>Best session: ${r.bestScore == null ? "–" : r.bestScore + "%"}</small></div></div>
+    </div>
+    ${got.length ? `<div class="chips" style="margin:0">${got.map((b) => `<span class="chip on" title="${esc(b.desc)}">${icon(b.icon, 13)} ${esc(b.name)}</span>`).join("")}</div>` : `<p class="muted">No badges yet. Her first comes after her first full session.</p>`}
+  </section>`;
+}
+
+function skillPanel() {
+  const r = data.rewards;
+  if (!r) return "";
+  const label = { mastered: "Mastered", close: "Nearly there", learning: "Learning", new: "Not started" };
+  return `<section class="panel glass">
+    <h2>Skill map</h2>
+    <p class="note">From her last 10 answers on each skill. Mastered = 80%+ over at least 6 answers.</p>
+    <div class="areas-list">${r.skills.map((g) => `<div class="area-row" style="grid-template-columns:auto 1fr">
+      ${sq(g.subtest, g.subtest, 20)}
+      <div><b>${NAMES[g.subtest]}</b><div class="chips" style="margin:8px 0 0">${g.skills.map((k) => `<span class="badge ${k.state === "mastered" ? "fixed" : k.state === "close" ? "close" : k.state === "learning" ? "open" : ""}" style="${k.state === "new" ? "background:rgba(124,58,237,.08);color:var(--ink-3)" : ""}">${esc(nice(k.skill))}: ${label[k.state]}${k.accuracy != null ? ` ${k.accuracy}%` : ""}</span>`).join("")}</div></div>
+    </div>`).join("")}</div>
+  </section>`;
 }
 
 function focus() {
