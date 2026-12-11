@@ -751,6 +751,456 @@
       "answer": 2,
       "explanation": "Option C shows that the app users were different to begin with, so their extra improvement might come from motivation and extra study rather than the app. If so, forcing everyone to use it may not produce a 12% rise. A and B don't affect whether the app raises scores, and D makes the comparison fairer.",
       "trap": "Choosing A or B because they're reasons not to like the app. To weaken a conclusion about cause and effect, look for another explanation of the result."
+    },
+    {
+      "id": "dm-1-b2-01",
+      "level": 1,
+      "skill": "deduction",
+      "prompt": "Every student who went on the Year 8 excursion to the Australian Museum had a signed permission note. Lachlan did not have a signed permission note.\n\nWhich of the following must be true?",
+      "options": [
+        "Lachlan went on the excursion but forgot his note.",
+        "Lachlan did not go on the excursion.",
+        "Everyone who had a signed note went on the excursion.",
+        "Lachlan was sick on the day of the excursion."
+      ],
+      "answer": 1,
+      "explanation": "Everyone who went had a signed note. Lachlan had no note, so he cannot have been one of the students who went.",
+      "trap": "Option C reverses the rule: 'everyone who went had a note' does not mean 'everyone with a note went'."
+    },
+    {
+      "id": "dm-1-b2-02",
+      "level": 1,
+      "skill": "puzzle",
+      "prompt": "Ivy, Jack, Kai and Leila each have one of four lockers in a row, numbered 1 to 4.\n• Jack has locker 3.\n• Ivy's locker is next to Jack's.\n• Leila's locker number is lower than Kai's.\n• Kai's locker is not next to Leila's.\n\nWho has locker 2?",
+      "options": [
+        "Ivy",
+        "Kai",
+        "Leila",
+        "It cannot be worked out"
+      ],
+      "answer": 0,
+      "explanation": "Ivy must have locker 2 or 4. If Ivy had 4, Leila and Kai would have 1 and 2, which are next to each other. So Ivy has 2, Leila has 1 and Kai has 4.",
+      "trap": "Choosing 'cannot be worked out' after using only the first three clues, which leave Ivy in locker 2 or 4."
+    },
+    {
+      "id": "dm-1-b2-03",
+      "level": 1,
+      "skill": "venn",
+      "prompt": "A Year 8 class of 28 students was asked which Sydney beaches they visited over the summer holidays. 15 had visited Bondi, 11 had visited Manly, and 4 had visited both.\n\nHow many students had visited neither beach?",
+      "options": [
+        "2",
+        "6",
+        "11",
+        "22"
+      ],
+      "answer": 1,
+      "explanation": "Students who visited at least one beach = 15 + 11 − 4 = 22. Neither = 28 − 22 = 6.",
+      "trap": "Getting 2 by working out 28 − 15 − 11, which counts the 4 students who visited both beaches twice."
+    },
+    {
+      "id": "dm-1-b2-04",
+      "level": 1,
+      "skill": "probability",
+      "prompt": "The 26 letters of the alphabet are written on 26 tiles and put in a bag. One tile is picked at random.\n\nWhat is the probability that the letter is NOT a vowel (A, E, I, O or U)?",
+      "options": [
+        "5/26",
+        "1/5",
+        "21/26",
+        "5/21"
+      ],
+      "answer": 2,
+      "explanation": "There are 5 vowels, so 26 − 5 = 21 letters are not vowels. The probability is 21/26.",
+      "trap": "Choosing 5/26, which is the probability that the letter IS a vowel."
+    },
+    {
+      "id": "dm-1-b2-05",
+      "level": 1,
+      "skill": "arguments",
+      "prompt": "Should our school set up a vegetable garden that students look after?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – my cousin's school has a vegetable garden.",
+        "No – vegetables taste bad.",
+        "Yes – gardens look nice.",
+        "Yes – students would learn how plants grow and where food comes from, which links directly to their science lessons."
+      ],
+      "answer": 3,
+      "explanation": "The strongest argument gives a relevant, important reason linked to the question. Option D names a real educational benefit; the others rely on copying another school, personal taste, or a minor point about looks.",
+      "trap": "Picking a 'Yes' or 'No' you agree with instead of judging how good the reason is."
+    },
+    {
+      "id": "dm-1-b2-06",
+      "level": 1,
+      "skill": "assumptions",
+      "prompt": "Tariq says: \"The bus to the beach leaves at 9:15, so if we get to the bus stop by 9:10 we'll definitely catch it.\"\n\nWhich assumption is Tariq making?",
+      "options": [
+        "The bus will not leave the stop before 9:15.",
+        "The weather at the beach will be sunny.",
+        "The bus will be crowded.",
+        "Tariq lives close to the bus stop."
+      ],
+      "answer": 0,
+      "explanation": "Tariq's 'definitely' only works if the bus doesn't leave early. If it could leave at 9:05, getting there at 9:10 might not be enough.",
+      "trap": "Choosing D because it sounds related to getting to the stop, but Tariq's claim is about arriving by 9:10, however far away he lives."
+    },
+    {
+      "id": "dm-2-b2-01",
+      "level": 2,
+      "skill": "deduction",
+      "prompt": "At a wildlife park, none of the reptiles are fed in the afternoon. Some of the animals in the Outback exhibit are reptiles.\n\nWhich of the following must be true?",
+      "options": [
+        "No animals in the Outback exhibit are fed in the afternoon.",
+        "All the reptiles at the park are in the Outback exhibit.",
+        "Some animals in the Outback exhibit are not fed in the afternoon.",
+        "Some reptiles are fed in the morning."
+      ],
+      "answer": 2,
+      "explanation": "The reptiles in the Outback exhibit are not fed in the afternoon, so at least some Outback animals aren't. We know nothing about the non-reptiles there, or when reptiles are actually fed.",
+      "trap": "Option A goes too far: only the reptiles are ruled out, and other Outback animals might be fed in the afternoon."
+    },
+    {
+      "id": "dm-2-b2-02",
+      "level": 2,
+      "skill": "puzzle",
+      "prompt": "Amara, Beau, Cleo and Dev each run the school radio station on one day from Monday to Thursday, one person per day.\n• Cleo is on Wednesday.\n• Beau's day is earlier in the week than Amara's.\n• Dev's day is not next to Cleo's day.\n\nWho runs the station on Thursday?",
+      "options": [
+        "Beau",
+        "Amara",
+        "Dev",
+        "It cannot be worked out"
+      ],
+      "answer": 1,
+      "explanation": "Dev can't be on Tuesday or Thursday (both next to Wednesday), so Dev is on Monday. Beau and Amara take Tuesday and Thursday, and Beau is earlier, so Amara is on Thursday.",
+      "trap": "Forgetting that Thursday is next to Wednesday, and putting Dev there."
+    },
+    {
+      "id": "dm-2-b2-03",
+      "level": 2,
+      "skill": "venn",
+      "prompt": "At a surf life saving carnival, 36 nippers each entered the board race, the beach sprint, or both. 21 entered the board race and 19 entered the beach sprint.\n\nHow many nippers entered the board race only?",
+      "options": [
+        "4",
+        "15",
+        "17",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "Both = 21 + 19 − 36 = 4. Board race only = 21 − 4 = 17.",
+      "trap": "Choosing 4, which is the number who entered both events, not the board race only."
+    },
+    {
+      "id": "dm-2-b2-04",
+      "level": 2,
+      "skill": "probability",
+      "prompt": "At a school fete, players pick one plastic duck from a pond. 3 out of every 20 ducks have a star underneath and win a prize, and each duck is put back after it is picked.\n\nIf 160 people each play once, about how many prizes would you expect to be won?",
+      "options": [
+        "8",
+        "48",
+        "136",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "Expected prizes = 160 × 3/20 = 24.",
+      "trap": "Getting 8 by working out 160 ÷ 20 and forgetting to multiply by the 3 winning ducks."
+    },
+    {
+      "id": "dm-2-b2-05",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Some Year 9 students say: \"The compost bins we set up last year are the reason the school vegetable garden grew more tomatoes this year.\"\n\nWhich of the following, if true, most strengthens their claim?",
+      "options": [
+        "The garden beds that got compost grew more tomatoes than the beds that didn't, even though all the beds got the same water and sunlight.",
+        "Most students enjoyed using the compost bins.",
+        "This summer was warmer and sunnier than last summer.",
+        "The compost bins were bought from a local hardware shop."
+      ],
+      "answer": 0,
+      "explanation": "Option A compares beds with and without compost while keeping water and sunlight the same, so the compost is the most likely cause of the difference. Option C actually weakens the claim by giving another explanation.",
+      "trap": "Choosing C because it's about growing conditions; a sunnier summer is another reason for more tomatoes, so it weakens the claim."
+    },
+    {
+      "id": "dm-2-b2-06",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Should a high school require students to keep their mobile phones in lockers during class time?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – some teachers don't like phones.",
+        "No – everyone has a phone these days.",
+        "No – phones are expensive and might be stolen from lockers.",
+        "Yes – phones in class distract students from learning, and keeping them in lockers removes that distraction."
+      ],
+      "answer": 3,
+      "explanation": "Option D addresses the main purpose of class time, which is learning, and shows how the rule helps. The others are personal dislike, a popularity point, or a smaller practical worry that doesn't address learning.",
+      "trap": "Choosing C because theft sounds serious, but it is a side issue that could be solved with locks and doesn't address learning in class."
+    },
+    {
+      "id": "dm-3-b2-01",
+      "level": 3,
+      "skill": "deduction",
+      "prompt": "In a country town, if a total fire ban is declared for a Saturday, the community barbecue that day is cancelled. Whenever the barbecue is cancelled, the money already raised is moved to the next event. This month, the money raised was not moved to the next event.\n\nWhich of the following must be true?",
+      "options": [
+        "No total fire ban was declared for this month's barbecue day.",
+        "A total fire ban was declared, but the barbecue went ahead anyway.",
+        "The barbecue was cancelled for a different reason.",
+        "Whenever there is no fire ban, the money is moved to the next event."
+      ],
+      "answer": 0,
+      "explanation": "The money wasn't moved, so the barbecue can't have been cancelled. If it wasn't cancelled, there can't have been a fire ban, because a fire ban always leads to cancellation.",
+      "trap": "Option D reverses the rules: they say what happens when there IS a fire ban, not what happens when there isn't one."
+    },
+    {
+      "id": "dm-3-b2-02",
+      "level": 3,
+      "skill": "puzzle",
+      "prompt": "Mei, Noah and Priya each learn a different language (Japanese, French or Indonesian) and each catch a different bus to school (Route 1, Route 2 or Route 3).\n• The student who learns French catches Route 3.\n• Mei does not learn French.\n• Noah catches Route 1.\n• Mei does not learn Indonesian.\n\nWhich language does the student who catches Route 2 learn?",
+      "options": [
+        "French",
+        "Indonesian",
+        "Japanese",
+        "It cannot be worked out"
+      ],
+      "answer": 2,
+      "explanation": "Noah is on Route 1, so he isn't the French learner (French is Route 3), and neither is Mei. So Priya learns French and catches Route 3, leaving Mei on Route 2. Mei isn't French or Indonesian, so she learns Japanese.",
+      "trap": "Stopping after finding Priya learns French and guessing that the Route 2 student must learn Indonesian."
+    },
+    {
+      "id": "dm-3-b2-03",
+      "level": 3,
+      "skill": "venn",
+      "prompt": "There are 32 students in a cooking elective. 20 of them can make pasta from scratch and 18 can bake bread.\n\nWhat is the smallest possible number of students who can do both?",
+      "options": [
+        "0",
+        "6",
+        "14",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "20 + 18 = 38, but there are only 32 students, so at least 38 − 32 = 6 students must have been counted twice. So at least 6 can do both.",
+      "trap": "Choosing 0 by assuming the two groups could be completely separate; 20 + 18 is more than the class size, so they must overlap."
+    },
+    {
+      "id": "dm-3-b2-04",
+      "level": 3,
+      "skill": "arguments",
+      "prompt": "Should large supermarkets be required to donate unsold food that is still safe to eat to charities, instead of throwing it away?\n\nSelect the strongest argument.",
+      "options": [
+        "Yes – throwing away food is always completely wrong.",
+        "No – supermarkets already make plenty of money.",
+        "No – some of the food might be past its best-before date.",
+        "Yes – it would reduce food waste and help feed people in need, using food that is still safe to eat."
+      ],
+      "answer": 3,
+      "explanation": "Option D gives two relevant, significant benefits that follow directly from the change. A is an absolute statement with no reason, B doesn't address donating food, and C is already covered because the rule only applies to food that is safe to eat.",
+      "trap": "Choosing C (the best-before option) without noticing that the question only covers food that is still safe to eat."
+    },
+    {
+      "id": "dm-3-b2-05",
+      "level": 3,
+      "skill": "assumptions",
+      "prompt": "A council officer says: \"Since we installed extra bins along the riverside walking track, the amount of litter our crews collect from the river each month has dropped by a third. So the extra bins have reduced littering.\"\n\nWhich assumption is the officer making?",
+      "options": [
+        "Most people prefer using bins to littering.",
+        "The crews put the same amount of effort into collecting litter from the river before and after the bins were installed.",
+        "The bins are emptied every day.",
+        "Litter in the river is harmful to wildlife."
+      ],
+      "answer": 1,
+      "explanation": "The officer uses litter collected as a measure of littering. That only works if collection effort stayed the same; if the crews did fewer clean-ups, less litter would be collected even if littering hadn't changed.",
+      "trap": "Choosing D because it's true and related to the topic, but the argument doesn't depend on why litter matters."
+    },
+    {
+      "id": "dm-3-b2-06",
+      "level": 3,
+      "skill": "arguments",
+      "prompt": "A sports drink company says: \"In a junior basketball league, players who drank our sports drink during games scored more points on average than players who drank only water. So our drink improves performance.\"\n\nWhich of the following, if true, most weakens the company's claim?",
+      "options": [
+        "The sports drink contains sugar and salt.",
+        "Some players didn't like the taste of the sports drink.",
+        "The sports drink was given free mainly to players in the top teams, who were already the most experienced players in the league.",
+        "Points in every game were recorded by the same official scorers."
+      ],
+      "answer": 2,
+      "explanation": "Option C gives another explanation: the drink-drinkers were already the stronger players, so they would score more points anyway. A and B don't affect whether the drink helps, and D makes the comparison fairer.",
+      "trap": "Choosing B because it sounds negative about the drink, but liking the taste has nothing to do with whether it improves performance."
+    },
+    {
+      "id": "dm-4-b2-01",
+      "level": 4,
+      "skill": "deduction",
+      "prompt": "Every volunteer at a Blue Mountains bushfire brigade has completed basic first aid. Some of the volunteers have also completed chainsaw training. No one who has completed chainsaw training is under 18.\n\nWhich conclusion does NOT follow?",
+      "options": [
+        "Some volunteers are 18 or older.",
+        "Some people with chainsaw training have completed basic first aid.",
+        "No volunteer who is under 18 has completed chainsaw training.",
+        "Some volunteers are under 18."
+      ],
+      "answer": 3,
+      "explanation": "The chainsaw-trained volunteers are 18 or older and (as volunteers) have first aid, so A and B follow, and C follows straight from the last statement. Nothing says any volunteer is under 18, so D might be true but doesn't have to be.",
+      "trap": "Choosing C because it mentions under-18 volunteers; it follows directly, since nobody with chainsaw training is under 18."
+    },
+    {
+      "id": "dm-4-b2-02",
+      "level": 4,
+      "skill": "puzzle",
+      "prompt": "Five pharmacy students – Ali, Bree, Daku, Erin and Finn – each do a one-day placement from Monday to Friday, one student per day.\n• Bree's placement is on Wednesday or Friday.\n• Daku's placement is the day immediately after Finn's.\n• Ali's placement is not on Monday.\n• Erin's placement is later in the week than Ali's, but not on Friday.\n\nWho does their placement on Wednesday?",
+      "options": [
+        "Daku",
+        "Ali",
+        "Erin",
+        "It cannot be worked out"
+      ],
+      "answer": 1,
+      "explanation": "If Bree were on Wednesday, Finn–Daku would be Mon–Tue or Thu–Fri, leaving Ali and Erin with Thu–Fri (Erin on Friday) or Mon–Tue (Ali on Monday), so Bree is on Friday. Of the Finn–Daku pairs left, only Mon–Tue works, leaving Ali on Wednesday and Erin on Thursday.",
+      "trap": "Not testing Bree on Wednesday first, and so thinking more than one arrangement is possible."
+    },
+    {
+      "id": "dm-4-b2-03",
+      "level": 4,
+      "skill": "venn",
+      "prompt": "40 medical students were asked which of three lectures they attended this week. 30 attended anatomy, 28 attended pharmacology and 25 attended ethics.\n\nWhat is the smallest possible number of students who attended all three lectures?",
+      "options": [
+        "0",
+        "3",
+        "18",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "Count who missed each lecture: 10 missed anatomy, 12 missed pharmacology and 15 missed ethics. At most 10 + 12 + 15 = 37 students missed at least one, so at least 40 − 37 = 3 attended all three.",
+      "trap": "Choosing 18, which is the smallest overlap of just anatomy and pharmacology (30 + 28 − 40), not of all three lectures."
+    },
+    {
+      "id": "dm-4-b2-04",
+      "level": 4,
+      "skill": "probability",
+      "prompt": "In a Year 11 group of 120 students, 45 study Chemistry. 30 of the Chemistry students also study Biology, and 25 of the students who don't study Chemistry study Biology.\n\nA student who studies Biology is chosen at random. What is the probability that they also study Chemistry?",
+      "options": [
+        "6/11",
+        "2/3",
+        "1/4",
+        "11/24"
+      ],
+      "answer": 0,
+      "explanation": "Biology students = 30 + 25 = 55. Of these, 30 study Chemistry, so the probability is 30/55 = 6/11.",
+      "trap": "Choosing 2/3, which is 30/45: the chance a Chemistry student studies Biology, the wrong way round."
+    },
+    {
+      "id": "dm-4-b2-05",
+      "level": 4,
+      "skill": "assumptions",
+      "prompt": "A health department report says: \"After free flu vaccines were offered to all children under 5, flu-related hospital admissions in that age group fell by 25%. If we offer free flu vaccines to children aged 5 to 12, their flu-related hospital admissions will fall by a similar amount.\"\n\nWhich assumption does the report rely on?",
+      "options": [
+        "Flu is usually more serious in children under 5 than in older children.",
+        "The vaccine for older children will be made by the same company.",
+        "Families of 5- to 12-year-olds will take up the free vaccine at a similar rate to families of under-5s.",
+        "Hospitals have enough beds for all children with flu."
+      ],
+      "answer": 2,
+      "explanation": "To predict a similar fall, the report needs older children to actually get vaccinated in similar numbers. If far fewer families took up the offer, admissions wouldn't fall by as much.",
+      "trap": "Choosing A: if flu is more serious in under-5s, that would make a similar fall less likely, so it is not something the report relies on."
+    },
+    {
+      "id": "dm-4-b2-06",
+      "level": 4,
+      "skill": "arguments",
+      "prompt": "A researcher claims that 20 minutes of outdoor play before class improves primary school students' concentration. Her evidence is that teachers at 10 schools that started the program reported that their students seemed to concentrate better.\n\nWhich of the following, if true, most strengthens the researcher's claim?",
+      "options": [
+        "Most students said they enjoyed the outdoor play.",
+        "The 10 schools chose to start the program because their teachers were keen on it.",
+        "The program costs nothing to run.",
+        "When similar schools were randomly chosen to start or not start the program, students' scores on a standard concentration test rose only at the schools that started it."
+      ],
+      "answer": 3,
+      "explanation": "Option D adds an objective measure and a fair comparison group, so the improvement is much more likely to be caused by the program. Teachers' impressions alone could be biased, especially if they were keen on it (option B, which weakens the claim).",
+      "trap": "Choosing A because students' enjoyment sounds positive, but enjoying the program doesn't show it improves concentration."
+    },
+    {
+      "id": "dm-5-b2-01",
+      "level": 5,
+      "skill": "deduction",
+      "prompt": "In an asthma trial, every participant who received the new inhaler kept a daily symptom diary. No participant who kept a symptom diary was aged over 65. Some participants aged over 65 reported improved sleep, and some participants who received the new inhaler also reported improved sleep.\n\nWhich of the following must be true?",
+      "options": [
+        "Some participants who reported improved sleep did not receive the new inhaler.",
+        "Some participants who kept a symptom diary did not report improved sleep.",
+        "Some participants aged over 65 kept a symptom diary.",
+        "Every participant who kept a symptom diary received the new inhaler."
+      ],
+      "answer": 0,
+      "explanation": "Anyone who received the inhaler kept a diary, so none of them were over 65. The over-65s who reported improved sleep therefore did not receive the inhaler, so some people with improved sleep did not receive it.",
+      "trap": "Choosing D, which reverses the first statement: inhaler users all kept diaries, but other participants might have kept diaries too."
+    },
+    {
+      "id": "dm-5-b2-02",
+      "level": 5,
+      "skill": "puzzle",
+      "prompt": "A clinic has six appointments this morning, at 9:00, 9:30, 10:00, 10:30, 11:00 and 11:30, one patient each. The patients are Gupta, Harris, Ito, Jones, Kaur and Lee.\n• Harris is seen immediately after Gupta.\n• Lee is seen at 10:00 or 10:30.\n• Jones is not seen first or last.\n• Ito is seen at some time before Kaur, and Kaur is seen at some time before Gupta.\n\nWhich of the following must be true?",
+      "options": [
+        "Kaur is seen at 9:30.",
+        "Jones is seen at some time before Lee.",
+        "Gupta is seen at 11:00.",
+        "Lee is seen at 10:00."
+      ],
+      "answer": 2,
+      "explanation": "Ito, Kaur and Gupta must come in that order with Harris right after Gupta, and neither Lee nor Jones can be last, so Harris is at 11:30 and Gupta at 11:00. Ito, Kaur, Jones and Lee then fill 9:00–10:30 in four possible ways, so options A, B and D are each possible but not certain.",
+      "trap": "Choosing B because it fits the first arrangement you find; in the order Ito, Kaur, Lee, Jones, Lee comes before Jones."
+    },
+    {
+      "id": "dm-5-b2-03",
+      "level": 5,
+      "skill": "probability",
+      "prompt": "A hospital ward has 10 nurses on shift, 4 of whom have intensive care (ICU) experience. Three of the 10 nurses are chosen at random to form a response team.\n\nWhat is the probability that the team includes at least one nurse with ICU experience?",
+      "options": [
+        "5/6",
+        "98/125",
+        "1/2",
+        "1/6"
+      ],
+      "answer": 0,
+      "explanation": "P(no ICU nurse) = 6/10 × 5/9 × 4/8 = 1/6. So P(at least one) = 1 − 1/6 = 5/6.",
+      "trap": "Getting 98/125 by using 1 − (6/10)³, which wrongly treats the nurses as if they could be chosen more than once."
+    },
+    {
+      "id": "dm-5-b2-04",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "Should junior doctors' hospital shifts be limited to a maximum of 12 hours?\n\nSelect the strongest argument.",
+      "options": [
+        "No – doctors in the past worked much longer shifts and coped.",
+        "Yes – tiredness after very long shifts increases the risk of medical errors, so limiting shift length would make patient care safer.",
+        "Yes – junior doctors would have more free time for hobbies.",
+        "No – some patients like seeing the same doctor all day, and longer shifts make this more likely."
+      ],
+      "answer": 1,
+      "explanation": "Option B links the limit directly to patient safety, the most important issue in hospital care. A appeals to tradition, C is a minor personal benefit, and D is relevant but much less important than avoiding errors.",
+      "trap": "Choosing D because it's about patients too; continuity is a real benefit, but it is far less significant than safety."
+    },
+    {
+      "id": "dm-5-b2-05",
+      "level": 5,
+      "skill": "assumptions",
+      "prompt": "A company manager says: \"A study found that people who did 30 minutes of brisk walking every day took fewer sick days from work. So if we pay for gym memberships for all our staff, the number of sick days they take will fall.\"\n\nWhich assumption is the manager making?",
+      "options": [
+        "Brisk walking is better exercise than going to the gym.",
+        "None of the staff currently do any exercise.",
+        "Gym memberships cost less than the sick days they would prevent.",
+        "Staff who are given free gym memberships will use them to exercise regularly."
+      ],
+      "answer": 3,
+      "explanation": "The plan only reduces sick days if staff actually exercise more. If most staff never use the memberships, there's no reason to expect fewer sick days.",
+      "trap": "Choosing C: cost matters when deciding whether the plan is worthwhile, but the manager's claim is only that sick days will fall."
+    },
+    {
+      "id": "dm-5-b2-06",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "A study found that during heatwaves, suburbs with more street trees had fewer heat-related hospital admissions per person than suburbs with fewer trees. The council concludes that planting more street trees will reduce heat-related hospital admissions.\n\nWhich of the following, if true, most weakens the council's conclusion?",
+      "options": [
+        "Newly planted street trees take around 10 years to give much shade.",
+        "Street trees also improve air quality.",
+        "Heatwaves are expected to become more common in future.",
+        "Suburbs with more street trees also have higher average incomes, and far more homes there have air conditioning."
+      ],
+      "answer": 3,
+      "explanation": "Option D gives another explanation: air conditioning, not the trees, could be protecting people in leafy suburbs. If so, planting trees might not reduce admissions at all.",
+      "trap": "Choosing A: a delay means the benefit comes later, but it doesn't challenge whether trees reduce admissions."
     }
   ]
 }

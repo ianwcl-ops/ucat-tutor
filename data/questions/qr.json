@@ -487,6 +487,358 @@
           ]
         ]
       }
+    },
+    "qr-1-b2-a": {
+      "title": "Year 8 camp budget",
+      "text": "Costs per student for a 3-day, 2-night Year 8 camp. Meals are charged for each of the 3 days and accommodation for each of the 2 nights.",
+      "table": {
+        "headers": [
+          "Item",
+          "Cost per student"
+        ],
+        "rows": [
+          [
+            "Bus (return)",
+            "A$45"
+          ],
+          [
+            "Accommodation (per night)",
+            "A$38"
+          ],
+          [
+            "Meals (per day)",
+            "A$22"
+          ],
+          [
+            "Activities (whole camp)",
+            "A$60"
+          ]
+        ]
+      }
+    },
+    "qr-1-b2-b": {
+      "title": "Rainwater tank",
+      "text": "A family collects rainwater from a shed roof with an area of 40 m². Each 1 mm of rain that falls on 1 m² of roof gives 1 litre of water. Their tank holds 5,000 litres; any extra water overflows and is lost. Monthly rainfall:",
+      "table": {
+        "headers": [
+          "Month",
+          "Rainfall (mm)"
+        ],
+        "rows": [
+          [
+            "January",
+            "95"
+          ],
+          [
+            "February",
+            "120"
+          ],
+          [
+            "March",
+            "110"
+          ],
+          [
+            "April",
+            "80"
+          ],
+          [
+            "May",
+            "70"
+          ],
+          [
+            "June",
+            "125"
+          ]
+        ]
+      }
+    },
+    "qr-2-b2-a": {
+      "title": "Netball season ladder",
+      "text": "A junior netball competition after 10 of its 14 rounds. Teams get 4 points for a win, 2 for a draw and 0 for a loss. A team's 'percentage' is (goals for ÷ goals against) × 100.",
+      "table": {
+        "headers": [
+          "Team",
+          "Played",
+          "Won",
+          "Drawn",
+          "Lost",
+          "Goals for",
+          "Goals against"
+        ],
+        "rows": [
+          [
+            "Kestrels",
+            "10",
+            "7",
+            "1",
+            "2",
+            "412",
+            "351"
+          ],
+          [
+            "Magpies",
+            "10",
+            "6",
+            "2",
+            "2",
+            "398",
+            "360"
+          ],
+          [
+            "Rosellas",
+            "10",
+            "5",
+            "0",
+            "5",
+            "377",
+            "380"
+          ],
+          [
+            "Ibis",
+            "10",
+            "3",
+            "1",
+            "6",
+            "340",
+            "395"
+          ],
+          [
+            "Currawongs",
+            "10",
+            "2",
+            "0",
+            "8",
+            "318",
+            "359"
+          ]
+        ]
+      }
+    },
+    "qr-2-b2-b": {
+      "title": "Café job pay rates",
+      "text": "Zara, 15, works at a café. Her pay rates are A$16.40 an hour on weekdays, A$20.50 an hour on Saturdays and A$24.60 an hour on Sundays. Her hours in a typical week:",
+      "table": {
+        "headers": [
+          "Day",
+          "Hours worked"
+        ],
+        "rows": [
+          [
+            "Tuesday",
+            "3"
+          ],
+          [
+            "Thursday",
+            "3"
+          ],
+          [
+            "Saturday",
+            "5"
+          ],
+          [
+            "Sunday",
+            "4"
+          ]
+        ]
+      }
+    },
+    "qr-3-b2-a": {
+      "title": "Petrol car or electric car?",
+      "text": "A family drives 14,000 km a year and is comparing a petrol car with an electric vehicle (EV).",
+      "table": {
+        "headers": [
+          "",
+          "Petrol car",
+          "EV"
+        ],
+        "rows": [
+          [
+            "Energy use",
+            "7.2 L per 100 km",
+            "16.5 kWh per 100 km"
+          ],
+          [
+            "Energy price",
+            "Petrol A$2.05 per L",
+            "Home charging A$0.32 per kWh; public fast charger A$0.62 per kWh"
+          ]
+        ]
+      }
+    },
+    "qr-3-b2-b": {
+      "title": "Bushwalk loop",
+      "text": "A bushwalking map has a scale of 1 : 25,000. The walking club plans times by assuming a speed of 5 km/h on the track, plus 10 minutes for every 100 m of climbing.",
+      "table": {
+        "headers": [
+          "Section",
+          "Map distance (cm)",
+          "Climb (m)"
+        ],
+        "rows": [
+          [
+            "Car park → Lookout",
+            "6",
+            "150"
+          ],
+          [
+            "Lookout → Falls",
+            "10",
+            "0"
+          ],
+          [
+            "Falls → Ridge hut",
+            "12",
+            "220"
+          ],
+          [
+            "Ridge hut → Car park",
+            "8",
+            "0"
+          ]
+        ]
+      }
+    },
+    "qr-4-b2-a": {
+      "title": "Wildlife park vitamin chart (made-up product)",
+      "text": "VitaRoo is a made-up vitamin syrup for animals at a wildlife park, invented for this question. Dose: 10 mg per kg of body weight, every 8 hours, with no more than 3 doses in 24 hours. No single dose may be more than 500 mg, whatever the animal's weight. VitaRoo syrup contains 125 mg in every 5 mL. Use 1 kg = 2.2 lb.",
+      "table": {
+        "headers": [
+          "Animal",
+          "Weight"
+        ],
+        "rows": [
+          [
+            "Ella (red kangaroo)",
+            "18 kg"
+          ],
+          [
+            "Noah (wombat)",
+            "40 kg"
+          ],
+          [
+            "Tamsin (grey kangaroo)",
+            "62 kg"
+          ],
+          [
+            "Arjun (rescue dog)",
+            "55 lb"
+          ]
+        ]
+      }
+    },
+    "qr-4-b2-b": {
+      "title": "How residents travel to work",
+      "text": "A council surveyed working residents about their main way of getting to work. The 2025 survey had 3,200 respondents, which was 28% more than the 2021 survey. The last column shows the average one-way travel time in 2025.",
+      "table": {
+        "headers": [
+          "Main mode",
+          "2021 (% of respondents)",
+          "2025 (% of respondents)",
+          "2025 average travel time (min)"
+        ],
+        "rows": [
+          [
+            "Car",
+            "68%",
+            "61%",
+            "24"
+          ],
+          [
+            "Train",
+            "14%",
+            "18%",
+            "41"
+          ],
+          [
+            "Bus",
+            "9%",
+            "8%",
+            "33"
+          ],
+          [
+            "Bicycle",
+            "3%",
+            "6%",
+            "18"
+          ],
+          [
+            "Walk",
+            "6%",
+            "7%",
+            "12"
+          ]
+        ]
+      }
+    },
+    "qr-5-b2-a": {
+      "title": "Emergency department triage",
+      "text": "This week's figures for a hospital emergency department (2,000 presentations in total). Each patient is given a triage category on arrival; each category has a target time within which the patient should be seen. In the previous week, the department had 1,900 presentations.",
+      "table": {
+        "headers": [
+          "Triage category",
+          "Target: seen within",
+          "Patients this week",
+          "Seen within target"
+        ],
+        "rows": [
+          [
+            "1",
+            "Immediately",
+            "10",
+            "100%"
+          ],
+          [
+            "2",
+            "10 min",
+            "180",
+            "85%"
+          ],
+          [
+            "3",
+            "30 min",
+            "640",
+            "70%"
+          ],
+          [
+            "4",
+            "60 min",
+            "920",
+            "75%"
+          ],
+          [
+            "5",
+            "120 min",
+            "250",
+            "90%"
+          ]
+        ]
+      }
+    },
+    "qr-5-b2-b": {
+      "title": "Melbourne to London via Singapore",
+      "text": "A traveller flies Melbourne → Singapore → London in December. Time zones: Melbourne UTC+11, Singapore UTC+8, London UTC+0. Departure times are local times.",
+      "table": {
+        "headers": [
+          "Flight",
+          "Departs (local time)",
+          "Flight time",
+          "Distance"
+        ],
+        "rows": [
+          [
+            "Melbourne → Singapore",
+            "Monday 23:30",
+            "7 h 50 min",
+            "6,030 km"
+          ],
+          [
+            "Singapore → London",
+            "Tuesday 06:35",
+            "13 h 55 min",
+            "10,880 km"
+          ]
+        ]
+      }
     }
   },
   "questions": [
@@ -1339,6 +1691,516 @@
       "answer": 2,
       "explanation": "Previous patients = 27 ÷ 1.125 = 24. Occupancy = 24 ÷ 30 × 100 = 80.0%.",
       "trap": "Taking 12.5% off this Monday's figure (giving 78.8%). The 12.5% increase was calculated on the previous Monday's number, so divide by 1.125."
+    },
+    {
+      "id": "qr-1-b2-01",
+      "level": 1,
+      "stimulus": "qr-1-b2-a",
+      "skill": "arithmetic",
+      "prompt": "What is the total camp cost for one student?",
+      "options": [
+        "A$165",
+        "A$187",
+        "A$209",
+        "A$225",
+        "A$247"
+      ],
+      "answer": 4,
+      "explanation": "Bus A$45 + accommodation 2 × A$38 = A$76 + meals 3 × A$22 = A$66 + activities A$60 = A$247.",
+      "trap": "Adding the four prices as listed (A$165) and forgetting that accommodation and meals are charged per night and per day."
+    },
+    {
+      "id": "qr-1-b2-02",
+      "level": 1,
+      "stimulus": "qr-1-b2-a",
+      "skill": "percentages",
+      "prompt": "84 students go on the camp. The P&C pays 25% of the activities cost for every student. How much does the P&C pay in total?",
+      "options": [
+        "A$15",
+        "A$1,260",
+        "A$2,520",
+        "A$3,780",
+        "A$5,040"
+      ],
+      "answer": 1,
+      "explanation": "25% of A$60 = A$15 per student. 84 × A$15 = A$1,260.",
+      "trap": "Stopping at A$15, which is the amount for one student, not for all 84."
+    },
+    {
+      "id": "qr-1-b2-03",
+      "level": 1,
+      "stimulus": "qr-1-b2-a",
+      "skill": "ratios",
+      "prompt": "The school needs at least 1 teacher for every 12 students, plus 2 extra teachers trained in first aid. What is the smallest number of teachers needed if 100 students attend?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "14"
+      ],
+      "answer": 3,
+      "explanation": "100 ÷ 12 = 8.33, so 9 teachers are needed (8 would only cover 96 students). 9 + 2 first-aid teachers = 11.",
+      "trap": "Rounding 8.33 down to 8. You can't leave 4 students without a teacher, so round up."
+    },
+    {
+      "id": "qr-1-b2-04",
+      "level": 1,
+      "stimulus": "qr-1-b2-b",
+      "skill": "averages",
+      "prompt": "What was the mean monthly rainfall from January to June?",
+      "options": [
+        "55 mm",
+        "97.5 mm",
+        "100 mm",
+        "102.5 mm",
+        "120 mm"
+      ],
+      "answer": 2,
+      "explanation": "Total = 95 + 120 + 110 + 80 + 70 + 125 = 600 mm. Mean = 600 ÷ 6 = 100 mm.",
+      "trap": "Dividing by the wrong number of months, or giving the median or range instead of the mean."
+    },
+    {
+      "id": "qr-1-b2-05",
+      "level": 1,
+      "stimulus": "qr-1-b2-b",
+      "skill": "rates",
+      "prompt": "How many litres of water were collected in April and May together? (Assume the tank never overflowed in these months.)",
+      "options": [
+        "150 L",
+        "600 L",
+        "2,800 L",
+        "3,200 L",
+        "6,000 L"
+      ],
+      "answer": 4,
+      "explanation": "Rainfall = 80 + 70 = 150 mm. Water = 150 mm × 40 m² = 6,000 L.",
+      "trap": "Forgetting to multiply by the roof area, which gives 150 L. Every millimetre falls on all 40 m²."
+    },
+    {
+      "id": "qr-1-b2-06",
+      "level": 1,
+      "stimulus": "qr-1-b2-b",
+      "skill": "data-reading",
+      "prompt": "The tank was empty at the start of March and no water was used. How many litres overflowed by the end of April?",
+      "options": [
+        "600 L",
+        "2,600 L",
+        "3,200 L",
+        "4,400 L",
+        "7,600 L"
+      ],
+      "answer": 1,
+      "explanation": "March: 110 × 40 = 4,400 L. April: 80 × 40 = 3,200 L. Total 7,600 L − 5,000 L capacity = 2,600 L overflow.",
+      "trap": "Giving the total collected (7,600 L) instead of the amount above the tank's 5,000 L capacity."
+    },
+    {
+      "id": "qr-2-b2-01",
+      "level": 2,
+      "stimulus": "qr-2-b2-a",
+      "skill": "arithmetic",
+      "prompt": "How many more competition points do the Kestrels have than the Ibis?",
+      "options": [
+        "4",
+        "8",
+        "14",
+        "16",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "Kestrels: 7 × 4 + 1 × 2 = 30. Ibis: 3 × 4 + 1 × 2 = 14. Difference = 16.",
+      "trap": "Comparing wins (7 − 3 = 4) instead of converting wins and draws into points."
+    },
+    {
+      "id": "qr-2-b2-02",
+      "level": 2,
+      "stimulus": "qr-2-b2-a",
+      "skill": "percentages",
+      "prompt": "What is the Magpies' percentage, to 1 decimal place?",
+      "options": [
+        "10.6%",
+        "38.0%",
+        "89.4%",
+        "90.5%",
+        "110.6%"
+      ],
+      "answer": 4,
+      "explanation": "(398 ÷ 360) × 100 = 110.556…, which is 110.6%.",
+      "trap": "Dividing the wrong way (360 ÷ 398 = 90.5%). Goals for always goes on top."
+    },
+    {
+      "id": "qr-2-b2-03",
+      "level": 2,
+      "stimulus": "qr-2-b2-a",
+      "skill": "averages",
+      "prompt": "The Ibis want to finish the 14-round season averaging 36 goals per game. What is the mean number of goals per game they need over their last 4 games?",
+      "options": [
+        "41",
+        "126",
+        "144",
+        "164",
+        "504"
+      ],
+      "answer": 0,
+      "explanation": "Season total needed = 36 × 14 = 504. Still needed = 504 − 340 = 164. Per game = 164 ÷ 4 = 41.",
+      "trap": "Stopping at 164, which is the total for the last 4 games, not the mean per game."
+    },
+    {
+      "id": "qr-2-b2-04",
+      "level": 2,
+      "stimulus": "qr-2-b2-b",
+      "skill": "arithmetic",
+      "prompt": "How much does Zara earn in a typical week?",
+      "options": [
+        "A$250.10",
+        "A$295.20",
+        "A$299.30",
+        "A$303.40",
+        "A$369.00"
+      ],
+      "answer": 2,
+      "explanation": "Weekdays 6 × A$16.40 = A$98.40. Saturday 5 × A$20.50 = A$102.50. Sunday 4 × A$24.60 = A$98.40. Total = A$299.30.",
+      "trap": "Swapping the Saturday and Sunday rates, or only counting one weekday shift."
+    },
+    {
+      "id": "qr-2-b2-05",
+      "level": 2,
+      "stimulus": "qr-2-b2-b",
+      "skill": "percentages",
+      "prompt": "By what percentage is Zara's Sunday rate higher than her weekday rate?",
+      "options": [
+        "8.2%",
+        "20%",
+        "25%",
+        "33.3%",
+        "50%"
+      ],
+      "answer": 4,
+      "explanation": "Increase = A$24.60 − A$16.40 = A$8.20. 8.20 ÷ 16.40 × 100 = 50%.",
+      "trap": "Dividing by the Sunday rate (8.20 ÷ 24.60 = 33.3%). 'Higher than the weekday rate' means the weekday rate is the base."
+    },
+    {
+      "id": "qr-2-b2-06",
+      "level": 2,
+      "stimulus": "qr-2-b2-b",
+      "skill": "rates",
+      "prompt": "Zara saves 40% of her pay each week. How many full weeks will it take her to save at least A$1,000 for a laptop?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "9",
+        "25"
+      ],
+      "answer": 3,
+      "explanation": "Savings = 40% of A$299.30 = A$119.72 a week. A$1,000 ÷ A$119.72 = 8.35, so she needs 9 full weeks.",
+      "trap": "Rounding 8.35 down to 8. After 8 weeks she has only about A$958, so she needs a 9th week."
+    },
+    {
+      "id": "qr-3-b2-01",
+      "level": 3,
+      "stimulus": "qr-3-b2-a",
+      "skill": "rates",
+      "prompt": "If the EV is always charged at home, how much would the family save per year on energy compared with the petrol car?",
+      "options": [
+        "A$132.72",
+        "A$634.20",
+        "A$739.20",
+        "A$1,327.20",
+        "A$2,066.40"
+      ],
+      "answer": 3,
+      "explanation": "Per 100 km: petrol 7.2 × A$2.05 = A$14.76; EV 16.5 × A$0.32 = A$5.28. Saving = A$9.48 × 140 (hundreds of km) = A$1,327.20.",
+      "trap": "Multiplying by 14 instead of 140. 14,000 km is 140 lots of 100 km."
+    },
+    {
+      "id": "qr-3-b2-02",
+      "level": 3,
+      "stimulus": "qr-3-b2-a",
+      "skill": "averages",
+      "prompt": "If 30% of the EV's charging (by kWh) is done at public fast chargers and the rest at home, what is the average price paid per kWh?",
+      "options": [
+        "A$0.32",
+        "A$0.41",
+        "A$0.47",
+        "A$0.53",
+        "A$0.62"
+      ],
+      "answer": 1,
+      "explanation": "Weighted average = 0.3 × A$0.62 + 0.7 × A$0.32 = A$0.186 + A$0.224 = A$0.41.",
+      "trap": "Taking the simple average (A$0.47), which treats both prices as if they were used equally."
+    },
+    {
+      "id": "qr-3-b2-03",
+      "level": 3,
+      "stimulus": "qr-3-b2-a",
+      "skill": "percentages",
+      "prompt": "With home charging, by what percentage is the EV's energy cost per km lower than the petrol car's? Give your answer to the nearest whole percent.",
+      "options": [
+        "16%",
+        "36%",
+        "44%",
+        "56%",
+        "64%"
+      ],
+      "answer": 4,
+      "explanation": "Cost per 100 km: A$5.28 vs A$14.76. Saving = A$9.48; 9.48 ÷ 14.76 × 100 = 64.2% ≈ 64%.",
+      "trap": "Giving 36%, which is the EV's cost as a percentage of the petrol cost, not how much lower it is."
+    },
+    {
+      "id": "qr-3-b2-04",
+      "level": 3,
+      "stimulus": "qr-3-b2-b",
+      "skill": "arithmetic",
+      "prompt": "What is the real distance from the Lookout to the Falls?",
+      "options": [
+        "2.5 km",
+        "10 km",
+        "25 km",
+        "250 km",
+        "2,500 km"
+      ],
+      "answer": 0,
+      "explanation": "10 cm × 25,000 = 250,000 cm. 250,000 ÷ 100 = 2,500 m = 2.5 km.",
+      "trap": "Converting centimetres to kilometres in one wrong step. Go cm → m (÷ 100), then m → km (÷ 1,000)."
+    },
+    {
+      "id": "qr-3-b2-05",
+      "level": 3,
+      "stimulus": "qr-3-b2-b",
+      "skill": "speed-distance-time",
+      "prompt": "Using the club's rule, how long should the walk from the Falls to the Ridge hut take?",
+      "options": [
+        "22 min",
+        "36 min",
+        "58 min",
+        "82 min",
+        "256 min"
+      ],
+      "answer": 2,
+      "explanation": "12 cm = 3 km. 3 ÷ 5 = 0.6 h = 36 min. Climb: 220 m ÷ 100 × 10 = 22 min. Total = 58 min.",
+      "trap": "Reading 0.6 hours as 60 minutes. 0.6 h × 60 = 36 min."
+    },
+    {
+      "id": "qr-3-b2-06",
+      "level": 3,
+      "stimulus": "qr-3-b2-b",
+      "skill": "speed-distance-time",
+      "prompt": "A group starts the full loop at 8:45 am and stops for a 30-minute lunch at the Falls. Using the club's rule, when should they get back to the car park?",
+      "options": [
+        "10:33 am",
+        "11:03 am",
+        "11:10 am",
+        "11:16 am",
+        "11:40 am"
+      ],
+      "answer": 4,
+      "explanation": "Distance = 36 cm = 9 km → 9 ÷ 5 = 1.8 h = 108 min. Climb = 370 m → 37 min. 108 + 37 + 30 = 175 min = 2 h 55 min after 8:45 am, so 11:40 am.",
+      "trap": "Leaving out the climbing time or the lunch stop. Add walking, climbing and breaks."
+    },
+    {
+      "id": "qr-4-b2-01",
+      "level": 4,
+      "stimulus": "qr-4-b2-a",
+      "skill": "ratios",
+      "prompt": "What volume of VitaRoo syrup should Noah receive in one dose?",
+      "options": [
+        "3.2 mL",
+        "16 mL",
+        "20 mL",
+        "48 mL",
+        "80 mL"
+      ],
+      "answer": 1,
+      "explanation": "Dose = 10 × 40 = 400 mg, which is under the 500 mg cap. The syrup has 125 ÷ 5 = 25 mg per mL, so 400 ÷ 25 = 16 mL.",
+      "trap": "Dividing 400 by 125 (3.2 mL) and forgetting that the 125 mg is in 5 mL, not 1 mL."
+    },
+    {
+      "id": "qr-4-b2-02",
+      "level": 4,
+      "stimulus": "qr-4-b2-a",
+      "skill": "rates",
+      "prompt": "What is the most VitaRoo that Tamsin can be given in 24 hours?",
+      "options": [
+        "500 mg",
+        "1,000 mg",
+        "1,500 mg",
+        "1,860 mg",
+        "2,480 mg"
+      ],
+      "answer": 2,
+      "explanation": "10 × 62 = 620 mg, which is above the 500 mg cap, so each dose is 500 mg. 3 doses × 500 mg = 1,500 mg.",
+      "trap": "Ignoring the 500 mg cap (3 × 620 = 1,860 mg). Check every limit in the rules."
+    },
+    {
+      "id": "qr-4-b2-03",
+      "level": 4,
+      "stimulus": "qr-4-b2-a",
+      "skill": "rates",
+      "prompt": "What volume of VitaRoo syrup should Arjun receive in one dose?",
+      "options": [
+        "2 mL",
+        "10 mL",
+        "20 mL",
+        "22 mL",
+        "50 mL"
+      ],
+      "answer": 1,
+      "explanation": "55 lb ÷ 2.2 = 25 kg. Dose = 10 × 25 = 250 mg. 250 ÷ 25 mg per mL = 10 mL.",
+      "trap": "Using 55 as if it were kilograms. Convert pounds to kilograms first by dividing by 2.2."
+    },
+    {
+      "id": "qr-4-b2-04",
+      "level": 4,
+      "stimulus": "qr-4-b2-b",
+      "skill": "percentages",
+      "prompt": "How many respondents in the 2021 survey cycled to work?",
+      "options": [
+        "69",
+        "75",
+        "96",
+        "150",
+        "192"
+      ],
+      "answer": 1,
+      "explanation": "2021 respondents = 3,200 ÷ 1.28 = 2,500. Cyclists = 3% × 2,500 = 75.",
+      "trap": "Taking 28% off 3,200 (giving 2,304). A reverse percentage needs dividing by 1.28, not multiplying by 0.72."
+    },
+    {
+      "id": "qr-4-b2-05",
+      "level": 4,
+      "stimulus": "qr-4-b2-b",
+      "skill": "percentages",
+      "prompt": "By what percentage did the number of respondents who drove to work change from 2021 to 2025? Give your answer to 1 decimal place.",
+      "options": [
+        "−10.3%",
+        "−7.0%",
+        "+12.9%",
+        "+14.8%",
+        "+28.0%"
+      ],
+      "answer": 3,
+      "explanation": "2021: 68% × 2,500 = 1,700. 2025: 61% × 3,200 = 1,952. Change = 252 ÷ 1,700 × 100 = +14.8%.",
+      "trap": "Seeing the share fall from 68% to 61% and assuming the number of drivers fell. The survey grew, so the actual number of drivers rose."
+    },
+    {
+      "id": "qr-4-b2-06",
+      "level": 4,
+      "stimulus": "qr-4-b2-b",
+      "skill": "averages",
+      "prompt": "What was the mean one-way travel time across all 2025 respondents, to 1 decimal place?",
+      "options": [
+        "5.3 min",
+        "24.0 min",
+        "25.6 min",
+        "26.3 min",
+        "26.6 min"
+      ],
+      "answer": 4,
+      "explanation": "Weighted mean = 0.61 × 24 + 0.18 × 41 + 0.08 × 33 + 0.06 × 18 + 0.07 × 12 = 14.64 + 7.38 + 2.64 + 1.08 + 0.84 = 26.58 ≈ 26.6 min.",
+      "trap": "Averaging the five times equally (25.6 min). Far more people drive than cycle, so each time must be weighted by its 2025 share."
+    },
+    {
+      "id": "qr-5-b2-01",
+      "level": 5,
+      "stimulus": "qr-5-b2-a",
+      "skill": "percentages",
+      "prompt": "What percentage of all patients this week were seen within their target time, to 1 decimal place?",
+      "options": [
+        "23.7%",
+        "75.0%",
+        "76.3%",
+        "80.0%",
+        "84.0%"
+      ],
+      "answer": 2,
+      "explanation": "Seen within target = 10 + 153 + 448 + 690 + 225 = 1,526. 1,526 ÷ 2,000 × 100 = 76.3%.",
+      "trap": "Averaging the five percentages (84.0%). The categories have very different patient numbers, so work with actual counts."
+    },
+    {
+      "id": "qr-5-b2-02",
+      "level": 5,
+      "stimulus": "qr-5-b2-a",
+      "skill": "percentages",
+      "prompt": "Next week, Category 3 patients are expected to rise by 15%, but the number seen within target is expected to stay the same. By how many percentage points would Category 3's 'seen within target' figure fall? Do not round until the final answer, then give it to 1 decimal place.",
+      "options": [
+        "9.1",
+        "10.5",
+        "13.0",
+        "15.0",
+        "60.9"
+      ],
+      "answer": 0,
+      "explanation": "Patients = 640 × 1.15 = 736; still 448 seen in time. New rate = 448 ÷ 736 × 100 = 60.87%. Fall = 70 − 60.87 = 9.1 percentage points.",
+      "trap": "Giving 13.0, which is the relative (percentage) fall, not the fall in percentage points."
+    },
+    {
+      "id": "qr-5-b2-03",
+      "level": 5,
+      "stimulus": "qr-5-b2-a",
+      "skill": "percentages",
+      "prompt": "This week's Category 4 share of all presentations was 4 percentage points higher than last week's share. How many more Category 4 patients were there this week than last week?",
+      "options": [
+        "35",
+        "46",
+        "80",
+        "122",
+        "798"
+      ],
+      "answer": 3,
+      "explanation": "This week's share = 920 ÷ 2,000 = 46%, so last week's was 42%. Last week: 42% × 1,900 = 798. Difference = 920 − 798 = 122.",
+      "trap": "Treating '4 percentage points' as '4% more' (920 ÷ 1.04). A percentage-point change is a subtraction of the percentages themselves."
+    },
+    {
+      "id": "qr-5-b2-04",
+      "level": 5,
+      "stimulus": "qr-5-b2-b",
+      "skill": "data-reading",
+      "prompt": "What is the local time in London when the traveller lands?",
+      "options": [
+        "12:30 Monday",
+        "12:30 Tuesday",
+        "20:30 Tuesday",
+        "23:30 Tuesday",
+        "04:30 Wednesday"
+      ],
+      "answer": 1,
+      "explanation": "Leaving Singapore at 06:35 Tuesday + 13 h 55 min = 20:30 Tuesday Singapore time. London is 8 hours behind Singapore, so it is 12:30 Tuesday.",
+      "trap": "Giving 20:30, the Singapore clock time at landing, without converting to London time."
+    },
+    {
+      "id": "qr-5-b2-05",
+      "level": 5,
+      "stimulus": "qr-5-b2-b",
+      "skill": "speed-distance-time",
+      "prompt": "What was the average speed of the Singapore → London flight, to the nearest whole km/h?",
+      "options": [
+        "673 km/h",
+        "770 km/h",
+        "782 km/h",
+        "803 km/h",
+        "1,839 km/h"
+      ],
+      "answer": 2,
+      "explanation": "13 h 55 min = 13 + 55/60 = 13.9167 h. 10,880 ÷ 13.9167 = 781.8 ≈ 782 km/h.",
+      "trap": "Writing 13 h 55 min as 13.55 h. 55 minutes is 55/60 = 0.917 of an hour."
+    },
+    {
+      "id": "qr-5-b2-06",
+      "level": 5,
+      "stimulus": "qr-5-b2-b",
+      "skill": "speed-distance-time",
+      "prompt": "What was the average speed over the two flights combined, counting flying time only? Give your answer to the nearest whole km/h and do not round until the final answer.",
+      "options": [
+        "777 km/h",
+        "782 km/h",
+        "791 km/h",
+        "803 km/h",
+        "1,301 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Total distance = 6,030 + 10,880 = 16,910 km. Flying time = 7 h 50 min + 13 h 55 min = 21 h 45 min = 21.75 h. 16,910 ÷ 21.75 = 777.47… ≈ 777 km/h.",
+      "trap": "Writing the flight times as decimals the wrong way (7.50 h and 13.55 h). Convert minutes by dividing by 60."
     }
   ]
 }
