@@ -1201,6 +1201,456 @@
       "answer": 3,
       "explanation": "Option D gives another explanation: air conditioning, not the trees, could be protecting people in leafy suburbs. If so, planting trees might not reduce admissions at all.",
       "trap": "Choosing A: a delay means the benefit comes later, but it doesn't challenge whether trees reduce admissions."
+    },
+    {
+      "id": "dm-1-b3-01",
+      "level": 1,
+      "skill": "deduction",
+      "prompt": "All the kayaks for hire at the Lane Cove River boat shed are painted yellow. The boat that Tama hired from the shed on Saturday is painted red.\n\nWhich of the following must be true?",
+      "options": [
+        "Tama's boat is not one of the shed's kayaks.",
+        "Every yellow boat at the shed is a kayak.",
+        "Tama does not like yellow boats.",
+        "Tama's boat is a canoe."
+      ],
+      "answer": 0,
+      "explanation": "Every kayak at the shed is yellow, and Tama's boat is red, so it cannot be one of the kayaks. It could be a canoe, a pedal boat or something else, so Option D is possible but not certain.",
+      "trap": "Option D is tempting, but knowing the boat isn't a kayak doesn't tell you what kind of boat it is."
+    },
+    {
+      "id": "dm-1-b3-02",
+      "level": 1,
+      "skill": "puzzle",
+      "prompt": "Four siblings – Ruby, Sam, Theo and Uma – each have a drink bottle in a different colour: green, orange, purple or white.\n• Sam's bottle is orange.\n• Ruby's bottle is not green or white.\n• Theo's bottle is not white.\n\nWhat colour is Uma's bottle?",
+      "options": [
+        "Green",
+        "Orange",
+        "Purple",
+        "White"
+      ],
+      "answer": 3,
+      "explanation": "Sam has orange, so Ruby (not green or white) must have purple. Theo can't have white, so Theo has green, leaving white for Uma.",
+      "trap": "Stopping after Ruby and guessing green for Uma, without using the clue that Theo's bottle is not white."
+    },
+    {
+      "id": "dm-1-b3-03",
+      "level": 1,
+      "skill": "venn",
+      "prompt": "24 students went on a Year 7 excursion to Taronga Zoo. 14 of them watched the seal show, 11 watched the bird show and 5 watched both shows.\n\nHow many students watched neither show?",
+      "options": [
+        "9",
+        "4",
+        "0",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Students who watched at least one show = 14 + 11 − 5 = 20, because the 5 who watched both were counted twice. Neither = 24 − 20 = 4.",
+      "trap": "Adding 14 + 11 = 25, which is more than 24, and deciding nobody missed out, without taking away the 5 students counted twice."
+    },
+    {
+      "id": "dm-1-b3-04",
+      "level": 1,
+      "skill": "probability",
+      "prompt": "The letters of the word KOOKABURRA are written on 10 cards, one letter per card. The cards are shuffled and one is picked without looking.\n\nWhat is the probability that the card shows a K or an O?",
+      "options": [
+        "1/5",
+        "1/3",
+        "2/5",
+        "3/5"
+      ],
+      "answer": 2,
+      "explanation": "There are 2 Ks and 2 Os, so 4 of the 10 cards are a K or an O. The probability is 4/10 = 2/5.",
+      "trap": "Counting different letters instead of cards: K and O are 2 of the 6 different letters, giving 1/3, but some letters appear on more than one card."
+    },
+    {
+      "id": "dm-1-b3-05",
+      "level": 1,
+      "skill": "arguments",
+      "prompt": "Should the school hold its swimming carnival at the local ocean pool instead of the indoor aquatic centre?\n\nWhich of the following is the strongest argument?",
+      "options": [
+        "Yes, because swimming in the ocean pool is more fun.",
+        "No, because some students might forget to bring sunscreen.",
+        "No, because the ocean pool has no marked racing lanes or timing equipment, so races couldn't be run and timed fairly.",
+        "Yes, because the indoor aquatic centre is an old building."
+      ],
+      "answer": 2,
+      "explanation": "A swimming carnival exists to run fair races, and Option C explains why the ocean pool can't do that. The others are opinions (A), easy-to-fix problems (B) or don't explain why the ocean pool would be better (D).",
+      "trap": "Option B is a real concern, but it's minor and easily solved (bring spare sunscreen), so it isn't a strong reason to decide the venue."
+    },
+    {
+      "id": "dm-1-b3-06",
+      "level": 1,
+      "skill": "assumptions",
+      "prompt": "Mr Nguyen says: \"I've bought 30 sausages for our class sausage sizzle, so every student in the class can have one.\"\n\nWhich of the following is Mr Nguyen assuming?",
+      "options": [
+        "Every student in the class likes sausages.",
+        "There are no more than 30 students in the class.",
+        "Sausages are cheaper than veggie burgers.",
+        "Mr Nguyen will cook all the sausages himself."
+      ],
+      "answer": 1,
+      "explanation": "For 30 sausages to be enough for one each, the class must have 30 students or fewer. If there were 32 students, his conclusion would be wrong.",
+      "trap": "Option A sounds likely, but he only said every student can have one, not that every student will want one."
+    },
+    {
+      "id": "dm-2-b3-01",
+      "level": 2,
+      "skill": "assumptions",
+      "prompt": "The owner of a café in Newtown says: \"If we stay open until 9 pm instead of closing at 5 pm, the café will make more profit.\"\n\nWhich of the following is the owner assuming?",
+      "options": [
+        "Evening customers will spend more than the extra cost of staying open, such as staff wages and power.",
+        "Other cafés in Newtown close at 5 pm.",
+        "The café's coffee is the best in Newtown.",
+        "The staff would rather work in the evening."
+      ],
+      "answer": 0,
+      "explanation": "Profit only rises if the extra money coming in is greater than the extra costs of opening longer. If evening sales didn't cover the wages and power, profit would fall, so the owner must be assuming Option A.",
+      "trap": "Option B would help the café, but it isn't needed: the plan could still work even if other cafés also stayed open late."
+    },
+    {
+      "id": "dm-2-b3-02",
+      "level": 2,
+      "skill": "puzzle",
+      "prompt": "Jai, Kirra and Lachie each give a science talk on a different day – Monday, Tuesday or Wednesday – and each talk is on a different topic: volcanoes, coral reefs or robots.\n• Jai talks on Monday.\n• Lachie's talk is about coral reefs.\n• Kirra talks the day after the robots talk.\n\nWhich of the following is true?",
+      "options": [
+        "Kirra talks about robots.",
+        "Lachie talks on Tuesday.",
+        "Jai talks about volcanoes.",
+        "Kirra talks on Tuesday."
+      ],
+      "answer": 3,
+      "explanation": "Kirra can't talk on Monday (Jai does), so the robots talk is on Monday or Tuesday. If Kirra were on Wednesday, Lachie would give the robots talk on Tuesday, but Lachie's talk is on coral reefs, so Kirra is on Tuesday, Jai does robots on Monday, and Kirra does volcanoes.",
+      "trap": "Choosing A by forgetting that Kirra talks the day after the robots talk, so she can't give it herself."
+    },
+    {
+      "id": "dm-2-b3-03",
+      "level": 2,
+      "skill": "venn",
+      "prompt": "A Venn diagram shows the 32 members of a Hobart youth orchestra. Circle S is 'plays a string instrument' and circle P is 'has private lessons'. The diagram shows 12 in S only, 9 where the circles overlap, 5 in P only, and 6 outside both circles.\n\nHow many members do not play a string instrument?",
+      "options": [
+        "6",
+        "11",
+        "21",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Everyone outside circle S doesn't play a string instrument: that is the 5 in P only plus the 6 outside both circles, so 5 + 6 = 11.",
+      "trap": "Choosing 6 by counting only the region outside both circles and forgetting the 5 members in P only, who are also outside S."
+    },
+    {
+      "id": "dm-2-b3-04",
+      "level": 2,
+      "skill": "probability",
+      "prompt": "At the Sydney Royal Easter Show, Kiara plays two games. In the first, she spins a wheel with 4 equal sections, 1 of which wins a prize. In the second, she picks 1 of 5 sealed envelopes, 2 of which contain a prize ticket. The games don't affect each other.\n\nWhat is the probability that she wins a prize in both games?",
+      "options": [
+        "13/20",
+        "9/20",
+        "1/3",
+        "1/10"
+      ],
+      "answer": 3,
+      "explanation": "The chance of winning the wheel game is 1/4 and the envelope game is 2/5. For both to happen, multiply: 1/4 × 2/5 = 2/20 = 1/10.",
+      "trap": "Adding the chances (1/4 + 2/5 = 13/20) instead of multiplying; 'both' needs multiplying for independent events."
+    },
+    {
+      "id": "dm-2-b3-05",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Hannah says: \"The Year 9 students who joined the before-school running club ran faster in the 1.5 km time trial at the end of term than at the start. So the running club makes students faster.\"\n\nWhich of the following, if true, most strengthens Hannah's claim?",
+      "options": [
+        "The running club meets three mornings a week.",
+        "The running club's coach was once a state champion.",
+        "Year 9 students who did not join the club had similar times at the start of term, and their times did not improve.",
+        "Some running club members also play in the school soccer team."
+      ],
+      "answer": 2,
+      "explanation": "Option C gives a comparison group: students who started at the same level but didn't join the club didn't get faster, so the club is the most likely reason for the improvement. Option D actually weakens the claim, because soccer training could explain some of the improvement.",
+      "trap": "Choosing B because an expert coach sounds convincing, but it gives no evidence that the club caused the faster times."
+    },
+    {
+      "id": "dm-2-b3-06",
+      "level": 2,
+      "skill": "arguments",
+      "prompt": "Should Australian high schools teach students how to lodge their own tax return?\n\nWhich of the following is the strongest argument?",
+      "options": [
+        "Yes, because most people start paid work as teenagers or young adults and will need to lodge tax returns, so learning how would help them avoid costly mistakes.",
+        "Yes, because tax is boring and students should learn to put up with boring things.",
+        "No, because some students don't enjoy maths.",
+        "No, because the tax office already has information on its website."
+      ],
+      "answer": 0,
+      "explanation": "Option A links the lesson directly to a real need that almost every student will face and gives a clear benefit. Option D is relevant but weaker, because information being available online doesn't mean young people will find or understand it.",
+      "trap": "Choosing D because it sounds practical, but it doesn't show that teaching the skill at school would be unhelpful."
+    },
+    {
+      "id": "dm-3-b3-01",
+      "level": 3,
+      "skill": "deduction",
+      "prompt": "At a Perth netball carnival, not all of the umpires are teachers. Every umpire at the carnival holds a Level 1 umpiring badge.\n\nWhich of the following CANNOT be true?",
+      "options": [
+        "Some of the umpires are teachers.",
+        "None of the umpires are teachers.",
+        "Every umpire at the carnival is a teacher.",
+        "Some people who hold a Level 1 badge are not teachers."
+      ],
+      "answer": 2,
+      "explanation": "'Not all of the umpires are teachers' means at least one umpire isn't a teacher, so Option C is impossible. Options A and B could each be true, and D must be true because that non-teacher umpire holds a badge.",
+      "trap": "Reading 'not all' as 'none' and so picking Option A; 'not all' still allows some umpires to be teachers."
+    },
+    {
+      "id": "dm-3-b3-02",
+      "level": 3,
+      "skill": "puzzle",
+      "prompt": "On an orienteering course in the Royal National Park, the final checkpoint has a two-digit number.\n• It is a multiple of 6.\n• Its two digits add up to 12.\n• Its tens digit is larger than its units digit.\n\nWhat is the checkpoint number?",
+      "options": [
+        "84",
+        "48",
+        "66",
+        "75"
+      ],
+      "answer": 0,
+      "explanation": "The two-digit multiples of 6 whose digits add to 12 are 48, 66 and 84. Only 84 has a larger tens digit than units digit.",
+      "trap": "Choosing 48, which fits the first two clues, but its tens digit (4) is smaller than its units digit (8)."
+    },
+    {
+      "id": "dm-3-b3-03",
+      "level": 3,
+      "skill": "venn",
+      "prompt": "A Year 10 group at a Darwin school has 45 students. 28 study Japanese, 19 study Indonesian and 7 study neither language.\n\nHow many students study both languages?",
+      "options": [
+        "2",
+        "7",
+        "38",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "Students studying at least one language = 45 − 7 = 38. Japanese + Indonesian = 28 + 19 = 47, which is 9 more than 38, so 9 students were counted twice and study both.",
+      "trap": "Getting 2 by working out 28 + 19 − 45 and forgetting that 7 students study neither language."
+    },
+    {
+      "id": "dm-3-b3-04",
+      "level": 3,
+      "skill": "probability",
+      "prompt": "Suppose the ferry to Rottnest Island has a 0.1 chance of being cancelled on any trip. A family is catching the ferry there in the morning and back in the afternoon, and the two trips are independent.\n\nWhat is the probability that at least one of their trips is cancelled?",
+      "options": [
+        "0.2",
+        "0.19",
+        "0.01",
+        "0.18"
+      ],
+      "answer": 1,
+      "explanation": "The chance neither trip is cancelled is 0.9 × 0.9 = 0.81. So the chance at least one is cancelled is 1 − 0.81 = 0.19.",
+      "trap": "Adding 0.1 + 0.1 = 0.2, which counts the case where both trips are cancelled twice."
+    },
+    {
+      "id": "dm-3-b3-05",
+      "level": 3,
+      "skill": "arguments",
+      "prompt": "A survey of Year 10 students found that those with a part-time job got slightly higher marks, on average, than those without one. The writer concludes that getting a part-time job improves students' marks.\n\nWhich of the following best describes the flaw in this reasoning?",
+      "options": [
+        "It uses a sample that is too large to be reliable.",
+        "It assumes that because two things happen together, one must cause the other.",
+        "It assumes that all students want a part-time job.",
+        "It ignores the fact that some part-time jobs pay more than others."
+      ],
+      "answer": 1,
+      "explanation": "The survey only shows that jobs and higher marks go together. Something else, such as being well organised, could make students both more likely to have a job and more likely to do well, so the job may not cause the marks.",
+      "trap": "Choosing A: a larger sample makes results more reliable, not less, so sample size isn't the problem here."
+    },
+    {
+      "id": "dm-3-b3-06",
+      "level": 3,
+      "skill": "assumptions",
+      "prompt": "A council says: \"The new riverside bike path will cut 10 minutes off the trip into the city, so many people who now drive will start cycling, and traffic will ease.\"\n\nWhich of the following is the council assuming?",
+      "options": [
+        "The bike path will be cheaper to build than a new road.",
+        "Cycling is healthier than driving.",
+        "Everyone who already cycles to the city will use the new path.",
+        "Some people who now drive to the city would be willing and able to cycle instead."
+      ],
+      "answer": 3,
+      "explanation": "Traffic only eases if some drivers actually switch to cycling. If no current drivers were willing or able to cycle, the faster path wouldn't take any cars off the road, so the argument depends on Option D.",
+      "trap": "Choosing C, but traffic depends on drivers changing, not on whether people who already cycle use the new path."
+    },
+    {
+      "id": "dm-4-b3-01",
+      "level": 4,
+      "skill": "deduction",
+      "prompt": "On an ambulance training course:\n• Every paramedic on the course passed the driving test.\n• Some people who passed the driving test failed the navigation exam.\n• Nobody who failed the navigation exam drove an ambulance on the first shift.\n\nWhich of the following must be true?",
+      "options": [
+        "Some paramedics on the course failed the navigation exam.",
+        "Every paramedic on the course drove an ambulance on the first shift.",
+        "Everyone who passed the navigation exam drove an ambulance on the first shift.",
+        "Some people who passed the driving test did not drive an ambulance on the first shift."
+      ],
+      "answer": 3,
+      "explanation": "The people who passed the driving test but failed navigation could not drive on the first shift, so some driving-test passers didn't drive. The people who failed navigation might not be paramedics, so A doesn't have to be true.",
+      "trap": "Option C reverses the third statement: failing navigation stops you driving, but passing it doesn't mean you definitely drove."
+    },
+    {
+      "id": "dm-4-b3-02",
+      "level": 4,
+      "skill": "puzzle",
+      "prompt": "One of four lab partners – Farah, Gus, Hana and Isaac – borrowed the class microscope without signing it out. Each makes one statement:\n• Farah: \"Gus did it.\"\n• Gus: \"Isaac did it.\"\n• Hana: \"I didn't do it.\"\n• Isaac: \"Gus is lying.\"\nExactly one of the four statements is true.\n\nWho borrowed the microscope?",
+      "options": [
+        "Farah",
+        "Gus",
+        "Hana",
+        "Isaac"
+      ],
+      "answer": 2,
+      "explanation": "Gus and Isaac contradict each other, so exactly one of them is telling the truth, which means Farah and Hana must both be lying. Hana lying means Hana did it; then Gus is lying, so Isaac's statement is the one true statement.",
+      "trap": "Choosing Gus because Farah accuses him, but then Farah, Hana and Isaac would all be telling the truth, which is three true statements, not one."
+    },
+    {
+      "id": "dm-4-b3-03",
+      "level": 4,
+      "skill": "venn",
+      "prompt": "A three-circle Venn diagram shows the 90 patients at a Brisbane sports-injury clinic and their treatments: physiotherapy (P), massage (M) and hydrotherapy (H). The regions show: P only 18, M only 14, H only 20, P and M only 6, P and H only 5, M and H only 8, all three 3, and outside all circles 16.\n\nHow many patients have hydrotherapy but not physiotherapy?",
+      "options": [
+        "28",
+        "20",
+        "36",
+        "31"
+      ],
+      "answer": 0,
+      "explanation": "Hydrotherapy without physiotherapy is the H regions outside circle P: H only (20) plus M and H only (8), giving 28. The 5 in P and H only and the 3 in all three have physiotherapy, so they're excluded.",
+      "trap": "Getting 31 by also counting the 3 patients in all three circles, who do have physiotherapy."
+    },
+    {
+      "id": "dm-4-b3-04",
+      "level": 4,
+      "skill": "probability",
+      "prompt": "At a pathology lab, 30% of blood samples arrive after 4 pm. A sample arriving after 4 pm has a 0.6 chance of being tested the next day rather than the same day. A sample arriving earlier has a 0.05 chance of being tested the next day.\n\nWhat is the probability that a randomly chosen sample is tested the next day?",
+      "options": [
+        "0.18",
+        "0.65",
+        "0.215",
+        "0.325"
+      ],
+      "answer": 2,
+      "explanation": "Use a tree diagram: late and next day = 0.3 × 0.6 = 0.18; early and next day = 0.7 × 0.05 = 0.035. Add the two branches: 0.18 + 0.035 = 0.215.",
+      "trap": "Stopping at 0.18 by only following the after-4-pm branch and forgetting that early samples can also be tested the next day."
+    },
+    {
+      "id": "dm-4-b3-05",
+      "level": 4,
+      "skill": "arguments",
+      "prompt": "Should all new houses built in Australia be required to have rooftop solar panels?\n\nWhich of the following is the strongest argument?",
+      "options": [
+        "Yes, because solar panels make houses look modern.",
+        "Yes, because panels would lower households' power bills and cut emissions for decades, and fitting them during construction is usually cheaper than adding them later.",
+        "No, because some people don't like the look of solar panels.",
+        "No, because solar panels don't produce electricity at night."
+      ],
+      "answer": 1,
+      "explanation": "Option B addresses the main purpose of the rule, giving long-lasting financial and environmental benefits plus a reason to do it at the building stage. Option D is true but weak, because panels still save money during the day and homes can use the grid or a battery at night.",
+      "trap": "Choosing D because it's a fact, but it doesn't show that requiring panels would fail to bring benefits."
+    },
+    {
+      "id": "dm-4-b3-06",
+      "level": 4,
+      "skill": "arguments",
+      "prompt": "A sleep clinic ran a six-week program in which 200 teenagers stopped using screens for an hour before bed. By the end of the program, their average sleep had risen by 40 minutes a night. The clinic concludes that cutting screen time before bed makes teenagers sleep longer.\n\nWhich of the following, if true, most weakens the clinic's conclusion?",
+      "options": [
+        "The program started during school term, and the final sleep measurements were taken during the July school holidays, when many teenagers sleep in.",
+        "Some participants found it hard to give up their phones before bed.",
+        "Light from screens can affect the hormones that help people fall asleep.",
+        "The program cost the clinic A$5,000 to run."
+      ],
+      "answer": 0,
+      "explanation": "Option A gives another explanation for the longer sleep: no early school mornings in the holidays. With no comparison group, the clinic can't tell whether the screen ban or the holidays caused the change.",
+      "trap": "Choosing C, but a reason screens could harm sleep supports the clinic's conclusion rather than weakening it."
+    },
+    {
+      "id": "dm-5-b3-01",
+      "level": 5,
+      "skill": "deduction",
+      "prompt": "At a country hospital:\n• Every nurse on the night roster has completed the sepsis course.\n• Some nurses are on the night roster.\n• Not all of the staff who have completed the sepsis course are nurses.\n• No staff member is on both the day roster and the night roster.\n\nWhich of the following CANNOT be true?",
+      "options": [
+        "Some nurses have not completed the sepsis course.",
+        "None of the staff who have completed the sepsis course are nurses.",
+        "Every staff member on the day roster has completed the sepsis course.",
+        "All of the staff who have completed the sepsis course are on the night roster."
+      ],
+      "answer": 1,
+      "explanation": "Some nurses are on the night roster, and all of them have done the sepsis course, so at least some course completers are nurses, making B impossible. A (day-roster nurses), C and D (non-nurse night staff) are all possible.",
+      "trap": "Reading 'not all of the staff who completed the course are nurses' as 'none of them are nurses', which would make Option B look true rather than impossible."
+    },
+    {
+      "id": "dm-5-b3-02",
+      "level": 5,
+      "skill": "puzzle",
+      "prompt": "Five junior doctors – Aroha, Bo, Cyrus, Dani and Elif – each work one night shift from Monday to Friday, one doctor per night.\n• Bo works on an earlier night than Dani.\n• Cyrus works exactly two nights after Aroha.\n• Elif does not work on Monday or Friday.\n• Dani does not work on Wednesday.\n\nWhich of the following could be true?",
+      "options": [
+        "Aroha works on Thursday.",
+        "Dani works on Tuesday.",
+        "Bo works on Wednesday.",
+        "Elif works the night immediately after Dani."
+      ],
+      "answer": 1,
+      "explanation": "Bo Monday, Dani Tuesday, Aroha Wednesday, Elif Thursday, Cyrus Friday meets every rule. Aroha on Thursday would put Cyrus on Saturday; Bo on Wednesday forces Aroha Tuesday, Cyrus Thursday, Dani Friday and Elif onto Monday; and Elif straight after Dani forces Dani Tuesday and Elif Wednesday, leaving Aroha and Cyrus only one night apart.",
+      "trap": "Choosing C after placing Bo, Aroha, Cyrus and Dani correctly but not checking that the only night left for Elif is Monday."
+    },
+    {
+      "id": "dm-5-b3-03",
+      "level": 5,
+      "skill": "probability",
+      "prompt": "A regional hospital will choose 3 staff at random to attend a training day. The pool is 5 nurses and 4 doctors, and no one can be chosen twice.\n\nWhat is the probability that at least one doctor is chosen?",
+      "options": [
+        "4/9",
+        "5/42",
+        "604/729",
+        "37/42"
+      ],
+      "answer": 3,
+      "explanation": "There are 9C3 = 84 possible groups, and 5C3 = 10 of them are all nurses. So P(at least one doctor) = 1 − 10/84 = 74/84 = 37/42.",
+      "trap": "Getting 604/729 by working out 1 − (5/9)³, which treats each pick as if the same person could be chosen again."
+    },
+    {
+      "id": "dm-5-b3-04",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "Should Australia move to an 'opt-out' organ donation system, in which every adult is a registered donor unless they choose to opt out?\n\nWhich of the following is the strongest argument?",
+      "options": [
+        "Yes, because everyone should want to help other people.",
+        "Yes, because an opt-out system would make sure no one in Australia ever dies waiting for a transplant.",
+        "No, because under an opt-out system some people could become donors without having made an active, informed decision, which goes against the principle of consent in medical decisions.",
+        "No, because some people's beliefs do not allow organ donation."
+      ],
+      "answer": 2,
+      "explanation": "Option C goes to the heart of the proposal, raising a well-established principle (informed consent) that the change directly affects. B is exaggerated, A is an emotional opinion, and D is weak because those people could simply opt out.",
+      "trap": "Choosing B because it's about saving lives, but claiming no one would 'ever' die waiting is an overstatement that can't be supported."
+    },
+    {
+      "id": "dm-5-b3-05",
+      "level": 5,
+      "skill": "arguments",
+      "prompt": "A sports-drink company gave its new recovery drink to 6 players from one AFL club after a match. The next day, 5 of the 6 said they felt less sore than usual. The company now claims: \"Our drink reduces muscle soreness in athletes.\"\n\nWhich of the following is the most serious weakness in the company's reasoning?",
+      "options": [
+        "Only 6 players were tested and there was no comparison group, so the result could easily be due to chance or to players expecting to feel better.",
+        "The drink might not taste good to everyone.",
+        "One of the 6 players did not feel less sore, so the drink cannot work.",
+        "The company did not say how much the drink costs."
+      ],
+      "answer": 0,
+      "explanation": "A sample of 6 is far too small to rule out chance, and without players who had a different drink, there's nothing to compare against. Self-reported soreness can also be affected by expectations.",
+      "trap": "Choosing C, which overreacts in the other direction: one player not improving doesn't prove the drink fails, just as 5 improving doesn't prove it works."
+    },
+    {
+      "id": "dm-5-b3-06",
+      "level": 5,
+      "skill": "assumptions",
+      "prompt": "A hospital manager says: \"Average waiting times in our emergency department have risen this year. If we hire two more triage nurses, waiting times will fall.\"\n\nWhich of the following is the manager assuming?",
+      "options": [
+        "Patients prefer to be assessed by nurses rather than by doctors.",
+        "Two triage nurses cost less than one extra doctor.",
+        "Waiting times at other hospitals have not risen.",
+        "At least part of the delay happens at the triage stage, rather than only later, such as waiting for a doctor or a ward bed."
+      ],
+      "answer": 3,
+      "explanation": "Extra triage nurses can only cut waiting times if triage is part of the hold-up. If all the delay came from waiting for doctors or beds, faster triage would just move patients into the same queue sooner.",
+      "trap": "Choosing B, because cost matters to the decision, but it isn't needed for the claim that waiting times will fall."
     }
   ]
 }

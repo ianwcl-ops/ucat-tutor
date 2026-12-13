@@ -839,6 +839,309 @@
           ]
         ]
       }
+    },
+    "qr-1-b3-a": {
+      "title": "School library borrowing",
+      "text": "The number of books borrowed from a high school library in one week, by type of book:",
+      "table": {
+        "headers": [
+          "Day",
+          "Fiction",
+          "Non-fiction",
+          "Graphic novels"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "30",
+            "18",
+            "10"
+          ],
+          [
+            "Tuesday",
+            "26",
+            "22",
+            "12"
+          ],
+          [
+            "Wednesday",
+            "38",
+            "16",
+            "8"
+          ],
+          [
+            "Thursday",
+            "22",
+            "20",
+            "14"
+          ],
+          [
+            "Friday",
+            "34",
+            "14",
+            "16"
+          ]
+        ]
+      }
+    },
+    "qr-1-b3-b": {
+      "title": "Painting a bedroom",
+      "text": "Mia is painting the four walls of her bedroom, but not the ceiling. The room is 4.2 m long, 3.5 m wide and 2.5 m high. The door and window together cover 3.5 m², which is not painted. The walls need two coats of paint. One litre of paint covers 12 m² for one coat. Paint is sold in 2-litre tins for A$38 and 4-litre tins for A$64.",
+      "table": null
+    },
+    "qr-2-b3-a": {
+      "title": "Bike-share rides",
+      "text": "A city bike-share scheme charges A$1.50 to unlock a bike for each ride, plus a charge per minute of riding: A$0.35 per minute on a standard bike and A$0.55 per minute on an e-bike. Lena's rides for one week were:",
+      "table": {
+        "headers": [
+          "Day",
+          "Bike type",
+          "Riding time"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "E-bike",
+            "18 min"
+          ],
+          [
+            "Tuesday",
+            "Standard",
+            "25 min"
+          ],
+          [
+            "Wednesday",
+            "Standard",
+            "12 min"
+          ],
+          [
+            "Thursday",
+            "E-bike",
+            "22 min"
+          ],
+          [
+            "Friday",
+            "Standard",
+            "31 min"
+          ]
+        ]
+      }
+    },
+    "qr-2-b3-b": {
+      "title": "Wheat farm near Dubbo",
+      "text": "A farm near Dubbo grew wheat in four paddocks last season. 1 hectare (ha) = 10,000 m². The wheat sold for A$350 per tonne. The farm's grain bunker is a rectangular box 15 m long, 10 m wide and 3 m high, and 1 m³ of wheat has a mass of 0.78 tonnes.",
+      "table": {
+        "headers": [
+          "Paddock",
+          "Area",
+          "Yield (tonnes per ha)"
+        ],
+        "rows": [
+          [
+            "North",
+            "40 ha",
+            "2.5"
+          ],
+          [
+            "South",
+            "25 ha",
+            "3.2"
+          ],
+          [
+            "East",
+            "60 ha",
+            "2.0"
+          ],
+          [
+            "West",
+            "35 ha",
+            "2.8"
+          ]
+        ]
+      }
+    },
+    "qr-3-b3-a": {
+      "title": "Peak and off-peak electricity",
+      "text": "A household in Brisbane is on a time-of-use electricity plan. Peak rate (3 pm to 9 pm every day): 48.4 c per kWh. Off-peak rate (all other times): 21.6 c per kWh. There is also a supply charge of 98 c per day. Its electricity use over a 28-day billing period was:",
+      "table": {
+        "headers": [
+          "Week",
+          "Peak use (kWh)",
+          "Off-peak use (kWh)"
+        ],
+        "rows": [
+          [
+            "Week 1",
+            "62",
+            "85"
+          ],
+          [
+            "Week 2",
+            "58",
+            "92"
+          ],
+          [
+            "Week 3",
+            "70",
+            "78"
+          ],
+          [
+            "Week 4",
+            "50",
+            "95"
+          ]
+        ]
+      }
+    },
+    "qr-3-b3-b": {
+      "title": "Theme park tickets",
+      "text": "Ticket prices at a Gold Coast theme park are shown below. Groups of 10 or more people get 15% off their ticket total. A family pass costs A$289 and admits any 2 people aged 14 or over plus 2 children aged 4–13. Children aged 3 and under enter free. Parking costs A$30 per car and is never discounted.",
+      "table": {
+        "headers": [
+          "Ticket",
+          "Price"
+        ],
+        "rows": [
+          [
+            "Adult (14–64)",
+            "A$109"
+          ],
+          [
+            "Child (4–13)",
+            "A$89"
+          ],
+          [
+            "Senior (65+)",
+            "A$79"
+          ]
+        ]
+      }
+    },
+    "qr-4-b3-a": {
+      "title": "Share-house costs",
+      "text": "Four friends share a rented house in Newcastle. The rent of A$1,120 per week is split in proportion to the floor area of each person's bedroom. Utilities and internet cost A$2,340 per quarter (13 weeks) and are split equally. Groceries are shared in the ratio 3 : 3 : 2 : 2 (Ava : Ben : Chen : Dee). Bedroom sizes are:",
+      "table": {
+        "headers": [
+          "Person",
+          "Bedroom length",
+          "Bedroom width"
+        ],
+        "rows": [
+          [
+            "Ava",
+            "4.0 m",
+            "3.5 m"
+          ],
+          [
+            "Ben",
+            "4.0 m",
+            "4.0 m"
+          ],
+          [
+            "Chen",
+            "3.0 m",
+            "4.0 m"
+          ],
+          [
+            "Dee",
+            "3.5 m",
+            "4.0 m"
+          ]
+        ]
+      }
+    },
+    "qr-4-b3-b": {
+      "title": "Charity fun run results",
+      "text": "150 people finished a 10 km charity fun run in Perth. The table shows the number of finishers in each age group and the mean finishing time for each group.",
+      "table": {
+        "headers": [
+          "Age group",
+          "Finishers",
+          "Mean finishing time"
+        ],
+        "rows": [
+          [
+            "Under 18",
+            "24",
+            "58 min"
+          ],
+          [
+            "18–39",
+            "60",
+            "52 min"
+          ],
+          [
+            "40–59",
+            "45",
+            "61 min"
+          ],
+          [
+            "60 and over",
+            "21",
+            "74 min"
+          ]
+        ]
+      }
+    },
+    "qr-5-b3-a": {
+      "title": "Training ride in the Adelaide Hills",
+      "text": "Priya rides a three-stage training loop in the Adelaide Hills. The table gives the length of each stage, her average speed on it and the change in height. Ignore any stops.",
+      "table": {
+        "headers": [
+          "Stage",
+          "Distance",
+          "Average speed",
+          "Height change"
+        ],
+        "rows": [
+          [
+            "1 (climb)",
+            "12 km",
+            "15 km/h",
+            "+480 m"
+          ],
+          [
+            "2 (flat)",
+            "18 km",
+            "30 km/h",
+            "0 m"
+          ],
+          [
+            "3 (descent)",
+            "12 km",
+            "40 km/h",
+            "−480 m"
+          ]
+        ]
+      }
+    },
+    "qr-5-b3-b": {
+      "title": "Investing a scholarship fund",
+      "text": "A school's P&C association has A$20,000 to invest for a scholarship fund and is comparing three term deposits. With compound interest, interest is added at the end of each period and then earns interest itself. Round money answers to the nearest dollar only at the end of your working.",
+      "table": {
+        "headers": [
+          "Bank",
+          "Interest rate",
+          "How interest is paid"
+        ],
+        "rows": [
+          [
+            "P",
+            "4.5% per year",
+            "Simple interest (on the original A$20,000 only)"
+          ],
+          [
+            "Q",
+            "4.2% per year",
+            "Compounded once a year"
+          ],
+          [
+            "R",
+            "4.0% per year",
+            "Compounded every quarter (1.0% per quarter)"
+          ]
+        ]
+      }
     }
   },
   "questions": [
@@ -2201,6 +2504,516 @@
       "answer": 0,
       "explanation": "Total distance = 6,030 + 10,880 = 16,910 km. Flying time = 7 h 50 min + 13 h 55 min = 21 h 45 min = 21.75 h. 16,910 ÷ 21.75 = 777.47… ≈ 777 km/h.",
       "trap": "Writing the flight times as decimals the wrong way (7.50 h and 13.55 h). Convert minutes by dividing by 60."
+    },
+    {
+      "id": "qr-1-b3-01",
+      "level": 1,
+      "stimulus": "qr-1-b3-a",
+      "skill": "arithmetic",
+      "prompt": "How many books were borrowed from the library in the whole week?",
+      "options": [
+        "150",
+        "236",
+        "240",
+        "300",
+        "364"
+      ],
+      "answer": 3,
+      "explanation": "Add the three column totals: fiction 150 + non-fiction 90 + graphic novels 60 = 300 books.",
+      "trap": "Adding only the first two columns and forgetting the graphic novels column (giving 240)."
+    },
+    {
+      "id": "qr-1-b3-02",
+      "level": 1,
+      "stimulus": "qr-1-b3-a",
+      "skill": "percentages",
+      "prompt": "What percentage of all the books borrowed during the week were graphic novels?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "50%",
+        "60%"
+      ],
+      "answer": 0,
+      "explanation": "Graphic novels total 60 out of 300 books. 60 ÷ 300 × 100 = 20%.",
+      "trap": "Dividing by the 240 other books instead of all 300 books, which gives 25%."
+    },
+    {
+      "id": "qr-1-b3-03",
+      "level": 1,
+      "stimulus": "qr-1-b3-a",
+      "skill": "averages",
+      "prompt": "The librarian's target is an average of 65 books borrowed per day over the five days. Keeping Monday to Thursday the same, how many books would have needed to be borrowed on Friday to meet the target exactly?",
+      "options": [
+        "25",
+        "64",
+        "65",
+        "71",
+        "89"
+      ],
+      "answer": 4,
+      "explanation": "The target total is 65 × 5 = 325 books. Monday to Thursday = 58 + 60 + 62 + 56 = 236, so Friday needed 325 − 236 = 89.",
+      "trap": "Giving 25, the shortfall from the actual week (325 − 300), instead of the full number needed on Friday."
+    },
+    {
+      "id": "qr-1-b3-04",
+      "level": 1,
+      "stimulus": "qr-1-b3-b",
+      "skill": "arithmetic",
+      "prompt": "What is the area of wall to be painted (for one coat)?",
+      "options": [
+        "14.7 m²",
+        "35 m²",
+        "38.5 m²",
+        "70 m²",
+        "77 m²"
+      ],
+      "answer": 1,
+      "explanation": "The perimeter is 2 × (4.2 + 3.5) = 15.4 m, so the walls are 15.4 × 2.5 = 38.5 m². Subtract the door and window: 38.5 − 3.5 = 35 m².",
+      "trap": "Forgetting to subtract the 3.5 m² of door and window (giving 38.5 m²)."
+    },
+    {
+      "id": "qr-1-b3-05",
+      "level": 1,
+      "stimulus": "qr-1-b3-b",
+      "skill": "rates",
+      "prompt": "How many litres of paint does Mia need for two coats? Give your answer to the nearest 0.1 litre.",
+      "options": [
+        "2.9 L",
+        "3.2 L",
+        "5.8 L",
+        "6.4 L",
+        "11.7 L"
+      ],
+      "answer": 2,
+      "explanation": "Two coats cover 35 × 2 = 70 m². 70 ÷ 12 = 5.833… ≈ 5.8 L.",
+      "trap": "Allowing for two coats twice, by doubling the area and also halving the coverage to 6 m² per litre (giving 11.7 L)."
+    },
+    {
+      "id": "qr-1-b3-06",
+      "level": 1,
+      "stimulus": "qr-1-b3-b",
+      "skill": "arithmetic",
+      "prompt": "What is the lowest total cost at which Mia can buy enough paint for two coats?",
+      "options": [
+        "A$64",
+        "A$76",
+        "A$102",
+        "A$114",
+        "A$128"
+      ],
+      "answer": 2,
+      "explanation": "She needs about 5.8 L, so at least 6 L. One 4 L tin + one 2 L tin = A$64 + A$38 = A$102, which is cheaper than three 2 L tins (A$114) or two 4 L tins (A$128).",
+      "trap": "Choosing two 4 L tins because the 4 L tin is better value per litre, even though it means paying for 2 L more than needed."
+    },
+    {
+      "id": "qr-2-b3-01",
+      "level": 2,
+      "stimulus": "qr-2-b3-a",
+      "skill": "rates",
+      "prompt": "How much did Lena's Tuesday ride cost?",
+      "options": [
+        "A$8.75",
+        "A$10.25",
+        "A$13.75",
+        "A$15.25",
+        "A$46.25"
+      ],
+      "answer": 1,
+      "explanation": "A$1.50 + 25 × A$0.35 = A$1.50 + A$8.75 = A$10.25.",
+      "trap": "Forgetting the A$1.50 unlock fee and giving only the per-minute charge (A$8.75)."
+    },
+    {
+      "id": "qr-2-b3-02",
+      "level": 2,
+      "stimulus": "qr-2-b3-a",
+      "skill": "arithmetic",
+      "prompt": "What was the total cost of all five of Lena's rides that week?",
+      "options": [
+        "A$40.95",
+        "A$45.30",
+        "A$45.80",
+        "A$47.30",
+        "A$53.30"
+      ],
+      "answer": 4,
+      "explanation": "Standard minutes: 25 + 12 + 31 = 68, × A$0.35 = A$23.80. E-bike minutes: 18 + 22 = 40, × A$0.55 = A$22.00. Unlock fees: 5 × A$1.50 = A$7.50. Total = A$53.30.",
+      "trap": "Paying the unlock fee only once for the week instead of once per ride (giving A$47.30)."
+    },
+    {
+      "id": "qr-2-b3-03",
+      "level": 2,
+      "stimulus": "qr-2-b3-a",
+      "skill": "percentages",
+      "prompt": "The e-bike charge per minute is about to rise by 20%. The unlock fee will not change. How much would a ride like Thursday's cost after the rise?",
+      "options": [
+        "A$13.60",
+        "A$14.52",
+        "A$16.02",
+        "A$16.32",
+        "A$18.00"
+      ],
+      "answer": 2,
+      "explanation": "New rate = A$0.55 × 1.2 = A$0.66 per minute. 22 × A$0.66 = A$14.52, plus A$1.50 = A$16.02.",
+      "trap": "Adding 20% to the whole old cost of A$13.60, which wrongly raises the unlock fee as well (giving A$16.32)."
+    },
+    {
+      "id": "qr-2-b3-04",
+      "level": 2,
+      "stimulus": "qr-2-b3-b",
+      "skill": "percentages",
+      "prompt": "The whole harvest is brought in at once. What percentage of it can be stored in the bunker when it is full? Give your answer to the nearest whole percent.",
+      "options": [
+        "12%",
+        "29%",
+        "88%",
+        "113%",
+        "145%"
+      ],
+      "answer": 2,
+      "explanation": "Total harvest = 100 + 80 + 120 + 98 = 398 t. Bunker = 15 × 10 × 3 = 450 m³, × 0.78 = 351.0 t. 351.0 ÷ 398 × 100 = 88.19… ≈ 88%.",
+      "trap": "Treating the 450 m³ volume as 450 tonnes, which suggests everything fits (113%)."
+    },
+    {
+      "id": "qr-2-b3-05",
+      "level": 2,
+      "stimulus": "qr-2-b3-b",
+      "skill": "arithmetic",
+      "prompt": "The North paddock is a rectangle 800 m long. How wide is it?",
+      "options": [
+        "0.05 m",
+        "5 m",
+        "50 m",
+        "500 m",
+        "5,000 m"
+      ],
+      "answer": 3,
+      "explanation": "40 ha = 40 × 10,000 = 400,000 m². Width = 400,000 ÷ 800 = 500 m.",
+      "trap": "Using 1 ha = 1,000 m² instead of 10,000 m², which gives a width ten times too small."
+    },
+    {
+      "id": "qr-2-b3-06",
+      "level": 2,
+      "stimulus": "qr-2-b3-b",
+      "skill": "percentages",
+      "prompt": "Next season the East paddock's yield is expected to rise by 15%, but the wheat price is expected to fall to A$320 per tonne. How will the income from the East paddock change?",
+      "options": [
+        "Fall of A$3,600",
+        "Rise of A$2,160",
+        "Rise of A$2,700",
+        "Rise of A$6,300",
+        "Rise of A$44,160"
+      ],
+      "answer": 1,
+      "explanation": "Now: 120 t × A$350 = A$42,000. Next season: 120 × 1.15 = 138 t, × A$320 = A$44,160. Change = A$44,160 − A$42,000 = a rise of A$2,160.",
+      "trap": "Adding the percentage changes instead of multiplying them: the price falls by 30 ÷ 350 = 8.571...%, and 15% − 8.571...% = 6.428...%. A$42,000 × 6.428...% = A$2,700. The two changes multiply (1.15 × 320/350), they do not add."
+    },
+    {
+      "id": "qr-3-b3-01",
+      "level": 3,
+      "stimulus": "qr-3-b3-a",
+      "skill": "arithmetic",
+      "prompt": "What was the household's total bill for the 28 days?",
+      "options": [
+        "A$191.76",
+        "A$195.68",
+        "A$219.20",
+        "A$248.68",
+        "A$313.00"
+      ],
+      "answer": 2,
+      "explanation": "Peak: 240 × 48.4 c = A$116.16. Off-peak: 350 × 21.6 c = A$75.60. Supply: 28 × 98 c = A$27.44. Total = A$219.20.",
+      "trap": "Charging the supply fee for 4 weeks instead of 28 days (giving A$195.68)."
+    },
+    {
+      "id": "qr-3-b3-02",
+      "level": 3,
+      "stimulus": "qr-3-b3-a",
+      "skill": "percentages",
+      "prompt": "What percentage of the household's electricity use was in peak time? Give your answer to the nearest whole percent.",
+      "options": [
+        "41%",
+        "53%",
+        "59%",
+        "61%",
+        "69%"
+      ],
+      "answer": 0,
+      "explanation": "Total use = 240 + 350 = 590 kWh. 240 ÷ 590 × 100 = 40.68… ≈ 41%.",
+      "trap": "Dividing peak use by off-peak use (240 ÷ 350) instead of by total use, giving 69%."
+    },
+    {
+      "id": "qr-3-b3-03",
+      "level": 3,
+      "stimulus": "qr-3-b3-a",
+      "skill": "rates",
+      "prompt": "A flat-rate plan charges 31.5 c per kWh at all times, plus a supply charge of A$1.12 per day. With the same 28 days of use, how much less would the household have paid on the flat-rate plan?",
+      "options": [
+        "A$1.99",
+        "A$3.92",
+        "A$5.35",
+        "A$5.91",
+        "A$33.35"
+      ],
+      "answer": 0,
+      "explanation": "Flat plan: 590 × 31.5 c = A$185.85, plus 28 × A$1.12 = A$31.36, total A$217.21. Saving = A$219.20 − A$217.21 = A$1.99.",
+      "trap": "Comparing energy charges only (A$5.91) and forgetting that the flat plan's daily supply charge is A$3.92 higher over 28 days."
+    },
+    {
+      "id": "qr-3-b3-04",
+      "level": 3,
+      "stimulus": "qr-3-b3-b",
+      "skill": "percentages",
+      "prompt": "A school group of 8 children (aged 11–12) and 3 adult teachers buys individual tickets. What is their total ticket cost after the group discount?",
+      "options": [
+        "A$155.85",
+        "A$883.15",
+        "A$935.10",
+        "A$1,039.00",
+        "A$1,194.85"
+      ],
+      "answer": 1,
+      "explanation": "Full price = 8 × A$89 + 3 × A$109 = A$712 + A$327 = A$1,039. With 15% off: A$1,039 × 0.85 = A$883.15.",
+      "trap": "Giving A$155.85, which is the size of the discount, rather than the amount paid."
+    },
+    {
+      "id": "qr-3-b3-05",
+      "level": 3,
+      "stimulus": "qr-3-b3-b",
+      "skill": "arithmetic",
+      "prompt": "Two grandparents (both aged 67) drive one car to the park with their three grandchildren, aged 2, 6 and 9. What is the cheapest possible total cost for the day, including parking?",
+      "options": [
+        "A$289",
+        "A$319",
+        "A$366",
+        "A$408",
+        "A$455"
+      ],
+      "answer": 1,
+      "explanation": "The 2-year-old is free. Individual tickets for the others cost 2 × A$79 + 2 × A$89 = A$336, but a family pass covers the same four people for A$289. A$289 + A$30 parking = A$319.",
+      "trap": "Assuming seniors' tickets must be cheapest, without checking that the family pass (A$289) beats A$336."
+    },
+    {
+      "id": "qr-3-b3-06",
+      "level": 3,
+      "stimulus": "qr-3-b3-b",
+      "skill": "percentages",
+      "prompt": "A netball club group of 9 adults realises that buying one extra adult ticket (and not using it) would make them a group of 10. By how much would their total ticket cost fall?",
+      "options": [
+        "A$54.50",
+        "A$92.65",
+        "A$109.00",
+        "A$147.15",
+        "A$163.50"
+      ],
+      "answer": 0,
+      "explanation": "9 tickets: 9 × A$109 = A$981. 10 tickets with 15% off: 10 × A$109 × 0.85 = A$926.50. Saving = A$981 − A$926.50 = A$54.50.",
+      "trap": "Giving the discount on 10 tickets (A$163.50) and forgetting that the extra ticket must also be paid for."
+    },
+    {
+      "id": "qr-4-b3-01",
+      "level": 4,
+      "stimulus": "qr-4-b3-a",
+      "skill": "ratios",
+      "prompt": "How much rent does Ben pay each week?",
+      "options": [
+        "A$179.20",
+        "A$280.00",
+        "A$298.67",
+        "A$320.00",
+        "A$448.00"
+      ],
+      "answer": 3,
+      "explanation": "Areas: 14 + 16 + 12 + 14 = 56 m², so rent is A$1,120 ÷ 56 = A$20 per m². Ben: 16 × A$20 = A$320.",
+      "trap": "Splitting by the perimeter of each room rather than its area (giving A$298.67)."
+    },
+    {
+      "id": "qr-4-b3-02",
+      "level": 4,
+      "stimulus": "qr-4-b3-a",
+      "skill": "rates",
+      "prompt": "How much does each person pay for utilities and internet per week?",
+      "options": [
+        "A$11.25",
+        "A$45.00",
+        "A$48.75",
+        "A$180.00",
+        "A$585.00"
+      ],
+      "answer": 1,
+      "explanation": "A$2,340 ÷ 13 weeks = A$180 per week for the house. A$180 ÷ 4 people = A$45 each.",
+      "trap": "Dividing by 52 weeks as if A$2,340 were a yearly cost (giving A$11.25)."
+    },
+    {
+      "id": "qr-4-b3-03",
+      "level": 4,
+      "stimulus": "qr-4-b3-a",
+      "skill": "ratios",
+      "prompt": "One week the grocery bill is A$385. What is Chen's total share of rent, utilities and groceries for that week?",
+      "options": [
+        "A$285.00",
+        "A$317.00",
+        "A$328.25",
+        "A$362.00",
+        "A$381.25"
+      ],
+      "answer": 3,
+      "explanation": "Rent: 12 × A$20 = A$240. Utilities: A$45. Groceries: 2 parts out of 3 + 3 + 2 + 2 = 10 parts, so 2/10 × A$385 = A$77. Total = A$240 + A$45 + A$77 = A$362.",
+      "trap": "Splitting the groceries four ways (A$96.25 each) instead of using the 3 : 3 : 2 : 2 ratio."
+    },
+    {
+      "id": "qr-4-b3-04",
+      "level": 4,
+      "stimulus": "qr-4-b3-b",
+      "skill": "averages",
+      "prompt": "What was the mean finishing time of all 150 runners, to the nearest minute?",
+      "options": [
+        "52 min",
+        "59 min",
+        "60 min",
+        "61 min",
+        "2,203 min"
+      ],
+      "answer": 1,
+      "explanation": "Total time = 24 × 58 + 60 × 52 + 45 × 61 + 21 × 74 = 1,392 + 3,120 + 2,745 + 1,554 = 8,811 min. 8,811 ÷ 150 = 58.74 ≈ 59 min.",
+      "trap": "Averaging the four group means (giving 61 min) without weighting by the number of runners in each group."
+    },
+    {
+      "id": "qr-4-b3-05",
+      "level": 4,
+      "stimulus": "qr-4-b3-b",
+      "skill": "speed-distance-time",
+      "prompt": "What was the average speed of a runner who finished in the 18–39 group's mean time? Give your answer in km/h to 1 decimal place.",
+      "options": [
+        "0.2 km/h",
+        "5.2 km/h",
+        "11.5 km/h",
+        "12.0 km/h",
+        "19.2 km/h"
+      ],
+      "answer": 2,
+      "explanation": "52 min = 52/60 h. Speed = 10 ÷ (52/60) = 600 ÷ 52 = 11.538… ≈ 11.5 km/h.",
+      "trap": "Writing 52 minutes as 0.52 hours, which gives 19.2 km/h."
+    },
+    {
+      "id": "qr-4-b3-06",
+      "level": 4,
+      "stimulus": "qr-4-b3-b",
+      "skill": "averages",
+      "prompt": "Three more runners aged 60 and over finished late and were added to the results. The mean time for the 60 and over group rose to 75 min. What was the mean finishing time of the three late runners?",
+      "options": [
+        "7 min",
+        "75 min",
+        "76 min",
+        "82 min",
+        "246 min"
+      ],
+      "answer": 3,
+      "explanation": "New total = 24 × 75 = 1,800 min. Old total = 21 × 74 = 1,554 min. The three late runners took 1,800 − 1,554 = 246 min in total, so their mean is 246 ÷ 3 = 82 min.",
+      "trap": "Giving 246 min, the combined time of the three runners, and forgetting to divide by 3."
+    },
+    {
+      "id": "qr-5-b3-01",
+      "level": 5,
+      "stimulus": "qr-5-b3-a",
+      "skill": "speed-distance-time",
+      "prompt": "What was Priya's average speed for the whole loop, in km/h to 1 decimal place?",
+      "options": [
+        "24.7 km/h",
+        "28.3 km/h",
+        "28.6 km/h",
+        "29.6 km/h",
+        "41.2 km/h"
+      ],
+      "answer": 0,
+      "explanation": "Times: 12 ÷ 15 = 0.8 h (48 min), 18 ÷ 30 = 0.6 h (36 min), 12 ÷ 40 = 0.3 h (18 min). Total 42 km in 1.7 h, so 42 ÷ 1.7 = 24.706… ≈ 24.7 km/h.",
+      "trap": "Averaging the three stage speeds (giving 28.3 km/h); she spends far longer on the slow climb, so it counts for more."
+    },
+    {
+      "id": "qr-5-b3-02",
+      "level": 5,
+      "stimulus": "qr-5-b3-a",
+      "skill": "speed-distance-time",
+      "prompt": "Next week Priya wants an average speed of 25.2 km/h for the whole loop. If her speeds on Stages 1 and 2 stay the same, what average speed (km/h) must she reach on the descent?",
+      "options": [
+        "30.6 km/h",
+        "36.0 km/h",
+        "40.8 km/h",
+        "45.0 km/h",
+        "75.0 km/h"
+      ],
+      "answer": 3,
+      "explanation": "At 25.2 km/h, 42 km takes 42 ÷ 25.2 = 1.666… h = 100 min. Stages 1 and 2 take 48 + 36 = 84 min, leaving 16 min for the descent. 12 km in 16 min = 12 ÷ (16/60) = 45 km/h.",
+      "trap": "Setting the simple mean of the three speeds to 25.2 (giving 30.6 km/h), which ignores the time spent on each stage."
+    },
+    {
+      "id": "qr-5-b3-03",
+      "level": 5,
+      "stimulus": "qr-5-b3-a",
+      "skill": "rates",
+      "prompt": "On Stage 1, at what average rate does Priya gain height, in metres per hour?",
+      "options": [
+        "10 m/h",
+        "40 m/h",
+        "384 m/h",
+        "600 m/h",
+        "1,000 m/h"
+      ],
+      "answer": 3,
+      "explanation": "Stage 1 takes 12 ÷ 15 = 0.8 h (48 min). Height gained per hour = 480 ÷ 0.8 = 600 m/h.",
+      "trap": "Writing 48 minutes as 0.48 hours, which gives 1,000 m/h."
+    },
+    {
+      "id": "qr-5-b3-04",
+      "level": 5,
+      "stimulus": "qr-5-b3-b",
+      "skill": "percentages",
+      "prompt": "How much will the A$20,000 be worth after 3 years with Bank Q?",
+      "options": [
+        "A$2,627",
+        "A$21,715",
+        "A$22,520",
+        "A$22,537",
+        "A$22,627"
+      ],
+      "answer": 4,
+      "explanation": "A$20,000 × 1.042³ = A$20,000 × 1.131366… = A$22,627.32 ≈ A$22,627.",
+      "trap": "Using simple interest (A$20,000 × 1.126 = A$22,520), which misses the interest earned on earlier interest."
+    },
+    {
+      "id": "qr-5-b3-05",
+      "level": 5,
+      "stimulus": "qr-5-b3-b",
+      "skill": "percentages",
+      "prompt": "The P&C would like the fund to grow from A$20,000 to A$25,000 in 4 years, with interest compounded once a year. What is the lowest annual interest rate that would do this? Give your answer as a percentage to 2 decimal places.",
+      "options": [
+        "5.74%",
+        "6.25%",
+        "7.72%",
+        "11.80%",
+        "25.00%"
+      ],
+      "answer": 0,
+      "explanation": "Need 20,000 × (1 + r)⁴ = 25,000, so (1 + r)⁴ = 1.25 and 1 + r = 1.25^(1/4) = 1.05737… That is 5.737… ≈ 5.74%.",
+      "trap": "Dividing the 25% total growth by 4 years (6.25%), which ignores compounding and so overstates the rate needed."
+    },
+    {
+      "id": "qr-5-b3-06",
+      "level": 5,
+      "stimulus": "qr-5-b3-b",
+      "skill": "percentages",
+      "prompt": "The P&C invests the A$20,000 with Bank R for 3 years. It then withdraws A$6,000 for scholarships and immediately reinvests the rest with Bank Q for 2 more years. How much will it have at the end?",
+      "options": [
+        "A$16,537",
+        "A$17,231",
+        "A$17,912",
+        "A$17,926",
+        "A$17,955"
+      ],
+      "answer": 4,
+      "explanation": "Bank R: 20,000 × 1.01¹² = A$22,536.50… Minus A$6,000 = A$16,536.50… With Bank Q: × 1.042² = × 1.085764, giving A$17,954.74… ≈ A$17,955.",
+      "trap": "Treating Bank R's 4.0% as compounding once a year (A$22,497.28 after 3 years) instead of 12 quarters at 1.0%."
     }
   ]
 }

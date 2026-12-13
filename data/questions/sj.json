@@ -100,6 +100,46 @@
     "sj-5-b2-b": {
       "title": "The thank-you voucher",
       "text": "Ellie is a junior doctor. On the day she goes home from hospital, an elderly patient, Mrs Russo, tries to give Ellie a $500 shopping voucher to thank her for her care.\n\nHow important are each of the following considerations for Ellie when deciding what to do?"
+    },
+    "sj-1-b3-a": {
+      "title": "The answer sheet photo",
+      "text": "Ruby, 13, gets a message from her friend Tess the night before a science test. Tess has sent a photo and says it is the teacher's answer sheet for tomorrow's test, which someone found on the printer.\n\nHow appropriate are each of the following responses by Ruby?"
+    },
+    "sj-1-b3-b": {
+      "title": "The boy by the escalator",
+      "text": "Hana, 13, is waiting outside a shop while her mum pays at the counter inside. She notices a boy of about five standing alone near the escalators, crying and saying he can't find his dad.\n\nHow important are each of the following considerations for Hana when deciding what to do?"
+    },
+    "sj-2-b3-a": {
+      "title": "The borrowed headphones",
+      "text": "Felix, 14, borrowed his friend Arjun's wireless headphones for the weekend. On Saturday, Felix dropped them and now one side doesn't work. Arjun has asked for them back at school tomorrow.\n\nHow appropriate are each of the following responses by Felix?"
+    },
+    "sj-2-b3-b": {
+      "title": "The online match",
+      "text": "Will, 14, plays an online game with a team of school friends. During a match, his friend Dev starts blaming another teammate, Sienna, for their loss and calls her 'useless' in the team voice chat. Sienna goes quiet and leaves the game.\n\nHow important are each of the following considerations for Will when deciding what to do?"
+    },
+    "sj-3-b3-a": {
+      "title": "The lolly request",
+      "text": "Isla, 16, volunteers on Sunday afternoons at a nursing home, reading and playing cards with residents. One resident, Mr Costa, asks her to quietly bring him some lollies next week, saying 'the nurses are too strict'. Isla has seen a sign by his bed saying he is on a special diet.\n\nHow appropriate are each of the following responses by Isla?"
+    },
+    "sj-3-b3-b": {
+      "title": "The cinema candy bar",
+      "text": "Ellie, 16, works part-time at a cinema candy bar. Her shift supervisor tells her she can give free large popcorn to her friends when they come to see a movie, saying 'everyone does it'. The staff policy, which Ellie signed when she started, says staff must not give away stock.\n\nHow important are each of the following considerations for Ellie when deciding what to do?"
+    },
+    "sj-4-b3-a": {
+      "title": "The delayed train",
+      "text": "Noor is a second-year medical student. She is due at 9 am for a small-group teaching session with a consultant, where a patient has agreed to be examined by the students. At 8:30 am her train stops between stations, and she realises she will be about 20 minutes late.\n\nHow appropriate are each of the following responses by Noor?"
+    },
+    "sj-4-b3-b": {
+      "title": "The worried son",
+      "text": "Jack is a medical student on a hospital ward. In the corridor, a patient's son, Mr Patel, comes up to him, raises his voice and stands very close, demanding to know why his father hasn't been seen by a doctor yet today. Jack is not part of his father's treating team.\n\nHow important are each of the following considerations for Jack when deciding what to do?"
+    },
+    "sj-5-b3-a": {
+      "title": "The fainting secret",
+      "text": "Tara is a final-year medical student taking a history from Mr Lim, who was admitted after fainting at a shopping centre. He tells her he has fainted twice before at home in the past month and is still driving to work every day. He asks her not to tell the doctors because he is worried about losing his licence.\n\nHow appropriate are each of the following responses by Tara?"
+    },
+    "sj-5-b3-b": {
+      "title": "The logbook entries",
+      "text": "Kieran is a final-year medical student. Students record supervised procedures in a logbook, which is used to sign them off as able to do those procedures. Kieran notices that his flatmate and fellow student, Lucy, has recorded three procedures on dates when he knows she was away from placement.\n\nHow important are each of the following considerations for Kieran when deciding what to do?"
     }
   },
   "questions": [
@@ -1382,6 +1422,486 @@
       "answer": 3,
       "explanation": "Ellie's own wish list has no bearing on whether it is right to accept the gift. It shouldn't affect her decision at all.",
       "trap": "Letting personal benefit creep in. What Ellie could buy is irrelevant to whether she should accept."
+    },
+    {
+      "id": "sj-1-b3-01",
+      "level": 1,
+      "stimulus": "sj-1-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Ruby opens the photo and reads the answers 'just to check' she has studied the right topics.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Looking at the answers gives Ruby an unfair advantage, which is cheating however it is explained. It also breaks the trust that tests depend on.",
+      "trap": "Believing that 'just checking' is different from cheating. Using the answers in any way is still cheating."
+    },
+    {
+      "id": "sj-1-b3-02",
+      "level": 1,
+      "stimulus": "sj-1-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Ruby doesn't open the photo and ignores the message, without saying anything to Tess or to anyone else.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Not opening the photo is honest and avoids cheating, so it is appropriate. But she says nothing to anyone, so other students may still use the answers and the test stays unfair.",
+      "trap": "Choosing 'Very appropriate' because Ruby didn't cheat. Staying silent leaves the problem in place."
+    },
+    {
+      "id": "sj-1-b3-03",
+      "level": 1,
+      "stimulus": "sj-1-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Ruby deletes the photo without opening it, tells Tess she doesn't want it, and lets her science teacher know an answer sheet may be going around.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Ruby stays honest, is upfront with her friend, and tells the person who can fix the problem, such as by changing the test. This protects fairness for the whole class.",
+      "trap": "Worrying that telling the teacher is 'dobbing' on a friend. Ruby is reporting a problem with the test, which is the responsible thing to do."
+    },
+    {
+      "id": "sj-1-b3-04",
+      "level": 1,
+      "stimulus": "sj-1-b3-b",
+      "skill": "importance",
+      "prompt": "The boy is very young and alone near the escalators.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "A young child on his own near escalators is at real risk, so his safety comes first. This is the main reason Hana should act.",
+      "trap": "None. A young child's safety is almost always 'Very important'."
+    },
+    {
+      "id": "sj-1-b3-05",
+      "level": 1,
+      "stimulus": "sj-1-b3-b",
+      "skill": "importance",
+      "prompt": "Hana is shy and finds it hard to talk to adults she doesn't know.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Feeling shy might make it harder for Hana to ask for help, so it matters a little. It should not stop her from making sure the boy gets help.",
+      "trap": "Rating it 'Not important at all'. Her shyness is real and may affect how she helps, so it has some small relevance."
+    },
+    {
+      "id": "sj-1-b3-06",
+      "level": 1,
+      "stimulus": "sj-1-b3-b",
+      "skill": "importance",
+      "prompt": "Shopping centre staff and security guards are trained to help lost children find their parents.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "This tells Hana who the right people are to help: she (or her mum) should get a staff member or security guard rather than try to find the boy's dad on her own. It is useful practical knowledge that shapes how she helps, but Hana should still make sure the boy gets help even if she didn't know this, so it is important rather than essential.",
+      "trap": "Rating it 'Very important'. Knowing who is trained to help is useful, but Hana's duty to get help for the boy does not depend on it."
+    },
+    {
+      "id": "sj-2-b3-01",
+      "level": 2,
+      "stimulus": "sj-2-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Felix gives the headphones back without mentioning anything, hoping Arjun will think they broke on their own.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "This is deliberately dishonest and leaves Arjun to pay for damage Felix caused. It would seriously damage their friendship if Arjun found out.",
+      "trap": "Thinking it's only 'not awful' because the damage was an accident. The accident isn't the problem; hiding it is."
+    },
+    {
+      "id": "sj-2-b3-02",
+      "level": 2,
+      "stimulus": "sj-2-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Felix tells Arjun what happened before handing them back, apologises and offers to pay for a repair or a replacement.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Felix is honest, takes responsibility for the damage, and offers to put it right. This is exactly what a good friend should do.",
+      "trap": "Thinking Felix doesn't need to offer to pay because it was an accident. Taking responsibility includes fixing what you damaged."
+    },
+    {
+      "id": "sj-2-b3-03",
+      "level": 2,
+      "stimulus": "sj-2-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Felix asks Arjun if he can keep the headphones a few more days while he tries to fix them himself, without telling him they are broken.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 2,
+      "explanation": "Wanting to fix the damage shows Felix cares, but he is hiding the truth and asking Arjun to agree to something without knowing the real reason. Arjun has a right to know his headphones are broken and decide what to do. The good intention stops it being very inappropriate, but it is still not honest.",
+      "trap": "Rating it 'Appropriate' because Felix is trying to fix things. Trying to fix something in secret is still hiding the truth from the owner."
+    },
+    {
+      "id": "sj-2-b3-04",
+      "level": 2,
+      "stimulus": "sj-2-b3-b",
+      "skill": "importance",
+      "prompt": "Sienna may be feeling hurt and embarrassed by what Dev said.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Being called useless in front of the team can really hurt, and Sienna leaving suggests she is upset. Looking after someone who has been treated unkindly is the main issue.",
+      "trap": "Thinking that online comments don't count. Unkind words in a game can hurt just as much as at school."
+    },
+    {
+      "id": "sj-2-b3-05",
+      "level": 2,
+      "stimulus": "sj-2-b3-b",
+      "skill": "importance",
+      "prompt": "Dev is one of Will's closest friends.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "Their friendship may affect how Will talks to Dev, for example calmly and in private. It should not stop Will from responding to unkind behaviour.",
+      "trap": "Rating it 'Important' because friendships matter. Being Dev's friend changes how Will raises it, not whether he does."
+    },
+    {
+      "id": "sj-2-b3-06",
+      "level": 2,
+      "stimulus": "sj-2-b3-b",
+      "skill": "importance",
+      "prompt": "The team has now lost three matches in a row and is dropping down the rankings.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "Game rankings have nothing to do with how Sienna was treated. They should play no part in Will's decision.",
+      "trap": "Choosing 'Of minor importance'. If something shouldn't affect the decision at all, it is 'Not important at all'."
+    },
+    {
+      "id": "sj-3-b3-01",
+      "level": 3,
+      "stimulus": "sj-3-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Isla brings Mr Costa a small bag of lollies the following week because it would make him happy.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Isla knows Mr Costa is on a special diet, so going around the nurses could harm his health. Volunteers must not override care decisions, however kind the reason.",
+      "trap": "Rating it softer because it is a small, kind gesture. Ignoring a known health instruction is a safety risk."
+    },
+    {
+      "id": "sj-3-b3-02",
+      "level": 3,
+      "stimulus": "sj-3-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Isla kindly tells Mr Costa she can't bring food without checking first, and asks the nurse in charge whether there are any treats he is allowed.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Isla respects Mr Costa's wishes and the staff who manage his diet, and she checks with the right person. This keeps him safe and may still get him a treat he can enjoy.",
+      "trap": "Thinking Isla should keep the request private. Checking with the nurse is about his safety, not getting him in trouble."
+    },
+    {
+      "id": "sj-3-b3-03",
+      "level": 3,
+      "stimulus": "sj-3-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Isla tells Mr Costa she can't bring him lollies, but doesn't mention his request to any of the staff.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Saying no keeps Mr Costa safe and follows the rules, so it is appropriate. But by not mentioning it to staff, Isla misses the chance for them to find a treat he can have or to know he is unhappy with his diet.",
+      "trap": "Choosing 'Very appropriate' because Isla said no. The safe answer is right, but it leaves his wish unaddressed."
+    },
+    {
+      "id": "sj-3-b3-04",
+      "level": 3,
+      "stimulus": "sj-3-b3-b",
+      "skill": "importance",
+      "prompt": "Giving away popcorn would break the staff policy Ellie agreed to when she started.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Giving away stock that isn't hers is dishonest towards her employer and breaks a rule she agreed to. Integrity is central to this decision.",
+      "trap": "Thinking it is minor because popcorn is cheap. The value is small, but the honesty issue is not."
+    },
+    {
+      "id": "sj-3-b3-05",
+      "level": 3,
+      "stimulus": "sj-3-b3-b",
+      "skill": "importance",
+      "prompt": "The suggestion comes from Ellie's supervisor, who is responsible for training her.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "Ellie needs to think about how to respond respectfully to someone senior, and whether to check the rule with a manager above them. It affects how she handles it, but it does not make breaking the policy acceptable.",
+      "trap": "Rating it 'Very important' because a supervisor said it was fine. A senior person's permission doesn't override a written policy."
+    },
+    {
+      "id": "sj-3-b3-06",
+      "level": 3,
+      "stimulus": "sj-3-b3-b",
+      "skill": "importance",
+      "prompt": "Ellie's friends would be pleased to get free popcorn.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "Pleasing her friends is not a reason to give away her employer's stock. It should not affect her decision at all.",
+      "trap": "Choosing 'Of minor importance' because friends matter. Their enjoyment has no bearing on whether giving away stock is right."
+    },
+    {
+      "id": "sj-4-b3-01",
+      "level": 4,
+      "stimulus": "sj-4-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Noor contacts the session tutor as soon as she knows she will be late, apologises and gives her expected arrival time.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Letting the tutor know early is honest and respectful of the tutor's and the patient's time. It allows the session to go ahead without waiting for her.",
+      "trap": "Thinking a delayed train means she doesn't need to tell anyone. Even when lateness isn't your fault, you should let people know."
+    },
+    {
+      "id": "sj-4-b3-02",
+      "level": 4,
+      "stimulus": "sj-4-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Noor decides to skip the session altogether and later tells the tutor she was unwell.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "Making up an illness is dishonest, which is a serious professional issue for a medical student. It also wastes a learning chance that a patient agreed to help with.",
+      "trap": "Rating it softer because missing one session seems minor. The lie, not the absence, is what makes this very inappropriate."
+    },
+    {
+      "id": "sj-4-b3-03",
+      "level": 4,
+      "stimulus": "sj-4-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Noor arrives 20 minutes late and quietly joins the group, without letting anyone know beforehand or apologising.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 2,
+      "explanation": "Noor still attends, which is better than missing out on learning. But not warning anyone or apologising is disrespectful to the tutor and the patient who gave their time.",
+      "trap": "Choosing 'Appropriate, but not ideal' because she turned up. Arriving late without any warning or apology falls below professional standards."
+    },
+    {
+      "id": "sj-4-b3-04",
+      "level": 4,
+      "stimulus": "sj-4-b3-b",
+      "skill": "importance",
+      "prompt": "Jack's own safety and the safety of others nearby if the situation gets worse.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "Mr Patel is raising his voice and standing very close, so the situation could escalate. Keeping himself and others safe, including by getting help from staff, comes first.",
+      "trap": "Thinking a student should simply put up with it. Everyone's safety is always very important, including staff and students."
+    },
+    {
+      "id": "sj-4-b3-05",
+      "level": 4,
+      "stimulus": "sj-4-b3-b",
+      "skill": "importance",
+      "prompt": "Mr Patel may be anxious about his father, which could explain his anger.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "Understanding why Mr Patel is upset helps Jack respond calmly and with empathy, which may settle the situation. It doesn't excuse aggressive behaviour, so safety still comes first.",
+      "trap": "Rating it 'Very important'. Understanding Mr Patel's worry helps Jack respond kindly, but it doesn't change what Jack must do: stay calm, keep safe and get a member of the treating team to speak to him."
+    },
+    {
+      "id": "sj-4-b3-06",
+      "level": 4,
+      "stimulus": "sj-4-b3-b",
+      "skill": "importance",
+      "prompt": "Other students in the corridor can see Mr Patel shouting at Jack.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 3,
+      "explanation": "Who happens to be watching has nothing to do with dealing safely and kindly with an upset relative. It should not affect what Jack does.",
+      "trap": "Choosing 'Of minor importance' because embarrassment feels important in the moment. It has no bearing on the right response."
+    },
+    {
+      "id": "sj-5-b3-01",
+      "level": 5,
+      "stimulus": "sj-5-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Tara gently explains that she can't keep this from the team because it affects his safety and the safety of others, and then tells her supervising doctor.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 0,
+      "explanation": "Fainting while driving could put Mr Lim and other road users in serious danger, so this is a limit of confidentiality. Tara is honest with him about what she will do and shares it with the right person.",
+      "trap": "Thinking a patient's request for secrecy must always be followed. Confidentiality has limits when someone's safety is at risk."
+    },
+    {
+      "id": "sj-5-b3-02",
+      "level": 5,
+      "stimulus": "sj-5-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Tara agrees to keep the information to herself so that Mr Lim continues to trust her.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 3,
+      "explanation": "This hides a risk that could lead to Mr Lim or others being seriously hurt. Ignoring an immediate safety risk is never acceptable, even to keep a patient's trust.",
+      "trap": "Rating it softer because trust is important in medicine. Trust never justifies hiding a danger to the patient or the public."
+    },
+    {
+      "id": "sj-5-b3-03",
+      "level": 5,
+      "stimulus": "sj-5-b3-a",
+      "skill": "appropriateness",
+      "prompt": "Tara tells her supervising doctor straight away, without first letting Mr Lim know that she will be sharing what he said.",
+      "options": [
+        "Very appropriate",
+        "Appropriate, but not ideal",
+        "Inappropriate, but not awful",
+        "Very inappropriate"
+      ],
+      "answer": 1,
+      "explanation": "Tara makes sure the safety risk reaches the team, which is the most important thing, so this is appropriate. But not telling Mr Lim first is less open and could damage his trust in his care.",
+      "trap": "Choosing 'Very appropriate' because the doctor was told. Being honest with the patient about sharing information is also part of good practice."
+    },
+    {
+      "id": "sj-5-b3-04",
+      "level": 5,
+      "stimulus": "sj-5-b3-b",
+      "skill": "importance",
+      "prompt": "Patients could later be treated by someone signed off for skills she hasn't practised.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 0,
+      "explanation": "The logbook exists to protect patients by making sure students are properly trained. Possible false entries are a patient safety and honesty issue, which is central to Kieran's decision.",
+      "trap": "Treating it as a private matter between students. False records can affect patient safety."
+    },
+    {
+      "id": "sj-5-b3-05",
+      "level": 5,
+      "stimulus": "sj-5-b3-b",
+      "skill": "importance",
+      "prompt": "Whether there could be an explanation Kieran isn't aware of, such as Lucy entering the wrong dates.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 1,
+      "explanation": "Kieran should be fair and keep an open mind, for example by giving Lucy a chance to explain. But this should not stop him raising the concern if it isn't resolved.",
+      "trap": "Rating it 'Very important' and using it as a reason to do nothing. Being fair matters, but it doesn't replace raising the concern."
+    },
+    {
+      "id": "sj-5-b3-06",
+      "level": 5,
+      "stimulus": "sj-5-b3-b",
+      "skill": "importance",
+      "prompt": "Raising the issue might make things awkward at home with Lucy.",
+      "options": [
+        "Very important",
+        "Important",
+        "Of minor importance",
+        "Not important at all"
+      ],
+      "answer": 2,
+      "explanation": "It is understandable that Kieran doesn't want tension in the flat, and it may affect how he approaches the conversation. It should not change whether he acts on a possible integrity problem.",
+      "trap": "Choosing 'Important' because they live together. Personal awkwardness is a small factor next to honesty and patient safety."
     }
   ]
 }

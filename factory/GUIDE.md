@@ -53,3 +53,10 @@ Use Australian spelling and contexts (A$, km, Sydney/Melbourne, school terms, Me
 }
 ```
 `answer` is the 0-based index of the correct option.
+
+## Lessons from the checker agents (batches 1–2)
+- **No medicine or drug dosing**, not even "fictional" or for animals; dose-per-kg templates mirror real children's medicines.
+- **SJ:** judge every response on its own, never by comparison with the other responses. Ignoring an immediate safety risk is "Very inappropriate"; core integrity points (declaring a conflict of interest, gifts, honesty) are "Very important". If a response is marked down for leaving something out, the response text must say so.
+- **VR:** explanations must keep the passage's hedges ("about", "some"). Avoid True/False/Can't tell items that clash hard with well-known real-world facts; if one is unavoidable, add a note to the explanation. Check every real-world fact.
+- **QR:** when an explanation rounds, show the exact value first ("777.47… ≈ 777"). Totals in the text must match the table. Make sure no reasonable rounding path lands on another option, and vary the answer position across A–E.
+- **DM:** check that every "Option X" mentioned in an explanation or trap matches the final option order, and that arithmetic in traps is correct.
